@@ -1,0 +1,49 @@
+schema_version: 2
+id: nvidia/nemotron-content-safety-reasoning-4b
+name: Nemotron-Content-Safety-Reasoning-4B
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/Nemotron-Content-Safety-Reasoning-4B
+identifiers:
+  huggingface:
+    - nvidia/Nemotron-Content-Safety-Reasoning-4B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/Nemotron-Content-Safety-Reasoning-4B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Nemotron-Content-Safety-Reasoning-4B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Nemotron-Content-Safety-Reasoning-4B
+upstream:
+  huggingface:
+    id: nvidia/Nemotron-Content-Safety-Reasoning-4B
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - content safety
+      - guardrail
+      - LLM safety
+      - topical moderation
+      - dialogue moderation
+      - custom policy
+      - dialogue agents
+      - text-generation
+      - conversational
+      - en
+      - dataset:nvidia/Nemotron-Content-Safety-Reasoning-Dataset
+      - arxiv:2505.20087
+      - base_model:google/gemma-3-4b-it
+      - base_model:finetune:google/gemma-3-4b-it
+      - license:other
+      - endpoints_compatible
+      - region:us

@@ -1,0 +1,43 @@
+schema_version: 2
+id: ibm-granite/granite-guardian-3.2-5b-lora-factuality-correction
+name: granite-guardian-3.2-5b-lora-factuality-correction
+provider: IBM Granite
+developer: ibm-granite
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/ibm-granite/granite-guardian-3.2-5b-lora-factuality-correction
+identifiers:
+  huggingface:
+    - ibm-granite/granite-guardian-3.2-5b-lora-factuality-correction
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/ibm-granite/granite-guardian-3.2-5b-lora-factuality-correction
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/ibm-granite/granite-guardian-3.2-5b-lora-factuality-correction
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/ibm-granite/granite-guardian-3.2-5b-lora-factuality-correction
+upstream:
+  huggingface:
+    id: ibm-granite/granite-guardian-3.2-5b-lora-factuality-correction
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - text-generation
+      - conversational
+      - en
+      - arxiv:2412.07724
+      - arxiv:2502.18573
+      - arxiv:2305.11738
+      - base_model:ibm-granite/granite-guardian-3.2-5b
+      - base_model:finetune:ibm-granite/granite-guardian-3.2-5b
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us

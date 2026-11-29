@@ -1,0 +1,58 @@
+schema_version: 2
+id: nousresearch/hermes-4.3-36b
+name: Hermes-4.3-36B
+provider: Nous Research
+developer: nousresearch
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/NousResearch/Hermes-4.3-36B
+identifiers:
+  huggingface:
+    - NousResearch/Hermes-4.3-36B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/NousResearch/Hermes-4.3-36B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/NousResearch/Hermes-4.3-36B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/NousResearch/Hermes-4.3-36B
+upstream:
+  huggingface:
+    id: NousResearch/Hermes-4.3-36B
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - seed_oss
+      - text-generation
+      - Bytedance Seed
+      - instruct
+      - finetune
+      - reasoning
+      - hybrid-mode
+      - chatml
+      - function calling
+      - tool use
+      - json mode
+      - structured outputs
+      - atropos
+      - dataforge
+      - long context
+      - roleplaying
+      - chat
+      - conversational
+      - en
+      - arxiv:2508.18255
+      - base_model:ByteDance-Seed/Seed-OSS-36B-Base
+      - base_model:finetune:ByteDance-Seed/Seed-OSS-36B-Base
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us
+      - deploy:azure

@@ -1,0 +1,51 @@
+schema_version: 2
+id: google/gemma-3n-e2b-it-litert-lm
+name: gemma-3n-E2B-it-litert-lm
+provider: Google
+developer: google
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/google/gemma-3n-E2B-it-litert-lm
+identifiers:
+  huggingface:
+    - google/gemma-3n-E2B-it-litert-lm
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/google/gemma-3n-E2B-it-litert-lm
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/google/gemma-3n-E2B-it-litert-lm
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/google/gemma-3n-E2B-it-litert-lm
+upstream:
+  huggingface:
+    id: google/gemma-3n-E2B-it-litert-lm
+    pipeline_tag: text-generation
+    tags:
+      - litert-lm
+      - text-generation
+      - arxiv:1905.07830
+      - arxiv:1905.10044
+      - arxiv:1911.11641
+      - arxiv:1904.09728
+      - arxiv:1705.03551
+      - arxiv:1911.01547
+      - arxiv:1907.10641
+      - arxiv:1903.00161
+      - arxiv:2210.03057
+      - arxiv:2502.12404
+      - arxiv:2411.19799
+      - arxiv:2009.03300
+      - arxiv:2502.21228
+      - arxiv:2311.12022
+      - arxiv:2403.07974
+      - arxiv:2108.07732
+      - arxiv:2107.03374
+      - license:gemma
+      - region:us
