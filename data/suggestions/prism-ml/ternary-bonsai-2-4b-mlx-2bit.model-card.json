@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "prism-ml/ternary-bonsai-2-4b-mlx-2bit",
+  "status": "partially_accepted",
+  "created_at": "2026-11-30T10:44:15.755567998Z",
+  "source": {
+    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-4B-mlx-2bit/resolve/dff2caaa23fa8706164c44c10f1b58feb405f76a/README.md",
+    "revision": "dff2caaa23fa8706164c44c10f1b58feb405f76a",
+    "sha256": "4a41a271c6f0ed099d03bd0810c7cf083c4c447cd75ecd75f4a94cdb597627eb"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "A 4B-class vision-language model with ternary transformer weights, packed for MLX on Apple Silicon. License: Apache 2.0. Base model: Qwen/Qwen3.5-4B.",
+      "evidence": "A 4B-class vision-language model with ternary transformer weights, packed for MLX on Apple Silicon.\n\n\u003e **1.87 GB** on disk... | License | Apache 2.0 |",
+      "section": "Bonsai 2 Ternary 4B: MLX",
+      "confidence": "high"
+    },
+    {
+      "field": "context_length",
+      "value": 262144,
+      "evidence": "262K-token context, inherited from the Qwen3.5-4B hybrid-attention backbone (24 linear-attention and 8 full-attention layers).",
+      "section": "Highlights",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut",
+        "ModalityImageIn"
+      ],
+      "evidence": "pipeline_tag: image-text-to-text",
+      "section": "YAML Front Matter",
+      "confidence": "high"
+    }
+  ]
+}

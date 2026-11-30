@@ -1,7 +1,7 @@
 {
   "providers": 54,
-  "models": 1127,
-  "models_with_official_links": 928,
+  "models": 1132,
+  "models_with_official_links": 933,
   "uncataloged_publishers": {
     "Anthracite-Org": 1,
     "Cognitivecomputations": 1,
@@ -38343,7 +38343,8 @@
       "provider_id": "allenai",
       "organization": "allenai",
       "repository_id": "allenai/Olmo-3-1125-32B",
-      "status": "new",
+      "registry_id": "allenai/olmo-3-1125-32b",
+      "status": "materialized",
       "url": "https://huggingface.co/allenai/Olmo-3-1125-32B",
       "last_modified": "2025-12-03T00:26:04Z",
       "pipeline_tag": "text-generation",
@@ -96395,6 +96396,57 @@
     {
       "provider_id": "inclusionai",
       "organization": "inclusionAI",
+      "repository_id": "inclusionAI/ZwZ2-27B-Qwen3.8",
+      "registry_id": "inclusionai/zwz2-27b-qwen3.8",
+      "status": "materialized",
+      "url": "https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8",
+      "last_modified": "2026-11-30T09:07:36Z",
+      "pipeline_tag": "image-text-to-text",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen3_5",
+        "image-text-to-text",
+        "arxiv:2610.37037",
+        "zwz2",
+        "vision-language",
+        "visual-reasoning",
+        "reinforcement-learning",
+        "grpo",
+        "conversational",
+        "en",
+        "dataset:inclusionAI/ZwZ2-RL-VQA",
+        "arxiv:2602.11858",
+        "base_model:Qwen/Qwen3.8-27B",
+        "base_model:finetune:Qwen/Qwen3.8-27B",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "inclusionai",
+      "organization": "inclusionAI",
+      "repository_id": "inclusionAI/ZwZ2-27B-Qwen3.8-GGUF",
+      "status": "packaging",
+      "url": "https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8-GGUF",
+      "last_modified": "2026-11-30T08:24:44Z",
+      "pipeline_tag": "image-text-to-text",
+      "tags": [
+        "gguf",
+        "zwz2",
+        "vision-language",
+        "image-text-to-text",
+        "en",
+        "arxiv:2610.37037",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "conversational"
+      ]
+    },
+    {
+      "provider_id": "inclusionai",
+      "organization": "inclusionAI",
       "repository_id": "inclusionAI/ZwZ2-4B",
       "registry_id": "inclusionai/zwz2-4b",
       "status": "materialized",
@@ -98992,6 +99044,50 @@
       "status": "new",
       "url": "https://huggingface.co/microsoft/CogACT-v2-RoboDojo",
       "last_modified": "2026-10-25T14:59:41Z",
+      "tags": [
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "microsoft",
+      "organization": "microsoft",
+      "repository_id": "microsoft/CogACT2-LIBERO",
+      "status": "new",
+      "url": "https://huggingface.co/microsoft/CogACT2-LIBERO",
+      "last_modified": "2026-11-26T16:46:44Z",
+      "tags": [
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "microsoft",
+      "organization": "microsoft",
+      "repository_id": "microsoft/CogACT2-RoboDojo",
+      "status": "new",
+      "url": "https://huggingface.co/microsoft/CogACT2-RoboDojo",
+      "last_modified": "2026-11-30T03:18:52Z",
+      "tags": [
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "microsoft",
+      "organization": "microsoft",
+      "repository_id": "microsoft/CogACT2-RoboTwin-Clean",
+      "status": "new",
+      "url": "https://huggingface.co/microsoft/CogACT2-RoboTwin-Clean",
+      "last_modified": "2026-11-26T18:06:55Z",
+      "tags": [
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "microsoft",
+      "organization": "microsoft",
+      "repository_id": "microsoft/CogACT2-RoboTwin-CleanRandom",
+      "status": "new",
+      "url": "https://huggingface.co/microsoft/CogACT2-RoboTwin-CleanRandom",
+      "last_modified": "2026-11-26T18:46:18Z",
       "tags": [
         "region:us"
       ]
@@ -109967,7 +110063,8 @@
       "provider_id": "microsoft",
       "organization": "microsoft",
       "repository_id": "microsoft/udop-large-512",
-      "status": "new",
+      "registry_id": "microsoft/udop-large-512",
+      "status": "materialized",
       "url": "https://huggingface.co/microsoft/udop-large-512",
       "last_modified": "2025-12-02T20:34:25Z",
       "pipeline_tag": "image-text-to-text",
@@ -109986,7 +110083,8 @@
       "provider_id": "microsoft",
       "organization": "microsoft",
       "repository_id": "microsoft/udop-large-512-300k",
-      "status": "new",
+      "registry_id": "microsoft/udop-large-512-300k",
+      "status": "materialized",
       "url": "https://huggingface.co/microsoft/udop-large-512-300k",
       "last_modified": "2025-12-02T20:34:32Z",
       "pipeline_tag": "image-text-to-text",
@@ -120891,7 +120989,8 @@
       "provider_id": "nvidia",
       "organization": "nvidia",
       "repository_id": "nvidia/Llama-3.1-Nemotron-Nano-VL-8B-V1",
-      "status": "new",
+      "registry_id": "nvidia/llama-3.1-nemotron-nano-vl-8b-v1",
+      "status": "materialized",
       "url": "https://huggingface.co/nvidia/Llama-3.1-Nemotron-Nano-VL-8B-V1",
       "last_modified": "2025-12-04T17:42:32Z",
       "pipeline_tag": "image-text-to-text",

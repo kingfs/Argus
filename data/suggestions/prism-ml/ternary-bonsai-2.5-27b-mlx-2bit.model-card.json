@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "prism-ml/ternary-bonsai-2.5-27b-mlx-2bit",
+  "status": "partially_accepted",
+  "created_at": "2026-11-30T10:43:54.426676355Z",
+  "source": {
+    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-mlx-2bit/resolve/aa432fd0e17612f6684e728d4d3c42b6656bcabb/README.md",
+    "revision": "aa432fd0e17612f6684e728d4d3c42b6656bcabb",
+    "sha256": "cd0f22496255b6aa850edbc6926baf8da53d14e7f88029184d68e8b35c222b52"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "This Apple Silicon pack contains the 2-bit, group-128 Bonsai 2.5 27B language model and an FP16 vision tower. It supports text and image input. An optional v2 MTP head is included.",
+      "evidence": "This Apple Silicon pack contains the 2-bit, group-128 Bonsai 2.5 27B language model and an FP16 vision tower. It supports text and image input. An optional v2 MTP head is included.",
+      "section": "# Ternary Bonsai 2.5 27B for MLX",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityImageIn",
+        "ModalityTextOut"
+      ],
+      "evidence": "It supports text and image input.",
+      "section": "# Ternary Bonsai 2.5 27B for MLX",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.supported",
+      "value": false,
+      "evidence": "enable_thinking=False,",
+      "section": "## Run text and image inference",
+      "confidence": "medium"
+    }
+  ]
+}

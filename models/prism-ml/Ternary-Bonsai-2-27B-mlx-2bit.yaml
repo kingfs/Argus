@@ -3,8 +3,10 @@ id: prism-ml/ternary-bonsai-2-27b-mlx-2bit
 name: Ternary-Bonsai-2-27B-mlx-2bit
 provider: Prism ML
 developer: prism-ml
-lifecycle: candidate
-context_length: 0
+lifecycle: active
+description: Bonsai 2 27B is a ternary (3-value) quantized language model derived from Qwen3.8-27B. It features a 262K token context, hybrid attention architecture, and includes an unquantized vision tower. The model is optimized for on-device execution via Apple MLX and CUDA backends, occupying 8.60 GB on disk.
+description_cn: Bonsai 2 27B 是一款基于 Qwen3.8-27B 的三值（3 值）量化语言模型。具备 262K 上下文令牌支持、混合注意力架构，并包含未量化的视觉塔。该模型针对 Apple MLX 和 CUDA 后端进行了优化，以支持端侧执行，磁盘占用仅为 8.60 GB。
+context_length: 262144
 features:
   - ModalityTextIn
   - ModalityTextOut
@@ -14,6 +16,12 @@ identifiers:
   huggingface:
     - prism-ml/Ternary-Bonsai-2-27B-mlx-2bit
 provenance:
+  context_length:
+    source: official_model_card
+    url: https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-mlx-2bit/resolve/24b5937a4a104a44f790b6ccbd0c79b6fabd4299/README.md
+  description:
+    source: official_model_card
+    url: https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-mlx-2bit/resolve/24b5937a4a104a44f790b6ccbd0c79b6fabd4299/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-mlx-2bit
@@ -23,6 +31,9 @@ provenance:
   name:
     source: official_huggingface
     url: https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-mlx-2bit
+  reasoning.supported:
+    source: official_model_card
+    url: https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-mlx-2bit/resolve/24b5937a4a104a44f790b6ccbd0c79b6fabd4299/README.md
 upstream:
   huggingface:
     id: prism-ml/Ternary-Bonsai-2-27B-mlx-2bit
@@ -45,3 +56,5 @@ upstream:
       - base_model:finetune:Qwen/Qwen3.8-27B
       - license:apache-2.0
       - region:us
+reasoning:
+  supported: true

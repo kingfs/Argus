@@ -1,0 +1,49 @@
+schema_version: 2
+id: inclusionai/zwz2-27b-qwen3.8
+name: ZwZ2-27B-Qwen3.8
+provider: InclusionAI
+developer: inclusionai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8
+identifiers:
+  huggingface:
+    - inclusionAI/ZwZ2-27B-Qwen3.8
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8
+upstream:
+  huggingface:
+    id: inclusionAI/ZwZ2-27B-Qwen3.8
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen3_5
+      - image-text-to-text
+      - arxiv:2610.37037
+      - zwz2
+      - vision-language
+      - visual-reasoning
+      - reinforcement-learning
+      - grpo
+      - conversational
+      - en
+      - dataset:inclusionAI/ZwZ2-RL-VQA
+      - arxiv:2602.11858
+      - base_model:Qwen/Qwen3.8-27B
+      - base_model:finetune:Qwen/Qwen3.8-27B
+      - endpoints_compatible
+      - region:us

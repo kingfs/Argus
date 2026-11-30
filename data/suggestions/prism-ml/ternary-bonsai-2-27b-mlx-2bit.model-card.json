@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "prism-ml/ternary-bonsai-2-27b-mlx-2bit",
+  "status": "partially_accepted",
+  "created_at": "2026-11-30T10:44:37.147819879Z",
+  "source": {
+    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-mlx-2bit/resolve/24b5937a4a104a44f790b6ccbd0c79b6fabd4299/README.md",
+    "revision": "24b5937a4a104a44f790b6ccbd0c79b6fabd4299",
+    "sha256": "de80d3ee12c775970b758dcfd466738390a74a736d60c24ca9e4bb2428a8a4fc"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "context_length",
+      "value": 262144,
+      "evidence": "Context length    | 262K tokens (inherited from the base model; kept practical on-device by the predominantly linear-attention backbone) |",
+      "section": "Model Overview",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut",
+        "ModalityImageIn"
+      ],
+      "evidence": "...plus the 0.92 GB vision tower.",
+      "section": "Highlights",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.supported",
+      "value": true,
+      "evidence": "14 thinking-mode benchmarks",
+      "section": "Highlights",
+      "confidence": "high"
+    },
+    {
+      "field": "description",
+      "value": "Bonsai 2 27B is a ternary (3-value) quantized language model derived from Qwen3.8-27B. It features a 262K token context, hybrid attention architecture, and includes an unquantized vision tower. The model is optimized for on-device execution via Apple MLX and CUDA backends, occupying 8.60 GB on disk.",
+      "evidence": "Full 27B-class reasoning in ternary transformer weights — on everyday laptops",
+      "section": "Bonsai 2 27B",
+      "confidence": "high"
+    }
+  ]
+}

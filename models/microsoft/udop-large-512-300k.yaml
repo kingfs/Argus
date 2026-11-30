@@ -1,0 +1,39 @@
+schema_version: 2
+id: microsoft/udop-large-512-300k
+name: udop-large-512-300k
+provider: Microsoft
+developer: microsoft
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/microsoft/udop-large-512-300k
+identifiers:
+  huggingface:
+    - microsoft/udop-large-512-300k
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/microsoft/udop-large-512-300k
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/microsoft/udop-large-512-300k
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/microsoft/udop-large-512-300k
+upstream:
+  huggingface:
+    id: microsoft/udop-large-512-300k
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - udop
+      - image-text-to-text
+      - vision
+      - arxiv:2212.02623
+      - license:mit
+      - region:us

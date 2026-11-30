@@ -4,6 +4,8 @@ name: Ternary-Bonsai-2.5-27B-mlx-2bit
 provider: Prism ML
 developer: prism-ml
 lifecycle: candidate
+description: This Apple Silicon pack contains the 2-bit, group-128 Bonsai 2.5 27B language model and an FP16 vision tower. It supports text and image input. An optional v2 MTP head is included.
+description_cn: 此 Apple Silicon 封装包包含 Bonsai 2.5 27B 语言模型的 2 位、128 分组量化版本以及 FP16 视觉塔。支持文本和图片输入。附带可选的 v2 MTP 头。
 context_length: 0
 features:
   - ModalityImageIn
@@ -15,6 +17,9 @@ identifiers:
   huggingface:
     - prism-ml/Ternary-Bonsai-2.5-27B-mlx-2bit
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-mlx-2bit/resolve/aa432fd0e17612f6684e728d4d3c42b6656bcabb/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-mlx-2bit

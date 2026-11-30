@@ -3,8 +3,10 @@ id: prism-ml/ternary-bonsai-2-9b-mlx-2bit
 name: Ternary-Bonsai-2-9B-mlx-2bit
 provider: Prism ML
 developer: prism-ml
-lifecycle: candidate
-context_length: 0
+lifecycle: active
+description: A 9B-class vision-language model with ternary transformer weights, packed for MLX on Apple Silicon.
+description_cn: 一款 9B 级视觉语言模型，采用三值 Transformer 权重，专为 Apple Silicon 上的 MLX 封装。
+context_length: 262144
 features:
   - ModalityImageIn
   - ModalityTextIn
@@ -15,6 +17,12 @@ identifiers:
   huggingface:
     - prism-ml/Ternary-Bonsai-2-9B-mlx-2bit
 provenance:
+  context_length:
+    source: official_model_card
+    url: https://huggingface.co/prism-ml/Ternary-Bonsai-2-9B-mlx-2bit/resolve/f4e28a59531731c41b6dfac88cf271bd58f0a287/README.md
+  description:
+    source: official_model_card
+    url: https://huggingface.co/prism-ml/Ternary-Bonsai-2-9B-mlx-2bit/resolve/f4e28a59531731c41b6dfac88cf271bd58f0a287/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/prism-ml/Ternary-Bonsai-2-9B-mlx-2bit
@@ -24,6 +32,9 @@ provenance:
   name:
     source: official_huggingface
     url: https://huggingface.co/prism-ml/Ternary-Bonsai-2-9B-mlx-2bit
+  reasoning.supported:
+    source: official_model_card
+    url: https://huggingface.co/prism-ml/Ternary-Bonsai-2-9B-mlx-2bit/resolve/f4e28a59531731c41b6dfac88cf271bd58f0a287/README.md
 upstream:
   huggingface:
     id: prism-ml/Ternary-Bonsai-2-9B-mlx-2bit
@@ -46,3 +57,5 @@ upstream:
       - base_model:finetune:Qwen/Qwen3.5-9B
       - license:apache-2.0
       - region:us
+reasoning:
+  supported: true
