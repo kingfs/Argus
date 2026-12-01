@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1137,
-    "compiled": 660,
-    "candidates": 451,
+    "models": 1145,
+    "compiled": 663,
+    "candidates": 456,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
-    "identity_gaps": 141,
-    "unverified_identities": 257
+    "identity_gaps": 143,
+    "unverified_identities": 259
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1111,
+    "model": 1119,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 825,
-      "openrouter": 312
+      "official_huggingface": 831,
+      "openrouter": 314
     },
     "unverified": [
       {
@@ -60,6 +60,11 @@
       {
         "id": "alibaba/tongyi-deepresearch-30b-a3b",
         "provider": "qwen",
+        "source": "openrouter"
+      },
+      {
+        "id": "amazon/ergo-1.0",
+        "provider": "amazon",
         "source": "openrouter"
       },
       {
@@ -1148,6 +1153,11 @@
         "source": "openrouter"
       },
       {
+        "id": "stepfun/step-5",
+        "provider": "stepfun",
+        "source": "openrouter"
+      },
+      {
         "id": "tngtech/tng-r1t-chimera",
         "provider": "tngtech",
         "source": "openrouter"
@@ -1470,6 +1480,10 @@
     {
       "id": "alibaba/tongyi-deepresearch-30b-a3b",
       "provider": "qwen"
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "provider": "amazon"
     },
     {
       "id": "amazon/nova-2-lite-v1",
@@ -1942,6 +1956,10 @@
     {
       "id": "sakana/sakana-namazu",
       "provider": "sakana"
+    },
+    {
+      "id": "stepfun/step-5",
+      "provider": "stepfun"
     },
     {
       "id": "tngtech/tng-r1t-chimera",

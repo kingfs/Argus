@@ -21,12 +21,14 @@ features:
 aliases:
   - google/gemini-4-hydrogen:batch
   - ~google/gemini-flash-latest
+  - ~google/gemini-hydrogen-latest
 discovered_at: 2026-11-13T08:51:08.307537127Z
 identifiers:
   openrouter:
     - google/gemini-4-hydrogen
     - google/gemini-4-hydrogen:batch
     - ~google/gemini-flash-latest
+    - ~google/gemini-hydrogen-latest
 provenance:
   context_length:
     source: openrouter

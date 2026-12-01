@@ -1,0 +1,46 @@
+schema_version: 2
+id: inclusionai/qwen3.8-27b-ubtree
+name: Qwen3.8-27B-UBTree
+provider: InclusionAI
+developer: inclusionai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree
+identifiers:
+  huggingface:
+    - inclusionAI/Qwen3.8-27B-UBTree
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree
+upstream:
+  huggingface:
+    id: inclusionAI/Qwen3.8-27B-UBTree
+    pipeline_tag: text-generation
+    tags:
+      - sglang
+      - safetensors
+      - qwen3
+      - speculative-decoding
+      - tree-speculative-decoding
+      - ubtree
+      - dflash
+      - qwen3.8
+      - arxiv:2609.39972
+      - text-generation
+      - zh
+      - en
+      - base_model:Qwen/Qwen3.8-27B
+      - base_model:finetune:Qwen/Qwen3.8-27B
+      - license:mit
+      - region:us

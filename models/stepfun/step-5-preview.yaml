@@ -48,7 +48,6 @@ upstream:
     supported_parameters:
       - frequency_penalty
       - include_reasoning
-      - logprobs
       - max_tokens
       - min_p
       - presence_penalty
@@ -63,7 +62,6 @@ upstream:
       - tool_choice
       - tools
       - top_k
-      - top_logprobs
       - top_p
     input_modalities:
       - image
@@ -71,7 +69,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-10-30T07:50:14.556698174Z
+    fetched_at: 2026-12-01T18:12:48.44693928Z
   huggingface:
     id: stepfun-ai/Step-5-Preview
     revision: 364b3b03fed2477aa0953fe855a2c4c8c48ee3cc

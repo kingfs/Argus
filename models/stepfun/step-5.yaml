@@ -1,0 +1,73 @@
+schema_version: 2
+id: stepfun/step-5
+name: 'StepFun: Step 5'
+provider: Stepfun
+developer: stepfun
+lifecycle: candidate
+description: Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...
+description_cn: Step 5 是阶跃星辰（StepFun）最新的旗舰智能体模型，基于稀疏 MoE 架构构建，拥有 450 亿总参数和 270 亿激活参数。与 Step 5 Preview 相比，它在……方面有所……
+context_length: 1000000
+max_output: 64000
+features:
+  - CapChat
+  - CapFunctionCall
+  - CapJsonMode
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+  - ModalityVideoIn
+discovered_at: 2026-12-01T18:12:43.164208897Z
+identifiers:
+  openrouter:
+    - stepfun/step-5
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: stepfun/step-5-20261130
+    supported_parameters:
+      - frequency_penalty
+      - include_reasoning
+      - logprobs
+      - max_tokens
+      - reasoning
+      - reasoning_effort
+      - response_format
+      - stop
+      - structured_outputs
+      - temperature
+      - tools
+      - top_logprobs
+      - top_p
+    input_modalities:
+      - image
+      - text
+      - video
+    output_modalities:
+      - text
+    fetched_at: 2026-12-01T18:12:48.446743214Z
+reasoning:
+  supported: true
+  mandatory: true
+  default_effort: max
+  supported_efforts:
+    - high
+    - low
+    - max
+    - medium
+    - xhigh

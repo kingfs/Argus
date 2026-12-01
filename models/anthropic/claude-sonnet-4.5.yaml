@@ -35,7 +35,6 @@ upstream:
     canonical_slug: anthropic/claude-4.5-sonnet-20250929
     supported_parameters:
       - include_reasoning
-      - max_completion_tokens
       - max_tokens
       - reasoning
       - response_format
@@ -53,6 +52,6 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2025-01-31"
-    fetched_at: 2026-07-29T10:36:51.369576196Z
+    fetched_at: 2026-12-01T18:12:48.436706202Z
 reasoning:
   supported: true

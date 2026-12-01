@@ -1,0 +1,60 @@
+schema_version: 2
+id: amazon/ergo-1.0
+name: 'Amazon: Ergo 1.0'
+provider: Amazon
+developer: amazon
+description: Ergo 1.0 is an open-weight agentic reasoning model from Amazon, built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters....
+description_cn: Ergo 1.0 是亚马逊推出的一款开放权重智能体推理模型，专为构建企业级 AI 智能体和软件开发而设计。它是一款混合专家（MoE）模型，总参数量达 1.1 万亿，激活参数量为 550 亿。
+context_length: 1048568
+max_output: 131072
+features:
+  - CapChat
+  - ModalityTextIn
+  - ModalityTextOut
+discovered_at: 2026-12-01T18:12:43.16125434Z
+identifiers:
+  openrouter:
+    - amazon/ergo-1.0
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: amazon/ergo-1.0-20261201
+    supported_parameters:
+      - include_reasoning
+      - max_tokens
+      - reasoning
+      - reasoning_effort
+      - stop
+      - top_k
+    input_modalities:
+      - text
+    output_modalities:
+      - text
+    fetched_at: 2026-12-01T18:12:48.435187781Z
+reasoning:
+  supported: true
+  mandatory: true
+  default_enabled: true
+  default_effort: medium
+  supported_efforts:
+    - high
+    - low
+    - max
+    - medium
+    - xhigh

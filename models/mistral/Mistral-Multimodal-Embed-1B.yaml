@@ -1,0 +1,47 @@
+schema_version: 2
+id: mistral/mistral-multimodal-embed-1b
+name: Mistral-Multimodal-Embed-1B
+provider: Mistral
+developer: mistral
+lifecycle: candidate
+context_length: 0
+features:
+  - CapEmbedding
+  - ModalityTextIn
+links:
+  model_card: https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B
+identifiers:
+  huggingface:
+    - mistralai/Mistral-Multimodal-Embed-1B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B
+upstream:
+  huggingface:
+    id: mistralai/Mistral-Multimodal-Embed-1B
+    pipeline_tag: feature-extraction
+    tags:
+      - transformers
+      - safetensors
+      - mistral_contrastive
+      - video-text-retrieval
+      - text-to-video-retrieval
+      - image-text-retrieval
+      - zero-shot-classification
+      - contrastive
+      - embeddings
+      - multilingual
+      - custom_code
+      - sentence-transformers
+      - feature-extraction
+      - arxiv:2611.40240
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us

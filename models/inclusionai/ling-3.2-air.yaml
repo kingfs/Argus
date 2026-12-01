@@ -1,0 +1,92 @@
+schema_version: 2
+id: inclusionai/ling-3.2-air
+name: 'inclusionAI: Ling 3.2 Air'
+provider: Inclusionai
+developer: inclusionai
+lifecycle: active
+description: Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture...
+description_cn: Ling-3.2-air 是由 inclusionAI 打造的一款开放权重、原生多模态模型，旨在将计算效率与强大的推理能力、工作流自动化及专业文档理解能力相结合。该模型采用了混合线性 MoE 架构...
+context_length: 262144
+max_output: 32768
+features:
+  - CapChat
+  - CapFunctionCall
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+discovered_at: 2026-12-01T18:12:43.166180285Z
+links:
+  model_card: https://huggingface.co/inclusionAI/Ling-3.2-air
+identifiers:
+  huggingface:
+    - inclusionAI/Ling-3.2-air
+  openrouter:
+    - inclusionai/ling-3.2-air
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: inclusionai/ling-3.2-air-20261125
+    huggingface_id: inclusionAI/Ling-3.2-air
+    supported_parameters:
+      - frequency_penalty
+      - include_reasoning
+      - max_tokens
+      - min_p
+      - presence_penalty
+      - reasoning
+      - repetition_penalty
+      - seed
+      - stop
+      - temperature
+      - tool_choice
+      - tools
+      - top_k
+      - top_p
+    input_modalities:
+      - image
+      - text
+    output_modalities:
+      - text
+    fetched_at: 2026-12-01T18:12:48.43941981Z
+  huggingface:
+    id: inclusionAI/Ling-3.2-air
+    revision: ff099487f6f57165e6fa9386ad61fddfafc78b76
+    model_type: bailing_moe_v3_vl
+    architectures:
+      - BailingMoeV3VLForConditionalGeneration
+    license: mit
+    tags:
+      - bailing_moe_v3_vl
+      - custom_code
+      - eval-results
+      - fp8
+      - license:mit
+      - region:us
+      - safetensors
+    tokenizer_model_max_length: 262080
+    processor_class: BailingMM2Processor
+    chat_template_sha256: d1e86864b02e71cfa62ea10233b156c6ce1c41f4473728a6a75d61cff0206aa4
+    structured_files:
+      - config.json
+      - preprocessor_config.json
+      - tokenizer_config.json
+    fetched_at: 2026-12-01T18:12:48.849717388Z
+reasoning:
+  supported: true
+  default_enabled: true

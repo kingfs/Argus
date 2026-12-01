@@ -1,0 +1,65 @@
+schema_version: 2
+id: ibm-granite/granite-docling-v2-500m
+name: granite-docling-v2-500m
+provider: IBM Granite
+developer: ibm-granite
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/ibm-granite/granite-docling-v2-500m
+identifiers:
+  huggingface:
+    - ibm-granite/granite-docling-v2-500m
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/ibm-granite/granite-docling-v2-500m
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/ibm-granite/granite-docling-v2-500m
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/ibm-granite/granite-docling-v2-500m
+upstream:
+  huggingface:
+    id: ibm-granite/granite-docling-v2-500m
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - granite_docling
+      - image-text-to-text
+      - granite
+      - docling
+      - doclang
+      - ocr
+      - document-parsing
+      - document-conversion
+      - layout-analysis
+      - table-recognition
+      - formula-recognition
+      - vllm
+      - conversational
+      - en
+      - zh
+      - ja
+      - ko
+      - ar
+      - de
+      - es
+      - fr
+      - it
+      - nl
+      - pl
+      - pt
+      - arxiv:2611.37727
+      - arxiv:2305.03393
+      - base_model:ibm-granite/granite-4.0-350m
+      - base_model:finetune:ibm-granite/granite-4.0-350m
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us

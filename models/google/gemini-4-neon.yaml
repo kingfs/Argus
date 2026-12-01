@@ -20,11 +20,13 @@ features:
   - ModalityVideoIn
 aliases:
   - google/gemini-4-neon:batch
+  - ~google/gemini-neon-latest
 discovered_at: 2026-11-19T09:35:34.043407441Z
 identifiers:
   openrouter:
     - google/gemini-4-neon
     - google/gemini-4-neon:batch
+    - ~google/gemini-neon-latest
 provenance:
   context_length:
     source: openrouter

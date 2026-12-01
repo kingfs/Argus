@@ -3,10 +3,11 @@ id: baidu/unlimited-ocr
 name: Unlimited-OCR
 provider: Baidu ERNIE
 developer: baidu
-lifecycle: candidate
+lifecycle: active
 description: A multilingual OCR model for document parsing, supporting single image and multi-page PDF processing.
 description_cn: 用于文档解析的多语言 OCR 模型，支持单张图片和多页 PDF 处理。
-context_length: 0
+context_length: 32768
+max_output: 32768
 features:
   - ModalityImageIn
   - ModalityTextIn
@@ -17,6 +18,9 @@ identifiers:
   huggingface:
     - baidu/Unlimited-OCR
 provenance:
+  context_length:
+    source: official_model_card
+    url: https://huggingface.co/baidu/Unlimited-OCR/resolve/17613a82366d5139300f00cf8984aef90dbfe57f/README.md
   description:
     source: official_model_card
     url: https://huggingface.co/baidu/Unlimited-OCR/resolve/8249d20b2822a7d8a4c22c8d8c9069b5ac36bda3/README.md
@@ -26,6 +30,9 @@ provenance:
   id:
     source: official_huggingface
     url: https://huggingface.co/baidu/Unlimited-OCR
+  max_output:
+    source: official_model_card
+    url: https://huggingface.co/baidu/Unlimited-OCR/resolve/17613a82366d5139300f00cf8984aef90dbfe57f/README.md
   name:
     source: official_huggingface
     url: https://huggingface.co/baidu/Unlimited-OCR
