@@ -3,8 +3,10 @@ id: prime-intellect/qwen3-4b-instruct-2507-untied
 name: Qwen3-4B-Instruct-2507-untied
 provider: Prime Intellect
 developer: prime-intellect
-lifecycle: candidate
-context_length: 0
+lifecycle: active
+description: Untied copy of Qwen3-4B-Instruct-2507 with lm_head.weight stored as a copy of the input embedding and tie_word_embeddings set to false, allowing trainers that do not support tied LM heads to load it.
+description_cn: Qwen3-4B-Instruct-2507 的非绑定（untied）副本，其 lm_head.weight 存储为输入嵌入的副本且 tie_word_embeddings 设置为 false，允许不支持绑定语言模型头的训练器加载该模型。
+context_length: 262144
 features:
   - ModalityTextIn
   - ModalityTextOut
@@ -14,6 +16,12 @@ identifiers:
   huggingface:
     - PrimeIntellect/Qwen3-4B-Instruct-2507-untied
 provenance:
+  context_length:
+    source: official_model_card
+    url: https://huggingface.co/PrimeIntellect/Qwen3-4B-Instruct-2507-untied/resolve/d9c06b95291698f8e4df59a3df0100efa2bed76a/README.md
+  description:
+    source: official_model_card
+    url: https://huggingface.co/PrimeIntellect/Qwen3-4B-Instruct-2507-untied/resolve/d9c06b95291698f8e4df59a3df0100efa2bed76a/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/PrimeIntellect/Qwen3-4B-Instruct-2507-untied
@@ -23,6 +31,9 @@ provenance:
   name:
     source: official_huggingface
     url: https://huggingface.co/PrimeIntellect/Qwen3-4B-Instruct-2507-untied
+  reasoning.supported:
+    source: official_model_card
+    url: https://huggingface.co/PrimeIntellect/Qwen3-4B-Instruct-2507-untied/resolve/d9c06b95291698f8e4df59a3df0100efa2bed76a/README.md
 upstream:
   huggingface:
     id: PrimeIntellect/Qwen3-4B-Instruct-2507-untied
@@ -38,3 +49,5 @@ upstream:
       - text-generation-inference
       - endpoints_compatible
       - region:us
+reasoning:
+  supported: false

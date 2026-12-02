@@ -1,0 +1,45 @@
+schema_version: 2
+id: nvidia/asenavln-4b
+name: asenavln-4b
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/asenavln-4b
+identifiers:
+  huggingface:
+    - nvidia/asenavln-4b
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/asenavln-4b
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/asenavln-4b
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/asenavln-4b
+upstream:
+  huggingface:
+    id: nvidia/asenavln-4b
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen3_vl
+      - image-text-to-text
+      - vision-language-navigation
+      - embodied-ai
+      - robotics
+      - conversational
+      - arxiv:2609.39207
+      - base_model:Qwen/Qwen3-VL-4B-Instruct
+      - base_model:finetune:Qwen/Qwen3-VL-4B-Instruct
+      - license:other
+      - endpoints_compatible
+      - region:us

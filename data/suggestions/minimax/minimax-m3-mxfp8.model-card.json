@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "minimax/minimax-m3-mxfp8",
+  "status": "partially_accepted",
+  "created_at": "2026-12-02T23:28:20.924932026Z",
+  "source": {
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3-MXFP8/resolve/d2be410f483297907301ec94fdf0ca5385f9b169/README.md",
+    "revision": "d2be410f483297907301ec94fdf0ca5385f9b169",
+    "sha256": "e28de4a5cee927c59e845233c112a4a31370a792a1ae7714dcc5f4cdde1ba645"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "MiniMax-M3-MXFP8 is the MXFP8 quantized variant of MiniMax-M3, a native multimodal model with 1M context, ~428B parameters, and ~23B activated parameters. It supports text, image, and video input with text output.",
+      "evidence": "MiniMax-M3-MXFP8 is the MXFP8 quantized variant of [MiniMax-M3](https://huggingface.co/MiniMaxAI/MiniMax-M3), a native multimodal model with 1M context. It has ~428B parameters and ~23B activated parameters.",
+      "section": "How to Use",
+      "confidence": "high"
+    },
+    {
+      "field": "context_length",
+      "value": 1000000,
+      "evidence": "a native multimodal model with 1M context.",
+      "section": "How to Use",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut",
+        "ModalityImageIn",
+        "ModalityVideoIn"
+      ],
+      "evidence": "enabling deeper semantic fusion across text, image, and video",
+      "section": "How to Use",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.supported",
+      "value": true,
+      "evidence": "M3 supports three reasoning modes through the thinking parameter",
+      "section": "How to Use",
+      "confidence": "high"
+    }
+  ]
+}

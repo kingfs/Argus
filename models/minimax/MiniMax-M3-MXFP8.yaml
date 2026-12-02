@@ -3,8 +3,10 @@ id: minimax/minimax-m3-mxfp8
 name: MiniMax-M3-MXFP8
 provider: MiniMax
 developer: minimax
-lifecycle: candidate
-context_length: 0
+lifecycle: active
+description: MiniMax-M3-MXFP8 is the MXFP8 quantized variant of MiniMax-M3, a native multimodal model with 1M context, ~428B parameters, and ~23B activated parameters. It supports text, image, and video input with text output.
+description_cn: MiniMax-M3-MXFP8 是 MiniMax-M3 的 MXFP8 量化版本，MiniMax-M3 是一款原生多模态模型，拥有 100 万 token 上下文窗口，总参数量约 4280 亿，激活参数量约 230 亿。它支持文本、图像和视频输入，输出文本。
+context_length: 1000000
 features:
   - ModalityImageIn
   - ModalityTextIn
@@ -15,6 +17,12 @@ identifiers:
   huggingface:
     - MiniMaxAI/MiniMax-M3-MXFP8
 provenance:
+  context_length:
+    source: official_model_card
+    url: https://huggingface.co/MiniMaxAI/MiniMax-M3-MXFP8/resolve/d2be410f483297907301ec94fdf0ca5385f9b169/README.md
+  description:
+    source: official_model_card
+    url: https://huggingface.co/MiniMaxAI/MiniMax-M3-MXFP8/resolve/d2be410f483297907301ec94fdf0ca5385f9b169/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/MiniMaxAI/MiniMax-M3-MXFP8
@@ -24,6 +32,9 @@ provenance:
   name:
     source: official_huggingface
     url: https://huggingface.co/MiniMaxAI/MiniMax-M3-MXFP8
+  reasoning.supported:
+    source: official_model_card
+    url: https://huggingface.co/MiniMaxAI/MiniMax-M3-MXFP8/resolve/d2be410f483297907301ec94fdf0ca5385f9b169/README.md
 upstream:
   huggingface:
     id: MiniMaxAI/MiniMax-M3-MXFP8
@@ -47,3 +58,5 @@ upstream:
       - endpoints_compatible
       - mxfp8
       - region:us
+reasoning:
+  supported: true

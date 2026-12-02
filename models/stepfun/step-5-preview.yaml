@@ -54,10 +54,8 @@ upstream:
       - reasoning
       - reasoning_effort
       - repetition_penalty
-      - response_format
       - seed
       - stop
-      - structured_outputs
       - temperature
       - tool_choice
       - tools
@@ -69,7 +67,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-12-01T18:12:48.44693928Z
+    fetched_at: 2026-12-02T23:28:16.910523459Z
   huggingface:
     id: stepfun-ai/Step-5-Preview
     revision: 364b3b03fed2477aa0953fe855a2c4c8c48ee3cc

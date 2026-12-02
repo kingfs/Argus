@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "prime-intellect/qwen3-4b-instruct-2507-untied",
+  "status": "partially_accepted",
+  "created_at": "2026-12-02T23:29:24.996107707Z",
+  "source": {
+    "url": "https://huggingface.co/PrimeIntellect/Qwen3-4B-Instruct-2507-untied/resolve/d9c06b95291698f8e4df59a3df0100efa2bed76a/README.md",
+    "revision": "d9c06b95291698f8e4df59a3df0100efa2bed76a",
+    "sha256": "5c1ba6df9bc7d9f01300b385cf27fb3a91aef6cf9eb351e35fbf7d2050a5ff3f"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "Untied copy of Qwen3-4B-Instruct-2507 with lm_head.weight stored as a copy of the input embedding and tie_word_embeddings set to false, allowing trainers that do not support tied LM heads to load it.",
+      "evidence": "Untied copy of [Qwen/Qwen3-4B-Instruct-2507]. Same weights; lm_head.weight is stored as a copy of the input embedding and tie_word_embeddings is false",
+      "section": "Qwen3-4B-Instruct-2507",
+      "confidence": "high"
+    },
+    {
+      "field": "context_length",
+      "value": 262144,
+      "evidence": "Context Length: 262,144 natively.",
+      "section": "Model Overview",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut"
+      ],
+      "evidence": "Type: Causal Language Models",
+      "section": "Model Overview",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.supported",
+      "value": false,
+      "evidence": "This model supports only non-thinking mode and does not generate think blocks in its output.",
+      "section": "Model Overview",
+      "confidence": "high"
+    }
+  ]
+}

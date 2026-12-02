@@ -3,8 +3,10 @@ id: prime-intellect/qwen3.5-4b-untied
 name: Qwen3.5-4B-untied
 provider: Prime Intellect
 developer: prime-intellect
-lifecycle: candidate
-context_length: 0
+lifecycle: active
+description: 'Untied copy of Qwen/Qwen3.5-4B. Uses untied word embeddings (lm_head copied from input embedding) to support trainers without tied LM head support (e.g., prime-rl). Pipeline tag: image-text-to-text. License: Apache-2.0.'
+description_cn: Qwen/Qwen3.5-4B 的非绑定（untied）副本。使用非绑定词嵌入（lm_head 从输入嵌入复制）以支持不支持绑定语言模型头的训练器（例如 prime-rl）。流水线标签：image-text-to-text。许可证：Apache-2.0。
+context_length: 262144
 features:
   - ModalityImageIn
   - ModalityTextIn
@@ -15,6 +17,12 @@ identifiers:
   huggingface:
     - PrimeIntellect/Qwen3.5-4B-untied
 provenance:
+  context_length:
+    source: official_model_card
+    url: https://huggingface.co/PrimeIntellect/Qwen3.5-4B-untied/resolve/4b51a093e5ac9290efe692322cc716d4c73adb5b/README.md
+  description:
+    source: official_model_card
+    url: https://huggingface.co/PrimeIntellect/Qwen3.5-4B-untied/resolve/4b51a093e5ac9290efe692322cc716d4c73adb5b/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/PrimeIntellect/Qwen3.5-4B-untied

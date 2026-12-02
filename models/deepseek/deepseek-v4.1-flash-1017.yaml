@@ -17,6 +17,7 @@ features:
   - ModalityTextOut
 aliases:
   - deepseek/deepseek-v4.1-flash-1017:batch
+  - deepseek/deepseek-v4.1-flash-1017:tee
   - ~deepseek/deepseek-flash-latest
 discovered_at: 2026-10-18T06:43:14.956433528Z
 links:
@@ -27,6 +28,7 @@ identifiers:
   openrouter:
     - deepseek/deepseek-v4.1-flash-1017
     - deepseek/deepseek-v4.1-flash-1017:batch
+    - deepseek/deepseek-v4.1-flash-1017:tee
     - ~deepseek/deepseek-flash-latest
 provenance:
   context_length:

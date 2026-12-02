@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1145,
-    "compiled": 663,
-    "candidates": 456,
+    "models": 1151,
+    "compiled": 667,
+    "candidates": 458,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
     "identity_gaps": 143,
-    "unverified_identities": 259
+    "unverified_identities": 260
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1119,
+    "model": 1125,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 831,
-      "openrouter": 314
+      "official_huggingface": 836,
+      "openrouter": 315
     },
     "unverified": [
       {
@@ -1313,6 +1313,11 @@
         "source": "openrouter"
       },
       {
+        "id": "z-ai/glm-5.4",
+        "provider": "zai",
+        "source": "openrouter"
+      },
+      {
         "id": "z-ai/glm-5v-turbo",
         "provider": "zai",
         "source": "openrouter"
@@ -1480,10 +1485,6 @@
     {
       "id": "alibaba/tongyi-deepresearch-30b-a3b",
       "provider": "qwen"
-    },
-    {
-      "id": "amazon/ergo-1.0",
-      "provider": "amazon"
     },
     {
       "id": "amazon/nova-2-lite-v1",
@@ -2015,6 +2016,10 @@
     },
     {
       "id": "z-ai/glm-5.3-prime",
+      "provider": "zai"
+    },
+    {
+      "id": "z-ai/glm-5.4",
       "provider": "zai"
     },
     {

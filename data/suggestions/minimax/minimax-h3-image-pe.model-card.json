@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "minimax/minimax-h3-image-pe",
+  "status": "partially_accepted",
+  "created_at": "2026-12-02T23:28:42.459128866Z",
+  "source": {
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE/resolve/35603d4b63949afa12cb098227fffefedf081afa/README.md",
+    "revision": "35603d4b63949afa12cb098227fffefedf081afa",
+    "sha256": "947aeace122cc00cc863210c25d9e51a1e5df011331df74fd253870043820c03"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "MiniMax-H3-Image-PE provides prompt expansion (PE) for MiniMax-H3-Image. It turns a short request into a detailed description of the intended image, together with an aspect-ratio recommendation for image generation.",
+      "evidence": "MiniMax-H3-Image-PE provides prompt expansion (PE) for\n[MiniMax-H3-Image]. It turns a short request into a detailed description of the intended image,\ntogether with an aspect-ratio recommendation for image generation",
+      "section": "## Introduction",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut"
+      ],
+      "evidence": "It turns a short request into a detailed description of the intended image,\ntogether with an aspect-ratio recommendation for image generation",
+      "section": "## Introduction",
+      "confidence": "high"
+    },
+    {
+      "field": "max_output",
+      "value": 4096,
+      "evidence": "`max_tokens` | 4096, including thinking and the final answer |",
+      "section": "### Request parameters",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.supported",
+      "value": true,
+      "evidence": "`enable_thinking` / `preserve_thinking` | `true` / `true` |",
+      "section": "### Request parameters",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.parser",
+      "value": "qwen3",
+      "evidence": "sglang serve \\ ... --reasoning-parser qwen3",
+      "section": "### Serve MiniMax-H3-Image-PE",
+      "confidence": "high"
+    }
+  ]
+}

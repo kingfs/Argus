@@ -1,0 +1,83 @@
+schema_version: 2
+id: z-ai/glm-5.4
+name: 'Z.ai: GLM 5.4'
+provider: Z-Ai
+developer: zai
+lifecycle: candidate
+description: GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.
+description_cn: GLM-5.4 是智谱 AI（Z.ai）首款具备原生视觉能力的旗舰模型，采用智谱 AI 首款循环 Transformer（Loop Transformer）架构，具备增强的推理和通用编程能力。
+context_length: 1048576
+max_output: 943718
+features:
+  - CapChat
+  - CapFunctionCall
+  - CapJsonMode
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+  - ModalityVideoIn
+aliases:
+  - ~z-ai/glm-latest
+discovered_at: 2026-12-02T23:28:09.861664385Z
+identifiers:
+  openrouter:
+    - z-ai/glm-5.4
+    - ~z-ai/glm-latest
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: z-ai/glm-5.4-20261202
+    huggingface_id: zai-org/GLM-5.4
+    supported_parameters:
+      - frequency_penalty
+      - include_reasoning
+      - logit_bias
+      - logprobs
+      - max_tokens
+      - min_p
+      - presence_penalty
+      - reasoning
+      - reasoning_effort
+      - repetition_penalty
+      - response_format
+      - seed
+      - stop
+      - structured_outputs
+      - temperature
+      - tool_choice
+      - tools
+      - top_k
+      - top_logprobs
+      - top_p
+    input_modalities:
+      - image
+      - text
+      - video
+    output_modalities:
+      - text
+    fetched_at: 2026-12-02T23:28:16.912803459Z
+reasoning:
+  supported: true
+  mandatory: true
+  default_enabled: true
+  default_effort: max
+  supported_efforts:
+    - high
+    - low
+    - max

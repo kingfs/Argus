@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "prime-intellect/qwen3.5-0.8b-reverse-text-sft",
+  "status": "partially_accepted",
+  "created_at": "2026-12-02T23:29:03.475363215Z",
+  "source": {
+    "url": "https://huggingface.co/PrimeIntellect/Qwen3.5-0.8B-Reverse-Text-SFT/resolve/09b3d0a96d285c56fa049369cf201335b82537b9/README.md",
+    "revision": "09b3d0a96d285c56fa049369cf201335b82537b9",
+    "sha256": "91053244501d905b11aa996b969ead72f2f0bc45268fde4e20576a467ccc895a"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "A short SFT fine-tune of Qwen/Qwen3.5-0.8B on PrimeIntellect/Reverse-Text-SFT. It is a small, deliberately under-trained starting point for reverse-text RL, intended for prime-rl CI tests and not for general use.",
+      "evidence": "A short SFT fine-tune of [`Qwen/Qwen3.5-0.8B`](https://huggingface.co/Qwen/Qwen3.5-0.8B) on [`PrimeIntellect/Reverse-Text-SFT`](https://huggingface.co/datasets/PrimeIntellect/Reverse-Text-SFT).",
+      "section": "Qwen3.5-0.8B-Reverse-Text-SFT",
+      "confidence": "high"
+    },
+    {
+      "field": "context_length",
+      "value": 4096,
+      "evidence": "seq_len = 4096",
+      "section": "Recipe",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut",
+        "ModalityImageIn"
+      ],
+      "evidence": "Weights include the (frozen, unchanged) vision tower, so the checkpoint loads as `Qwen3_5ForConditionalGeneration` like the base model.",
+      "section": "Recipe",
+      "confidence": "medium"
+    }
+  ]
+}

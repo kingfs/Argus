@@ -12,7 +12,11 @@ features:
   - ModalityTextIn
   - ModalityTextOut
 discovered_at: 2026-12-01T18:12:43.16125434Z
+links:
+  model_card: https://huggingface.co/Amazon-FMR/Ergo
 identifiers:
+  huggingface:
+    - Amazon-FMR/Ergo
   openrouter:
     - amazon/ergo-1.0
 provenance:
@@ -35,18 +39,64 @@ provenance:
 upstream:
   openrouter:
     canonical_slug: amazon/ergo-1.0-20261201
+    huggingface_id: Amazon-FMR/Ergo
     supported_parameters:
+      - frequency_penalty
       - include_reasoning
+      - logit_bias
+      - logprobs
       - max_tokens
+      - min_p
+      - parallel_tool_calls
+      - presence_penalty
       - reasoning
-      - reasoning_effort
+      - repetition_penalty
+      - response_format
+      - seed
       - stop
+      - structured_outputs
+      - temperature
+      - tool_choice
+      - tools
       - top_k
+      - top_logprobs
+      - top_p
     input_modalities:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-01T18:12:48.435187781Z
+    fetched_at: 2026-12-02T23:28:16.903833524Z
+  huggingface:
+    id: Amazon-FMR/Ergo
+    revision: 746d7568105afa62f08e88f7632cef007897e1be
+    pipeline_tag: text-generation
+    model_type: ergo
+    architectures:
+      - ErgoForCausalLM
+    license: other
+    tags:
+      - 8-bit
+      - base_model:Amazon-FMR/Ergo-bf16
+      - base_model:quantized:Amazon-FMR/Ergo-bf16
+      - coding
+      - conversational
+      - en
+      - endpoints_compatible
+      - ergo
+      - eval-results
+      - license:other
+      - moe
+      - mxfp4
+      - region:us
+      - safetensors
+      - text-generation
+      - transformers
+    config_context_length: 1048576
+    tokenizer_model_max_length: 1048576
+    structured_files:
+      - config.json
+      - tokenizer_config.json
+    fetched_at: 2026-12-02T23:28:17.480211379Z
 reasoning:
   supported: true
   mandatory: true

@@ -4,7 +4,10 @@ name: MiniMax-H3-Image-PE
 provider: MiniMax
 developer: minimax
 lifecycle: candidate
+description: MiniMax-H3-Image-PE provides prompt expansion (PE) for MiniMax-H3-Image. It turns a short request into a detailed description of the intended image, together with an aspect-ratio recommendation for image generation.
+description_cn: MiniMax-H3-Image-PE 为 MiniMax-H3-Image 提供提示词扩展（PE）功能。它将简短的请求转化为详细描述预期图像的内容，并为图像生成提供宽高比建议。
 context_length: 0
+max_output: 4096
 features:
   - ModalityTextIn
   - ModalityTextOut
@@ -14,15 +17,24 @@ identifiers:
   huggingface:
     - MiniMaxAI/MiniMax-H3-Image-PE
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE/resolve/35603d4b63949afa12cb098227fffefedf081afa/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE
   id:
     source: official_huggingface
     url: https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE
+  max_output:
+    source: official_model_card
+    url: https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE/resolve/35603d4b63949afa12cb098227fffefedf081afa/README.md
   name:
     source: official_huggingface
     url: https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE
+  reasoning.supported:
+    source: official_model_card
+    url: https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE/resolve/35603d4b63949afa12cb098227fffefedf081afa/README.md
 upstream:
   huggingface:
     id: MiniMaxAI/MiniMax-H3-Image-PE
@@ -47,3 +59,5 @@ upstream:
       - 8-bit
       - modelopt
       - region:us
+reasoning:
+  supported: true

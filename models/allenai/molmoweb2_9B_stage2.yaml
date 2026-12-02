@@ -1,0 +1,50 @@
+schema_version: 2
+id: allenai/molmoweb2_9b_stage2
+name: molmoweb2_9B_stage2
+provider: Allen Institute for AI
+developer: allenai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/allenai/molmoweb2_9B_stage2
+identifiers:
+  huggingface:
+    - allenai/molmoweb2_9B_stage2
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/allenai/molmoweb2_9B_stage2
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/allenai/molmoweb2_9B_stage2
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/allenai/molmoweb2_9B_stage2
+upstream:
+  huggingface:
+    id: allenai/molmoweb2_9B_stage2
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen3_5
+      - image-text-to-text
+      - multimodal
+      - web-agent
+      - computer-use
+      - browser-automation
+      - molmoweb
+      - conversational
+      - en
+      - dataset:allenai/MolmoWebMix2
+      - dataset:allenai/MolmoWebMix2-VQA
+      - dataset:allenai/MolmoWebMix2-Grounding
+      - base_model:Qwen/Qwen3.5-9B
+      - base_model:finetune:Qwen/Qwen3.5-9B
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us
