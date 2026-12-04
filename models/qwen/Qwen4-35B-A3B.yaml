@@ -1,0 +1,38 @@
+schema_version: 2
+id: qwen/qwen4-35b-a3b
+name: Qwen4-35B-A3B
+provider: Qwen
+developer: qwen
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/Qwen/Qwen4-35B-A3B
+identifiers:
+  huggingface:
+    - Qwen/Qwen4-35B-A3B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+upstream:
+  huggingface:
+    id: Qwen/Qwen4-35B-A3B
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen4_moe
+      - image-text-to-text
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us

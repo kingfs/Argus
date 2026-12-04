@@ -63,6 +63,7 @@ upstream:
       - response_format
       - seed
       - stop
+      - strict_tool_schemas
       - structured_outputs
       - temperature
       - tool_choice
@@ -77,7 +78,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-11-27T10:13:48.953502331Z
+    fetched_at: 2026-12-04T02:37:42.673076433Z
   huggingface:
     id: Qwen/Qwen3.8-27B
     revision: 1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0

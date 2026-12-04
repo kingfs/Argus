@@ -44,6 +44,7 @@ upstream:
       - response_format
       - seed
       - stop
+      - strict_tool_schemas
       - structured_outputs
       - temperature
       - tool_choice
@@ -62,4 +63,4 @@ upstream:
     output_modalities:
       - image
       - text
-    fetched_at: 2026-10-30T07:50:14.554415573Z
+    fetched_at: 2026-12-04T02:37:42.671669925Z

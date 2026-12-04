@@ -4,6 +4,8 @@ name: Qwen3.5-0.8B-Reverse-Text-RL
 provider: Prime Intellect
 developer: prime-intellect
 lifecycle: candidate
+description: A short RL fine-tune of PrimeIntellect/Qwen3.5-0.8B-Reverse-Text-SFT on the reverse-text environment with prime-rl. It is meant as the frozen teacher / sampler for prime-rl CI tests of on-policy distillation and RL-SFT. It is not meant for general use.
+description_cn: 基于 PrimeIntellect/Qwen3.5-0.8B-Reverse-Text-SFT 在反向文本环境中使用 prime-rl 进行的短暂强化学习微调。旨在用作 prime-rl 中基于策略的蒸馏和 RL-SFT CI 测试的冻结教师模型/采样器。不用于通用目的。
 context_length: 0
 features:
   - ModalityImageIn
@@ -15,6 +17,9 @@ identifiers:
   huggingface:
     - PrimeIntellect/Qwen3.5-0.8B-Reverse-Text-RL
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/PrimeIntellect/Qwen3.5-0.8B-Reverse-Text-RL/resolve/b0e7cfd15174224663038786388cfc9e55899073/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/PrimeIntellect/Qwen3.5-0.8B-Reverse-Text-RL

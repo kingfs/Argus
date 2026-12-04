@@ -37,8 +37,10 @@ upstream:
       - presence_penalty
       - reasoning
       - repetition_penalty
+      - response_format
       - seed
       - stop
+      - structured_outputs
       - temperature
       - tool_choice
       - tools
@@ -51,7 +53,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-12-02T23:28:16.911688892Z
+    fetched_at: 2026-12-04T02:37:42.67472635Z
   huggingface:
     id: XiaomiMiMo/MiMo-V2.6-Flash-MOPD
     pipeline_tag: text-generation

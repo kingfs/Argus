@@ -4,6 +4,8 @@ name: Qwen3-0.6B-untied
 provider: Prime Intellect
 developer: prime-intellect
 lifecycle: candidate
+description: Untied copy of PrimeIntellect/Qwen3-0.6B with the same weights. It is a clone of Qwen/Qwen3-0.6B with a multi-turn, tool-call compatible chat template.
+description_cn: PrimeIntellect/Qwen3-0.6B 的解耦副本，拥有相同的权重。它是 Qwen/Qwen3-0.6B 的克隆，配有支持多轮对话和工具调用的聊天模板。
 context_length: 0
 features:
   - ModalityTextIn
@@ -14,6 +16,9 @@ identifiers:
   huggingface:
     - PrimeIntellect/Qwen3-0.6B-untied
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/PrimeIntellect/Qwen3-0.6B-untied/resolve/057ced28ffc1163a5031cf56595e36d5cd4e528a/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/PrimeIntellect/Qwen3-0.6B-untied

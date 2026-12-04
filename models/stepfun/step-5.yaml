@@ -40,18 +40,25 @@ provenance:
 upstream:
   openrouter:
     canonical_slug: stepfun/step-5-20261130
+    huggingface_id: stepfun-ai/Step-5
     supported_parameters:
       - frequency_penalty
       - include_reasoning
+      - logit_bias
       - logprobs
       - max_tokens
+      - min_p
+      - presence_penalty
       - reasoning
       - reasoning_effort
+      - repetition_penalty
       - response_format
       - stop
       - structured_outputs
       - temperature
+      - tool_choice
       - tools
+      - top_k
       - top_logprobs
       - top_p
     input_modalities:
@@ -60,7 +67,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-12-01T18:12:48.446743214Z
+    fetched_at: 2026-12-04T02:37:42.673580631Z
 reasoning:
   supported: true
   mandatory: true

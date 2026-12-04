@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1151,
+    "models": 1157,
     "compiled": 667,
-    "candidates": 458,
+    "candidates": 464,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
-    "identity_gaps": 143,
-    "unverified_identities": 260
+    "identity_gaps": 144,
+    "unverified_identities": 261
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1125,
+    "model": 1131,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 836,
-      "openrouter": 315
+      "official_huggingface": 841,
+      "openrouter": 316
     },
     "unverified": [
       {
@@ -544,6 +544,11 @@
       },
       {
         "id": "minimax/minimax-m2-her",
+        "provider": "minimax",
+        "source": "openrouter"
+      },
+      {
+        "id": "minimax/minimax-m4",
         "provider": "minimax",
         "source": "openrouter"
       },
@@ -1772,6 +1777,10 @@
     },
     {
       "id": "minimax/minimax-m2-her",
+      "provider": "minimax"
+    },
+    {
+      "id": "minimax/minimax-m4",
       "provider": "minimax"
     },
     {

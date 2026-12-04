@@ -4,6 +4,8 @@ name: granite-4.1-8b-llmon-preview
 provider: IBM Granite
 developer: ibm-granite
 lifecycle: candidate
+description: An 8B-parameter instruct model fine-tuned from Granite-4.1-8B-base to consume prompts in LLMON (LLM Object Notation) instead of a conventional chat template. It supports tool calling and is designed for AI assistants, RAG, and settings requiring explicit boundaries between trusted instructions and untrusted material.
+description_cn: 基于 Granite-4.1-8B-base 微调的 8B 参数指令模型，用于处理 LLMON（LLM Object Notation）格式的提示，而非传统聊天模板。支持工具调用，专为 AI 助手、RAG 及需要明确区分可信指令与不可信材料的应用场景设计。
 context_length: 0
 features:
   - ModalityTextIn
@@ -14,6 +16,9 @@ identifiers:
   huggingface:
     - ibm-granite/granite-4.1-8b-llmon-preview
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/ibm-granite/granite-4.1-8b-llmon-preview/resolve/e1787b0329a1abf7e58337a9988a68884a5ec629/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/ibm-granite/granite-4.1-8b-llmon-preview

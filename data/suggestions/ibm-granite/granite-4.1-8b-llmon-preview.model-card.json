@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "ibm-granite/granite-4.1-8b-llmon-preview",
+  "status": "partially_accepted",
+  "created_at": "2026-12-04T02:39:09.366557036Z",
+  "source": {
+    "url": "https://huggingface.co/ibm-granite/granite-4.1-8b-llmon-preview/resolve/e1787b0329a1abf7e58337a9988a68884a5ec629/README.md",
+    "revision": "e1787b0329a1abf7e58337a9988a68884a5ec629",
+    "sha256": "8ad0f8b897194b501c50494982aee9c2c6a0107ba1d8e8ab690dfc8ac64c5e58"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "An 8B-parameter instruct model fine-tuned from Granite-4.1-8B-base to consume prompts in LLMON (LLM Object Notation) instead of a conventional chat template. It supports tool calling and is designed for AI assistants, RAG, and settings requiring explicit boundaries between trusted instructions and untrusted material.",
+      "evidence": "Granite-4.1-8B-LLMON-preview is an 8B-parameter instruct model fine-tuned from [*Granite-4.1-8B-base*]... to consume prompts in [**LLMON** (LLM Object Notation)]... instead of a conventional chat template.",
+      "section": "Model Summary",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "CapFunctionCall",
+        "ModalityTextIn",
+        "ModalityTextOut"
+      ],
+      "evidence": "It is particularly suited to settings where a prompt mixes trusted instructions with untrusted material... and the boundary between the two must be explicit.",
+      "section": "Intended use",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "CapFunctionCall"
+      ],
+      "evidence": "Granite-4.1-8B-LLMON-preview comes with enhanced tool calling capabilities, enabling seamless integration with external functions and APIs.",
+      "section": "Tool-calling",
+      "confidence": "high"
+    }
+  ]
+}

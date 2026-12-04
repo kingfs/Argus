@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "prime-intellect/qwen3-0.6b-untied",
+  "status": "partially_accepted",
+  "created_at": "2026-12-04T02:38:25.506424356Z",
+  "source": {
+    "url": "https://huggingface.co/PrimeIntellect/Qwen3-0.6B-untied/resolve/057ced28ffc1163a5031cf56595e36d5cd4e528a/README.md",
+    "revision": "057ced28ffc1163a5031cf56595e36d5cd4e528a",
+    "sha256": "77b0cd17c2f203e8150c70fd397a55d6050d5c30cc9f81a07501ef85e5582134"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "Untied copy of PrimeIntellect/Qwen3-0.6B with the same weights. It is a clone of Qwen/Qwen3-0.6B with a multi-turn, tool-call compatible chat template.",
+      "evidence": "Untied copy of PrimeIntellect/Qwen3-0.6B... This is a clone of Qwen/Qwen3-0.6B with a multi-turn, tool-call compatible chat template.",
+      "section": "N/A",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut"
+      ],
+      "evidence": "pipeline_tag: text-generation",
+      "section": "N/A",
+      "confidence": "high"
+    }
+  ]
+}

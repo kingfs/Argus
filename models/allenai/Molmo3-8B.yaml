@@ -1,0 +1,50 @@
+schema_version: 2
+id: allenai/molmo3-8b
+name: Molmo3-8B
+provider: Allen Institute for AI
+developer: allenai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/allenai/Molmo3-8B
+identifiers:
+  huggingface:
+    - allenai/Molmo3-8B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/allenai/Molmo3-8B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/allenai/Molmo3-8B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/allenai/Molmo3-8B
+upstream:
+  huggingface:
+    id: allenai/Molmo3-8B
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - molmo3
+      - image-text-to-text
+      - multimodal
+      - olmo
+      - molmo
+      - spatial
+      - 3d
+      - grounding
+      - segmentation
+      - conversational
+      - custom_code
+      - en
+      - base_model:Qwen/Qwen3-8B
+      - base_model:finetune:Qwen/Qwen3-8B
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us

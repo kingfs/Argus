@@ -29,7 +29,6 @@ upstream:
       - frequency_penalty
       - include_reasoning
       - logit_bias
-      - logprobs
       - max_completion_tokens
       - max_tokens
       - min_p
@@ -45,13 +44,12 @@ upstream:
       - tool_choice
       - tools
       - top_k
-      - top_logprobs
       - top_p
     input_modalities:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-08-15T02:42:20.265550034Z
+    fetched_at: 2026-12-04T02:37:42.66673638Z
   huggingface:
     id: deepseek-ai/DeepSeek-V4-Pro
     revision: b5968e9190ef611bbf34a7229255be88a0e937c1

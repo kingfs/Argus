@@ -38,6 +38,7 @@ upstream:
       - response_format
       - seed
       - stop
+      - strict_tool_schemas
       - structured_outputs
       - temperature
       - tool_choice
@@ -51,7 +52,7 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2025-03-31"
-    fetched_at: 2026-10-30T07:50:14.555339363Z
+    fetched_at: 2026-12-04T02:37:42.672453459Z
   huggingface:
     id: Qwen/Qwen3-32B
     revision: 9216db5781bf21249d130ec9da846c4624c16137

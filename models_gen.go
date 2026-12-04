@@ -2630,7 +2630,7 @@ func init() {
 			ContextLenVal:   1048576,
 			MaxOutputVal:    393216,
 			FeaturesVal:     CapChat | CapFunctionCall | CapJsonMode | ModalityImageIn | ModalityTextIn | ModalityTextOut | CapMultimodal,
-			AliasList:       []string{"deepseek-v4.1-flash-1017", "deepseek/deepseek-v4.1-flash-1017:batch", "deepseek/deepseek-v4.1-flash-1017:tee", "~deepseek/deepseek-flash-latest"},
+			AliasList:       []string{"deepseek-v4.1-flash-1017", "deepseek/deepseek-v4.1-flash-1017:batch", "deepseek/deepseek-v4.1-flash-1017:tee", "~deepseek/deepseek-flash-latest", "~deepseek/deepseek-flash-latest:tee"},
 		},
 		"dots-studio/dots-3-note-preview": {
 			IDVal:           "dots-studio/dots-3-note-preview",
@@ -11918,7 +11918,7 @@ func init() {
 			ContextLenVal:   1310720,
 			MaxOutputVal:    131072,
 			FeaturesVal:     CapChat | CapFunctionCall | CapJsonMode | ModalityImageIn | ModalityTextIn | ModalityTextOut | ModalityVideoIn | CapMultimodal,
-			AliasList:       []string{"glm-5.3-flash", "z-ai/glm-5.3-flash:batch", "z-ai/glm-5.3-flash:tee", "~z-ai/glm-flash-latest"},
+			AliasList:       []string{"glm-5.3-flash", "z-ai/glm-5.3-flash:batch", "z-ai/glm-5.3-flash:tee", "~z-ai/glm-flash-latest", "~z-ai/glm-flash-latest:tee"},
 		},
 		"z-ai/glm-5v-turbo": {
 			IDVal:           "z-ai/glm-5v-turbo",
@@ -12891,11 +12891,13 @@ func init() {
 		"zai/glm-5.1-fp8":                          "zai/glm-5.1",
 		"zai/glm-5.3-bf16":                         "zai/glm-5.3",
 		"~deepseek/deepseek-flash-latest":          "deepseek/deepseek-v4.1-flash-1017",
+		"~deepseek/deepseek-flash-latest:tee":      "deepseek/deepseek-v4.1-flash-1017",
 		"~deepseek/deepseek-pro-latest":            "deepseek/deepseek-v4-pro-0813",
 		"~deepseek/deepseek-v4-flash-latest":       "deepseek/deepseek-v4-flash-0731",
 		"~moonshotai/kimi-latest":                  "moonshotai/kimi-k3",
 		"~moonshotai/kimi-pro-latest":              "moonshotai/kimi-k3.1-pro",
 		"~openai/gpt-mini-latest":                  "openai/gpt-5.4-mini",
 		"~z-ai/glm-flash-latest":                   "z-ai/glm-5.3-flash",
+		"~z-ai/glm-flash-latest:tee":               "z-ai/glm-5.3-flash",
 	}
 }
