@@ -58,7 +58,6 @@ upstream:
       - temperature
       - tool_choice
       - tools
-      - top_a
       - top_k
       - top_logprobs
       - top_p
@@ -71,4 +70,4 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-12-04T02:37:42.674005597Z
+    fetched_at: 2026-12-05T09:54:47.446360882Z

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "eleutherai/pythia-160m-weight-seed1",
+  "status": "partially_accepted",
+  "created_at": "2026-12-05T09:56:10.531634048Z",
+  "source": {
+    "url": "https://huggingface.co/EleutherAI/pythia-160m-weight-seed1/resolve/39f60bcee37344412cbb32713856a6fdd58b15c9/README.md",
+    "revision": "39f60bcee37344412cbb32713856a6fdd58b15c9",
+    "sha256": "0d30da0988ac48394b8147cdee8372b1a2bef7328f8f13cadadfd85d9b50cd61"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "EleutherAI/pythia-160m-weight-seed1 is a 160M parameter model from the PolyPythias suite, part of the Pythia project. It was trained on 300B tokens from The Pile. Note: It is intended as a weight-initialization variant but is affected by a training error where it continued training from original Pythia weights with incorrect Adam optimizer buffers.",
+      "evidence": "This model is part of the PolyPythias suite... training error caused the weight-seed models to continue training from the original Pythia weights with incorrect Adam optimizer buffers",
+      "section": "PolyPythias",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut"
+      ],
+      "evidence": "These are base language models that predict the next token; they will not follow instructions like ChatGPT",
+      "section": "Limitations",
+      "confidence": "high"
+    }
+  ]
+}

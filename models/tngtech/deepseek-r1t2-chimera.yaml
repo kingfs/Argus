@@ -39,8 +39,10 @@ upstream:
       - presence_penalty
       - reasoning
       - repetition_penalty
+      - response_format
       - seed
       - stop
+      - structured_outputs
       - temperature
       - top_k
       - top_p
@@ -49,7 +51,7 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2024-07-31"
-    fetched_at: 2026-12-02T23:28:16.911068811Z
+    fetched_at: 2026-12-05T09:54:47.445863537Z
   huggingface:
     id: tngtech/DeepSeek-TNG-R1T2-Chimera
     revision: 748c3e0469acd9e7ac6abfafe4acf4e04119f6fb

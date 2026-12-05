@@ -65,7 +65,6 @@ upstream:
       - temperature
       - tool_choice
       - tools
-      - top_a
       - top_k
       - top_logprobs
       - top_p
@@ -74,7 +73,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-10-24T06:36:08.494706441Z
+    fetched_at: 2026-12-05T09:54:47.436052768Z
   huggingface:
     id: deepseek-ai/DeepSeek-V4.1-Flash
     revision: fb2764a5cf321eaa5070ca8f9e892818f477c16d

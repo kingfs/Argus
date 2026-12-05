@@ -41,14 +41,13 @@ upstream:
       - temperature
       - tool_choice
       - tools
-      - top_a
       - top_k
       - top_p
     input_modalities:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-08-31T07:47:17.411442692Z
+    fetched_at: 2026-12-05T09:54:47.448928717Z
   huggingface:
     id: zai-org/GLM-4.7
     revision: 602d01efcdd332c5238ca4bcede555defbe83eb7

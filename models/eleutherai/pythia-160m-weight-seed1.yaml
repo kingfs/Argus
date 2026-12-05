@@ -4,6 +4,8 @@ name: pythia-160m-weight-seed1
 provider: EleutherAI
 developer: eleutherai
 lifecycle: candidate
+description: 'EleutherAI/pythia-160m-weight-seed1 is a 160M parameter model from the PolyPythias suite, part of the Pythia project. It was trained on 300B tokens from The Pile. Note: It is intended as a weight-initialization variant but is affected by a training error where it continued training from original Pythia weights with incorrect Adam optimizer buffers.'
+description_cn: EleutherAI/pythia-160m-weight-seed1 是 PolyPythias 系列中的 160M 参数模型，属于 Pythia 项目的一部分。该模型在 The Pile 的 300B token 上训练。注意：该模型旨在作为权重初始化变体，但受培训错误影响，其使用错误的 Adam 优化器缓冲区从原始 Pythia 权重继续训练。
 context_length: 0
 features:
   - ModalityTextIn
@@ -14,6 +16,9 @@ identifiers:
   huggingface:
     - EleutherAI/pythia-160m-weight-seed1
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/EleutherAI/pythia-160m-weight-seed1/resolve/39f60bcee37344412cbb32713856a6fdd58b15c9/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/EleutherAI/pythia-160m-weight-seed1

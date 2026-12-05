@@ -1,0 +1,93 @@
+schema_version: 2
+id: qwen/qwen4-35b-a3b
+name: Qwen4-35B-A3B
+provider: Qwen
+developer: qwen
+lifecycle: active
+description: Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...
+description_cn: Qwen4-35B-A3B 是阿里巴巴 Qwen 团队推出的开放权重多模态模型，基于与 Qwen4 Max 相同的架构。它适用于编码、工具驱动的智能体以及长期知识工作，并且...
+context_length: 1048576
+max_output: 65536
+features:
+  - CapChat
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/Qwen/Qwen4-35B-A3B
+identifiers:
+  huggingface:
+    - Qwen/Qwen4-35B-A3B
+  openrouter:
+    - qwen/qwen4-35b-a3b
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  max_output:
+    source: openrouter
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: qwen/qwen4-35b-a3b-20261203
+    huggingface_id: Qwen/Qwen4-35B-A3B
+    supported_parameters:
+      - frequency_penalty
+      - include_reasoning
+      - logit_bias
+      - logprobs
+      - max_completion_tokens
+      - max_tokens
+      - min_p
+      - presence_penalty
+      - reasoning
+      - reasoning_effort
+      - repetition_penalty
+      - response_format
+      - seed
+      - stop
+      - structured_outputs
+      - temperature
+      - tool_choice
+      - tools
+      - top_k
+      - top_logprobs
+      - top_p
+    input_modalities:
+      - image
+      - text
+      - video
+    output_modalities:
+      - text
+    fetched_at: 2026-12-05T09:54:47.444708932Z
+  huggingface:
+    id: Qwen/Qwen4-35B-A3B
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen4_moe
+      - image-text-to-text
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us
+reasoning:
+  supported: true
+  default_enabled: true
+  default_effort: high
+  supported_efforts:
+    - high
+    - low
+    - none
+    - xhigh

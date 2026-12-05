@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1157,
-    "compiled": 667,
-    "candidates": 464,
+    "models": 1167,
+    "compiled": 668,
+    "candidates": 473,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
     "identity_gaps": 144,
-    "unverified_identities": 261
+    "unverified_identities": 265
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1131,
+    "model": 1141,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 841,
-      "openrouter": 316
+      "official_huggingface": 847,
+      "openrouter": 320
     },
     "unverified": [
       {
@@ -134,6 +134,21 @@
       },
       {
         "id": "anthropic/claude-haiku-5.5",
+        "provider": "anthropic",
+        "source": "openrouter"
+      },
+      {
+        "id": "anthropic/claude-mythos-5",
+        "provider": "anthropic",
+        "source": "openrouter"
+      },
+      {
+        "id": "anthropic/claude-mythos-5.1",
+        "provider": "anthropic",
+        "source": "openrouter"
+      },
+      {
+        "id": "anthropic/claude-mythos-5.2",
         "provider": "anthropic",
         "source": "openrouter"
       },
@@ -864,6 +879,11 @@
       },
       {
         "id": "openai/gpt-5.5-pro",
+        "provider": "openai",
+        "source": "openrouter"
+      },
+      {
+        "id": "openai/gpt-5.6-cyber",
         "provider": "openai",
         "source": "openrouter"
       },

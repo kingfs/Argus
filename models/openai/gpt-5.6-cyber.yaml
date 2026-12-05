@@ -1,0 +1,72 @@
+schema_version: 2
+id: openai/gpt-5.6-cyber
+name: 'OpenAI: GPT-5.6 Cyber'
+provider: OpenAI
+developer: openai
+lifecycle: candidate
+description: GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It accepts text and image input, produces text, supports reasoning, and...
+description_cn: GPT-5.6 Cyber 是 OpenAI 专为获批防御者进行授权漏洞研究、漏洞利用验证和安全测试而训练的网络安全性模型。它接受文本和图像输入，生成文本，支持推理，并且...
+context_length: 400000
+max_output: 128000
+features:
+  - CapChat
+  - CapFunctionCall
+  - CapJsonMode
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+discovered_at: 2026-12-05T09:54:42.743478829Z
+links:
+  documentation: https://platform.openai.com/docs/models
+identifiers:
+  openrouter:
+    - openai/gpt-5.6-cyber
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: openai/gpt-5.6-cyber-20260807
+    supported_parameters:
+      - include_reasoning
+      - max_tokens
+      - reasoning
+      - reasoning_effort
+      - response_format
+      - seed
+      - structured_outputs
+      - tool_choice
+      - tools
+      - verbosity
+    input_modalities:
+      - image
+      - text
+    output_modalities:
+      - text
+    knowledge_cutoff: "2026-02-16"
+    fetched_at: 2026-12-05T09:54:47.441031849Z
+reasoning:
+  supported: true
+  default_enabled: true
+  default_effort: medium
+  supported_efforts:
+    - high
+    - low
+    - max
+    - medium
+    - none
+    - xhigh

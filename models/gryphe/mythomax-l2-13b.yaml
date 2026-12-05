@@ -29,15 +29,12 @@ upstream:
       - logit_bias
       - logprobs
       - max_tokens
-      - min_p
       - presence_penalty
       - repetition_penalty
-      - response_format
       - seed
       - stop
       - structured_outputs
       - temperature
-      - top_a
       - top_k
       - top_logprobs
       - top_p
@@ -46,7 +43,7 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2023-06-30"
-    fetched_at: 2026-07-29T10:38:27.378388626Z
+    fetched_at: 2026-12-05T09:54:47.437657769Z
   huggingface:
     id: Gryphe/MythoMax-L2-13b
     revision: 58e77dd48a65176f97f6f376c93efe9caad9c130
