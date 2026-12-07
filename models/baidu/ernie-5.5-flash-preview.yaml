@@ -44,6 +44,25 @@ provenance:
     source: official_model_card
     url: https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/resolve/ace1100dcde7bf4eb06add6ae11ce4f43a11ddfe/README.md
 upstream:
+  openrouter:
+    canonical_slug: baidu/ernie-5.5-flash-preview-20261110
+    huggingface_id: baidu/ERNIE-5.5-Flash-Preview
+    supported_parameters:
+      - include_reasoning
+      - max_tokens
+      - reasoning
+      - reasoning_effort
+      - response_format
+      - structured_outputs
+      - temperature
+      - tool_choice
+      - tools
+      - top_p
+    input_modalities:
+      - text
+    output_modalities:
+      - text
+    fetched_at: 2026-12-07T10:39:07.813900608Z
   huggingface:
     id: baidu/ERNIE-5.5-Flash-Preview
     revision: ace1100dcde7bf4eb06add6ae11ce4f43a11ddfe

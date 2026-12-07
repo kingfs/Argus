@@ -1,0 +1,50 @@
+schema_version: 2
+id: baidu/unlimited-svg
+name: Unlimited-SVG
+provider: Baidu ERNIE
+developer: baidu
+lifecycle: candidate
+description: Unlimited SVG is a multimodal model that redraws any image as a structured, editable SVG using just 0.5B activated parameters. It is built on DeepSeek-OCR and uses a mixture-of-experts architecture.
+description_cn: Unlimited SVG 是一款多模态模型，仅使用 0.5B 激活参数即可将任意图像重绘为结构化、可编辑的 SVG。该模型基于 DeepSeek-OCR 构建，并采用混合专家（MoE）架构。
+context_length: 0
+max_output: 30000
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/baidu/Unlimited-SVG
+identifiers:
+  huggingface:
+    - baidu/Unlimited-SVG
+provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/baidu/Unlimited-SVG/resolve/b639846504cd82058351bd2db65da17c4a848b6c/README.md
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/baidu/Unlimited-SVG
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/baidu/Unlimited-SVG
+  max_output:
+    source: official_model_card
+    url: https://huggingface.co/baidu/Unlimited-SVG/resolve/b639846504cd82058351bd2db65da17c4a848b6c/README.md
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/baidu/Unlimited-SVG
+upstream:
+  huggingface:
+    id: baidu/Unlimited-SVG
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - deepseek_vl_v2
+      - feature-extraction
+      - baidu
+      - vision-language
+      - image-text-to-text
+      - custom_code
+      - license:mit
+      - region:us

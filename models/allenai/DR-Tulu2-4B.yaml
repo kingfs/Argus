@@ -1,0 +1,48 @@
+schema_version: 2
+id: allenai/dr-tulu2-4b
+name: DR-Tulu2-4B
+provider: Allen Institute for AI
+developer: allenai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/allenai/DR-Tulu2-4B
+identifiers:
+  huggingface:
+    - allenai/DR-Tulu2-4B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/allenai/DR-Tulu2-4B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/allenai/DR-Tulu2-4B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/allenai/DR-Tulu2-4B
+upstream:
+  huggingface:
+    id: allenai/DR-Tulu2-4B
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - qwen3_5
+      - image-text-to-text
+      - deep-research
+      - agent
+      - search
+      - text-generation
+      - conversational
+      - en
+      - dataset:allenai/dr-tulu2-web
+      - dataset:allenai/dr-tulu2-science
+      - dataset:allenai/dr-tulu2-finance
+      - base_model:Qwen/Qwen3.5-4B
+      - base_model:finetune:Qwen/Qwen3.5-4B
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us

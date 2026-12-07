@@ -45,12 +45,10 @@ upstream:
     supported_parameters:
       - frequency_penalty
       - include_reasoning
-      - max_completion_tokens
       - max_tokens
       - reasoning
       - reasoning_effort
       - response_format
-      - stop
       - structured_outputs
       - temperature
       - tool_choice
@@ -61,7 +59,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-01T18:12:48.447523854Z
+    fetched_at: 2026-12-07T10:39:07.823120347Z
   huggingface:
     id: tencent/Hy4-preview
     revision: ce1ba0b6738bbab76b6bfd82b1801c0915dca729

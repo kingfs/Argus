@@ -1,0 +1,61 @@
+schema_version: 2
+id: ibm-granite/granite-docling-258m
+name: granite-docling-258M
+provider: IBM Granite
+developer: ibm-granite
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/ibm-granite/granite-docling-258M
+identifiers:
+  huggingface:
+    - ibm-granite/granite-docling-258M
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/ibm-granite/granite-docling-258M
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/ibm-granite/granite-docling-258M
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/ibm-granite/granite-docling-258M
+upstream:
+  huggingface:
+    id: ibm-granite/granite-docling-258M
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - idefics3
+      - image-text-to-text
+      - text-generation
+      - documents
+      - code
+      - formula
+      - chart
+      - ocr
+      - layout
+      - table
+      - document-parse
+      - docling
+      - granite
+      - extraction
+      - math
+      - conversational
+      - en
+      - dataset:ds4sd/SynthCodeNet
+      - dataset:ds4sd/SynthFormulaNet
+      - dataset:ds4sd/SynthChartNet
+      - dataset:HuggingFaceM4/DoclingMatix
+      - arxiv:2501.17887
+      - arxiv:2503.11576
+      - arxiv:2305.03393
+      - license:apache-2.0
+      - endpoints_compatible
+      - deploy:azure
+      - region:us

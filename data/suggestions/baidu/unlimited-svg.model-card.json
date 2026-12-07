@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "baidu/unlimited-svg",
+  "status": "partially_accepted",
+  "created_at": "2026-12-07T10:39:10.245074202Z",
+  "source": {
+    "url": "https://huggingface.co/baidu/Unlimited-SVG/resolve/b639846504cd82058351bd2db65da17c4a848b6c/README.md",
+    "revision": "b639846504cd82058351bd2db65da17c4a848b6c",
+    "sha256": "09a288e4e02079e9067b24b6c820ae68bd8f512c4aa8b389e5ba744b42e6178e"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "Unlimited SVG is a multimodal model that redraws any image as a structured, editable SVG using just 0.5B activated parameters. It is built on DeepSeek-OCR and uses a mixture-of-experts architecture.",
+      "evidence": "Unlimited-SVG, a multimodal model that redraws any image as a structured, editable SVG using just 0.5B activated parameters.",
+      "section": "Release",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityImageIn",
+        "ModalityTextOut"
+      ],
+      "evidence": "pipeline_tag: image-text-to-text",
+      "section": "model card header",
+      "confidence": "high"
+    },
+    {
+      "field": "max_output",
+      "value": 30000,
+      "evidence": "kwargs.update(max_new_tokens=30000, no_repeat_ngram_size=0, do_sample=False, repetition_penalty=1)",
+      "section": "Transformers",
+      "confidence": "high"
+    }
+  ]
+}
