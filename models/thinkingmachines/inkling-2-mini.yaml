@@ -15,6 +15,8 @@ features:
   - ModalityImageIn
   - ModalityTextIn
   - ModalityTextOut
+aliases:
+  - thinkingmachines/inkling-2-mini:tee
 discovered_at: 2026-11-21T08:55:03.931688584Z
 links:
   model_card: https://huggingface.co/thinkingmachines/Inkling-2-Mini
@@ -23,6 +25,7 @@ identifiers:
     - thinkingmachines/Inkling-2-Mini
   openrouter:
     - thinkingmachines/inkling-2-mini
+    - thinkingmachines/inkling-2-mini:tee
 provenance:
   context_length:
     source: openrouter

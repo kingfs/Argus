@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1177,
-    "compiled": 668,
-    "candidates": 483,
+    "models": 1182,
+    "compiled": 669,
+    "candidates": 487,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
-    "identity_gaps": 144,
-    "unverified_identities": 265
+    "identity_gaps": 143,
+    "unverified_identities": 264
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1151,
+    "model": 1156,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 857,
-      "openrouter": 320
+      "official_huggingface": 863,
+      "openrouter": 319
     },
     "unverified": [
       {
@@ -460,11 +460,6 @@
       {
         "id": "google/lyria-3-pro-preview",
         "provider": "google",
-        "source": "openrouter"
-      },
-      {
-        "id": "inclusionai/ling-3.2-flash",
-        "provider": "inclusionai",
         "source": "openrouter"
       },
       {
@@ -1432,6 +1427,8 @@
   ],
   "base_variants": [
     "allenai/bar-2x7b-base",
+    "allenai/olmicro-1.4b-base",
+    "allenai/olmicro-2.7b-base",
     "arcee-ai/trinity-large-base",
     "arcee-ai/trinity-mini-base",
     "arcee-ai/trinity-nano-base",
@@ -1448,6 +1445,7 @@
     "liquid/lfm3-1.7b-base",
     "moonshotai/kimi-k2-base",
     "moonshotai/kimi-linear-48b-a3b-base",
+    "nex-agi/nex-n3-266b-base",
     "nvidia/nemotron-3-nano-30b-a3b-base",
     "nvidia/nemotron-3-super-120b-a12b-base",
     "nvidia/nemotron-3-ultra-550b-a55b-base",
@@ -1726,10 +1724,6 @@
     {
       "id": "google/lyria-3-pro-preview",
       "provider": "google"
-    },
-    {
-      "id": "inclusionai/ling-3.2-flash",
-      "provider": "inclusionai"
     },
     {
       "id": "inference-net/schematron-v2-small",

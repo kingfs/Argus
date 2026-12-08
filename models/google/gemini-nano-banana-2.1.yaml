@@ -16,10 +16,13 @@ features:
   - ModalityImageOut
   - ModalityTextIn
   - ModalityTextOut
+aliases:
+  - google/gemini-nano-banana-2.1:batch
 discovered_at: 2026-10-07T07:49:13.731895065Z
 identifiers:
   openrouter:
     - google/gemini-nano-banana-2.1
+    - google/gemini-nano-banana-2.1:batch
 provenance:
   context_length:
     source: openrouter

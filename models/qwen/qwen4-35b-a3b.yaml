@@ -13,6 +13,8 @@ features:
   - ModalityImageIn
   - ModalityTextIn
   - ModalityTextOut
+aliases:
+  - qwen/qwen4-35b-a3b:tee
 links:
   model_card: https://huggingface.co/Qwen/Qwen4-35B-A3B
 identifiers:
@@ -20,6 +22,7 @@ identifiers:
     - Qwen/Qwen4-35B-A3B
   openrouter:
     - qwen/qwen4-35b-a3b
+    - qwen/qwen4-35b-a3b:tee
 provenance:
   context_length:
     source: openrouter

@@ -34,7 +34,6 @@ upstream:
       - frequency_penalty
       - include_reasoning
       - logit_bias
-      - logprobs
       - max_tokens
       - min_p
       - presence_penalty
@@ -48,14 +47,13 @@ upstream:
       - tool_choice
       - tools
       - top_k
-      - top_logprobs
       - top_p
     input_modalities:
       - text
     output_modalities:
       - text
     knowledge_cutoff: "2025-03-31"
-    fetched_at: 2026-07-29T10:37:34.324259881Z
+    fetched_at: 2026-12-08T12:29:54.789469933Z
   huggingface:
     id: deepseek-ai/DeepSeek-V3.1
     revision: c0781d039fb7a1ba2abc4add0bdc293e92d2b8db

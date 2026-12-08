@@ -1,7 +1,7 @@
 {
   "providers": 54,
-  "models": 1172,
-  "models_with_official_links": 970,
+  "models": 1177,
+  "models_with_official_links": 975,
   "uncataloged_publishers": {
     "Anthracite-Org": 1,
     "Cognitivecomputations": 1,
@@ -2481,7 +2481,7 @@
       "repository_id": "CohereLabs/cohere-transcribe-03-2026",
       "status": "new",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026",
-      "last_modified": "2026-10-07T11:55:35Z",
+      "last_modified": "2026-12-07T14:19:18Z",
       "pipeline_tag": "automatic-speech-recognition",
       "tags": [
         "transformers",
@@ -2518,10 +2518,160 @@
     {
       "provider_id": "cohere",
       "organization": "CohereLabs",
+      "repository_id": "CohereLabs/cohere-transcribe-2.0",
+      "status": "new",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "last_modified": "2026-12-07T14:20:39Z",
+      "pipeline_tag": "automatic-speech-recognition",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "cohere_asr_v2",
+        "automatic-speech-recognition",
+        "audio",
+        "hf-asr-leaderboard",
+        "speech-recognition",
+        "transcription",
+        "word-timestamps",
+        "forced-alignment",
+        "ar",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "pl",
+        "pt",
+        "vi",
+        "zh",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "cohere",
+      "organization": "CohereLabs",
+      "repository_id": "CohereLabs/cohere-transcribe-2.0-nano",
+      "status": "new",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "last_modified": "2026-12-07T14:20:40Z",
+      "pipeline_tag": "automatic-speech-recognition",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "cohere_asr_v2",
+        "automatic-speech-recognition",
+        "audio",
+        "hf-asr-leaderboard",
+        "speech-recognition",
+        "transcription",
+        "word-timestamps",
+        "forced-alignment",
+        "ar",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "pl",
+        "pt",
+        "vi",
+        "zh",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "cohere",
+      "organization": "CohereLabs",
+      "repository_id": "CohereLabs/cohere-transcribe-2.0-nano-vllm",
+      "status": "new",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano-vllm",
+      "last_modified": "2026-12-07T02:03:09Z",
+      "pipeline_tag": "automatic-speech-recognition",
+      "tags": [
+        "vllm",
+        "safetensors",
+        "cohere_asr_v2",
+        "audio",
+        "speech-recognition",
+        "transcription",
+        "word-timestamps",
+        "automatic-speech-recognition",
+        "ar",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "pl",
+        "pt",
+        "vi",
+        "zh",
+        "base_model:CohereLabs/cohere-transcribe-2.0-nano",
+        "base_model:quantized:CohereLabs/cohere-transcribe-2.0-nano",
+        "license:apache-2.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "cohere",
+      "organization": "CohereLabs",
+      "repository_id": "CohereLabs/cohere-transcribe-2.0-vllm",
+      "status": "new",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-vllm",
+      "last_modified": "2026-12-07T01:44:35Z",
+      "pipeline_tag": "automatic-speech-recognition",
+      "tags": [
+        "vllm",
+        "safetensors",
+        "cohere_asr_v2",
+        "audio",
+        "speech-recognition",
+        "transcription",
+        "word-timestamps",
+        "automatic-speech-recognition",
+        "ar",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "pl",
+        "pt",
+        "vi",
+        "zh",
+        "base_model:CohereLabs/cohere-transcribe-2.0",
+        "base_model:quantized:CohereLabs/cohere-transcribe-2.0",
+        "license:apache-2.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "cohere",
+      "organization": "CohereLabs",
       "repository_id": "CohereLabs/cohere-transcribe-arabic-07-2026",
       "status": "new",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026",
-      "last_modified": "2026-07-13T16:11:20Z",
+      "last_modified": "2026-12-07T14:19:19Z",
       "pipeline_tag": "automatic-speech-recognition",
       "tags": [
         "transformers",
@@ -2543,8 +2693,8 @@
         "doi:10.57967/hf/9549",
         "license:apache-2.0",
         "endpoints_compatible",
-        "region:us",
-        "deploy:azure"
+        "deploy:azure",
+        "region:us"
       ]
     },
     {
@@ -11268,7 +11418,7 @@
       "repository_id": "PerceptronAI/Isaac-0.5",
       "status": "out_of_scope",
       "url": "https://huggingface.co/PerceptronAI/Isaac-0.5",
-      "last_modified": "2026-11-25T22:57:07Z",
+      "last_modified": "2026-12-07T19:10:19Z",
       "pipeline_tag": "robotics",
       "tags": [
         "safetensors",
@@ -11279,6 +11429,7 @@
         "embodied-ai",
         "custom_code",
         "en",
+        "arxiv:2612.07098",
         "license:apache-2.0",
         "region:us"
       ]
@@ -11289,7 +11440,7 @@
       "repository_id": "PerceptronAI/Isaac-0.5-LIBERO",
       "status": "out_of_scope",
       "url": "https://huggingface.co/PerceptronAI/Isaac-0.5-LIBERO",
-      "last_modified": "2026-11-25T22:57:05Z",
+      "last_modified": "2026-12-07T19:10:19Z",
       "pipeline_tag": "robotics",
       "tags": [
         "lerobot",
@@ -11299,6 +11450,7 @@
         "libero",
         "robotics",
         "en",
+        "arxiv:2612.07098",
         "region:us"
       ]
     },
@@ -11308,7 +11460,7 @@
       "repository_id": "PerceptronAI/Isaac-0.5-SO100_101",
       "status": "out_of_scope",
       "url": "https://huggingface.co/PerceptronAI/Isaac-0.5-SO100_101",
-      "last_modified": "2026-11-25T23:05:55Z",
+      "last_modified": "2026-12-07T19:10:19Z",
       "pipeline_tag": "robotics",
       "tags": [
         "lerobot",
@@ -11319,6 +11471,7 @@
         "so101",
         "robotics",
         "en",
+        "arxiv:2612.07098",
         "region:us"
       ]
     },
@@ -11328,7 +11481,7 @@
       "repository_id": "PerceptronAI/Isaac-0.5-YAM",
       "status": "out_of_scope",
       "url": "https://huggingface.co/PerceptronAI/Isaac-0.5-YAM",
-      "last_modified": "2026-11-25T22:56:37Z",
+      "last_modified": "2026-12-07T19:10:19Z",
       "pipeline_tag": "robotics",
       "tags": [
         "lerobot",
@@ -11338,6 +11491,7 @@
         "bimanual-yam",
         "robotics",
         "en",
+        "arxiv:2612.07098",
         "region:us"
       ]
     },
@@ -21768,7 +21922,7 @@
       "repository_id": "Qwen/Qwen4-35B-A3B-FP8",
       "status": "out_of_scope",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-      "last_modified": "2026-12-04T04:11:19Z",
+      "last_modified": "2026-12-08T06:26:25Z",
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
@@ -43109,7 +43263,8 @@
       "provider_id": "allenai",
       "organization": "allenai",
       "repository_id": "allenai/olmicro-1.4b-base",
-      "status": "new",
+      "registry_id": "allenai/olmicro-1.4b-base",
+      "status": "materialized",
       "url": "https://huggingface.co/allenai/olmicro-1.4b-base",
       "last_modified": "2026-11-30T10:36:32Z",
       "pipeline_tag": "text-generation",
@@ -43134,7 +43289,8 @@
       "provider_id": "allenai",
       "organization": "allenai",
       "repository_id": "allenai/olmicro-2.7b-base",
-      "status": "new",
+      "registry_id": "allenai/olmicro-2.7b-base",
+      "status": "materialized",
       "url": "https://huggingface.co/allenai/olmicro-2.7b-base",
       "last_modified": "2026-11-30T10:36:34Z",
       "pipeline_tag": "text-generation",
@@ -65503,9 +65659,8 @@
       "organization": "google",
       "repository_id": "google/magenta-realtime-2",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-pipeline:text-to-audio",
       "url": "https://huggingface.co/google/magenta-realtime-2",
-      "last_modified": "2026-06-04T22:29:40Z",
+      "last_modified": "2026-12-07T16:31:55Z",
       "pipeline_tag": "text-to-audio",
       "tags": [
         "magenta-realtime-2",
@@ -96356,6 +96511,24 @@
     {
       "provider_id": "inclusionai",
       "organization": "inclusionAI",
+      "repository_id": "inclusionAI/Ling-3.2-flash",
+      "registry_id": "inclusionai/ling-3.2-flash",
+      "status": "identity_applied",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "last_modified": "2026-12-08T01:04:33Z",
+      "tags": [
+        "safetensors",
+        "bailing_moe_v3_vl",
+        "custom_code",
+        "license:mit",
+        "eval-results",
+        "fp8",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "inclusionai",
+      "organization": "inclusionAI",
       "repository_id": "inclusionAI/Ling-flash-2.0",
       "registry_id": "inclusionai/ling-flash-2.0",
       "status": "materialized",
@@ -97733,7 +97906,7 @@
       "repository_id": "inclusionAI/ZwZ2-27B-Qwen3.8-GGUF",
       "status": "packaging",
       "url": "https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8-GGUF",
-      "last_modified": "2026-11-30T08:24:44Z",
+      "last_modified": "2026-12-08T11:24:02Z",
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "gguf",
@@ -97741,7 +97914,10 @@
         "vision-language",
         "image-text-to-text",
         "en",
+        "dataset:inclusionAI/ZwZ2-RL-VQA",
         "arxiv:2610.37037",
+        "base_model:inclusionAI/ZwZ2-27B-Qwen3.8",
+        "base_model:quantized:inclusionAI/ZwZ2-27B-Qwen3.8",
         "license:apache-2.0",
         "endpoints_compatible",
         "region:us",
@@ -115722,6 +115898,67 @@
       ]
     },
     {
+      "provider_id": "nex-agi",
+      "organization": "nex-agi",
+      "repository_id": "nex-agi/Nex-N3-266B-Base",
+      "registry_id": "nex-agi/nex-n3-266b-base",
+      "status": "materialized",
+      "url": "https://huggingface.co/nex-agi/Nex-N3-266B-Base",
+      "last_modified": "2026-12-08T09:01:57Z",
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "nex_n3",
+        "text-generation",
+        "nex-n3",
+        "moe",
+        "base-model",
+        "1m-context",
+        "sparse-attention",
+        "pretraining",
+        "custom_code",
+        "en",
+        "zh",
+        "dataset:nex-agi/Nex-N3-266B-Base-PretrainData",
+        "dataset:nex-agi/Nex-N3-266B-Base-Tiny-SFT",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "nex-agi",
+      "organization": "nex-agi",
+      "repository_id": "nex-agi/Nex-N3-266B-Phase3",
+      "registry_id": "nex-agi/nex-n3-266b-phase3",
+      "status": "materialized",
+      "url": "https://huggingface.co/nex-agi/Nex-N3-266B-Phase3",
+      "last_modified": "2026-12-08T09:02:04Z",
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "nex_n3",
+        "text-generation",
+        "nex-n3",
+        "moe",
+        "base-model",
+        "pre-annealing",
+        "1m-context",
+        "sparse-attention",
+        "continued-pretraining",
+        "custom_code",
+        "en",
+        "zh",
+        "dataset:nex-agi/Nex-N3-266B-Base-PretrainData",
+        "dataset:nex-agi/Nex-N3-266B-Base-Tiny-SFT",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
       "provider_id": "nvidia",
       "organization": "nvidia",
       "repository_id": "nvidia/1_install_trocar_1gpu_64bs_50k_steps_53_data",
@@ -118636,7 +118873,7 @@
       "repository_id": "nvidia/Cosmos3-Edge-Policy-DROID",
       "status": "new",
       "url": "https://huggingface.co/nvidia/Cosmos3-Edge-Policy-DROID",
-      "last_modified": "2026-11-10T05:38:20Z",
+      "last_modified": "2026-12-07T21:57:18Z",
       "tags": [
         "cosmos",
         "diffusers",
@@ -118768,7 +119005,7 @@
       "repository_id": "nvidia/Cosmos3-Nano-Policy-DROID",
       "status": "new",
       "url": "https://huggingface.co/nvidia/Cosmos3-Nano-Policy-DROID",
-      "last_modified": "2026-11-10T05:38:17Z",
+      "last_modified": "2026-12-07T21:57:19Z",
       "tags": [
         "cosmos",
         "diffusers",
@@ -118788,7 +119025,7 @@
       "repository_id": "nvidia/Cosmos3-Nano-Sim-Auto",
       "status": "new",
       "url": "https://huggingface.co/nvidia/Cosmos3-Nano-Sim-Auto",
-      "last_modified": "2026-12-07T02:37:33Z",
+      "last_modified": "2026-12-08T04:34:42Z",
       "tags": [
         "cosmos",
         "diffusers",
@@ -118810,7 +119047,7 @@
       "repository_id": "nvidia/Cosmos3-Nano-Sim-Bimanual",
       "status": "new",
       "url": "https://huggingface.co/nvidia/Cosmos3-Nano-Sim-Bimanual",
-      "last_modified": "2026-12-07T02:37:30Z",
+      "last_modified": "2026-12-08T04:34:45Z",
       "tags": [
         "cosmos",
         "diffusers",
@@ -118832,7 +119069,7 @@
       "repository_id": "nvidia/Cosmos3-Nano-Sim-Transfer",
       "status": "new",
       "url": "https://huggingface.co/nvidia/Cosmos3-Nano-Sim-Transfer",
-      "last_modified": "2026-12-07T02:37:35Z",
+      "last_modified": "2026-12-08T04:34:46Z",
       "tags": [
         "cosmos",
         "diffusers",
@@ -118852,7 +119089,7 @@
       "repository_id": "nvidia/Cosmos3-Nano-Transfer-Auto",
       "status": "new",
       "url": "https://huggingface.co/nvidia/Cosmos3-Nano-Transfer-Auto",
-      "last_modified": "2026-12-07T02:37:32Z",
+      "last_modified": "2026-12-08T04:34:43Z",
       "tags": [
         "cosmos",
         "diffusers",
@@ -118924,7 +119161,7 @@
       "repository_id": "nvidia/Cosmos3-Super-Image2Video",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Cosmos3-Super-Image2Video",
-      "last_modified": "2026-11-10T05:38:04Z",
+      "last_modified": "2026-12-07T21:57:21Z",
       "pipeline_tag": "image-to-video",
       "tags": [
         "cosmos",
@@ -118948,7 +119185,7 @@
       "repository_id": "nvidia/Cosmos3-Super-Image2Video-4Step",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Cosmos3-Super-Image2Video-4Step",
-      "last_modified": "2026-11-10T05:38:13Z",
+      "last_modified": "2026-12-08T04:34:48Z",
       "pipeline_tag": "image-to-video",
       "tags": [
         "cosmos",
@@ -118971,7 +119208,7 @@
       "repository_id": "nvidia/Cosmos3-Super-Text2Image",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Cosmos3-Super-Text2Image",
-      "last_modified": "2026-11-10T05:38:00Z",
+      "last_modified": "2026-12-07T21:57:23Z",
       "pipeline_tag": "text-to-image",
       "tags": [
         "cosmos",
@@ -118995,7 +119232,7 @@
       "repository_id": "nvidia/Cosmos3-Super-Text2Image-4Step",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Cosmos3-Super-Text2Image-4Step",
-      "last_modified": "2026-11-10T05:38:09Z",
+      "last_modified": "2026-12-08T04:34:50Z",
       "pipeline_tag": "text-to-image",
       "tags": [
         "cosmos",
@@ -121129,6 +121366,32 @@
       "last_modified": "2025-07-08T19:39:09Z",
       "tags": [
         "arxiv:2506.04421",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "nvidia",
+      "organization": "nvidia",
+      "repository_id": "nvidia/Halos-Safety-Reasoner",
+      "registry_id": "nvidia/halos-safety-reasoner",
+      "status": "materialized",
+      "url": "https://huggingface.co/nvidia/Halos-Safety-Reasoner",
+      "last_modified": "2026-12-07T19:47:31Z",
+      "pipeline_tag": "image-text-to-text",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen3_5",
+        "image-text-to-text",
+        "autonomous-driving",
+        "simulation",
+        "safety-evaluation",
+        "conversational",
+        "en",
+        "base_model:Qwen/Qwen3.5-9B",
+        "base_model:finetune:Qwen/Qwen3.5-9B",
+        "license:openmdw-1.1",
+        "endpoints_compatible",
         "region:us"
       ]
     },
@@ -148592,7 +148855,7 @@
       "repository_id": "tencent/WeMM-Video-2B",
       "status": "new",
       "url": "https://huggingface.co/tencent/WeMM-Video-2B",
-      "last_modified": "2026-12-01T10:44:16Z",
+      "last_modified": "2026-12-08T04:32:19Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "transformers",
@@ -148618,7 +148881,7 @@
       "repository_id": "tencent/WeMM-Video-2B-AWQ",
       "status": "out_of_scope",
       "url": "https://huggingface.co/tencent/WeMM-Video-2B-AWQ",
-      "last_modified": "2026-12-01T10:44:53Z",
+      "last_modified": "2026-12-08T04:32:20Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "transformers",
@@ -148649,7 +148912,7 @@
       "repository_id": "tencent/WeMM-Video-2B-FP8",
       "status": "out_of_scope",
       "url": "https://huggingface.co/tencent/WeMM-Video-2B-FP8",
-      "last_modified": "2026-12-01T10:44:33Z",
+      "last_modified": "2026-12-08T04:32:20Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "transformers",
@@ -148679,7 +148942,7 @@
       "repository_id": "tencent/WeMM-Video-2B-GGUF",
       "status": "packaging",
       "url": "https://huggingface.co/tencent/WeMM-Video-2B-GGUF",
-      "last_modified": "2026-12-01T10:45:18Z",
+      "last_modified": "2026-12-08T04:32:19Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "gguf",
@@ -148706,7 +148969,7 @@
       "repository_id": "tencent/WeMM-Video-2B-NVFP4",
       "status": "out_of_scope",
       "url": "https://huggingface.co/tencent/WeMM-Video-2B-NVFP4",
-      "last_modified": "2026-12-01T10:45:37Z",
+      "last_modified": "2026-12-08T04:32:24Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "safetensors",
@@ -148735,7 +148998,7 @@
       "repository_id": "tencent/WeMM-Video-35BA3B",
       "status": "new",
       "url": "https://huggingface.co/tencent/WeMM-Video-35BA3B",
-      "last_modified": "2026-12-01T10:38:11Z",
+      "last_modified": "2026-12-08T04:32:40Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "transformers",
@@ -148762,7 +149025,7 @@
       "repository_id": "tencent/WeMM-Video-35BA3B-AWQ",
       "status": "out_of_scope",
       "url": "https://huggingface.co/tencent/WeMM-Video-35BA3B-AWQ",
-      "last_modified": "2026-12-01T10:39:05Z",
+      "last_modified": "2026-12-08T04:32:43Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "transformers",
@@ -148794,7 +149057,7 @@
       "repository_id": "tencent/WeMM-Video-35BA3B-FP8",
       "status": "out_of_scope",
       "url": "https://huggingface.co/tencent/WeMM-Video-35BA3B-FP8",
-      "last_modified": "2026-12-01T10:38:37Z",
+      "last_modified": "2026-12-08T04:32:41Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "transformers",
@@ -148825,7 +149088,7 @@
       "repository_id": "tencent/WeMM-Video-35BA3B-GGUF",
       "status": "packaging",
       "url": "https://huggingface.co/tencent/WeMM-Video-35BA3B-GGUF",
-      "last_modified": "2026-12-01T10:40:04Z",
+      "last_modified": "2026-12-08T04:32:43Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "gguf",
@@ -148853,7 +149116,7 @@
       "repository_id": "tencent/WeMM-Video-35BA3B-NVFP4",
       "status": "out_of_scope",
       "url": "https://huggingface.co/tencent/WeMM-Video-35BA3B-NVFP4",
-      "last_modified": "2026-12-01T10:40:23Z",
+      "last_modified": "2026-12-08T04:32:46Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "safetensors",
@@ -148912,7 +149175,7 @@
       "repository_id": "tencent/WeMM-Video-4B-AWQ",
       "status": "out_of_scope",
       "url": "https://huggingface.co/tencent/WeMM-Video-4B-AWQ",
-      "last_modified": "2026-12-01T10:43:07Z",
+      "last_modified": "2026-12-08T04:32:27Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "transformers",
@@ -148943,7 +149206,7 @@
       "repository_id": "tencent/WeMM-Video-4B-FP8",
       "status": "out_of_scope",
       "url": "https://huggingface.co/tencent/WeMM-Video-4B-FP8",
-      "last_modified": "2026-12-01T10:42:30Z",
+      "last_modified": "2026-12-08T04:32:26Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "transformers",
@@ -148973,7 +149236,7 @@
       "repository_id": "tencent/WeMM-Video-4B-GGUF",
       "status": "packaging",
       "url": "https://huggingface.co/tencent/WeMM-Video-4B-GGUF",
-      "last_modified": "2026-12-01T10:43:27Z",
+      "last_modified": "2026-12-08T04:32:30Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "gguf",
@@ -149000,7 +149263,7 @@
       "repository_id": "tencent/WeMM-Video-4B-NVFP4",
       "status": "out_of_scope",
       "url": "https://huggingface.co/tencent/WeMM-Video-4B-NVFP4",
-      "last_modified": "2026-12-01T10:43:53Z",
+      "last_modified": "2026-12-08T04:32:31Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "safetensors",
@@ -149057,7 +149320,7 @@
       "repository_id": "tencent/WeMM-Video-9B-AWQ",
       "status": "out_of_scope",
       "url": "https://huggingface.co/tencent/WeMM-Video-9B-AWQ",
-      "last_modified": "2026-12-01T10:41:16Z",
+      "last_modified": "2026-12-08T04:32:36Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "transformers",
@@ -149088,7 +149351,7 @@
       "repository_id": "tencent/WeMM-Video-9B-FP8",
       "status": "out_of_scope",
       "url": "https://huggingface.co/tencent/WeMM-Video-9B-FP8",
-      "last_modified": "2026-12-01T10:41:02Z",
+      "last_modified": "2026-12-08T04:32:34Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "transformers",
@@ -149118,7 +149381,7 @@
       "repository_id": "tencent/WeMM-Video-9B-GGUF",
       "status": "packaging",
       "url": "https://huggingface.co/tencent/WeMM-Video-9B-GGUF",
-      "last_modified": "2026-12-01T10:41:38Z",
+      "last_modified": "2026-12-08T04:32:36Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "gguf",
@@ -149145,7 +149408,7 @@
       "repository_id": "tencent/WeMM-Video-9B-NVFP4",
       "status": "out_of_scope",
       "url": "https://huggingface.co/tencent/WeMM-Video-9B-NVFP4",
-      "last_modified": "2026-12-01T10:41:54Z",
+      "last_modified": "2026-12-08T04:32:38Z",
       "pipeline_tag": "video-text-to-text",
       "tags": [
         "safetensors",

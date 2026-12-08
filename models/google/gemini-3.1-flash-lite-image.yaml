@@ -14,10 +14,13 @@ features:
   - ModalityImageOut
   - ModalityTextIn
   - ModalityTextOut
+aliases:
+  - google/gemini-3.1-flash-lite-image:batch
 discovered_at: 2026-07-29T10:38:07.512505956Z
 identifiers:
   openrouter:
     - google/gemini-3.1-flash-lite-image
+    - google/gemini-3.1-flash-lite-image:batch
 upstream:
   openrouter:
     canonical_slug: google/gemini-3.1-flash-lite-image-20260630

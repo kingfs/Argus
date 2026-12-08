@@ -18,6 +18,7 @@ features:
 aliases:
   - google/gemma-4-31b-it:batch
   - google/gemma-4-31b-it:free
+  - google/gemma-4-31b-it:tee
 discovered_at: 2026-07-29T10:38:22.844429129Z
 links:
   model_card: https://huggingface.co/google/gemma-4-31B-it
@@ -28,6 +29,7 @@ identifiers:
     - google/gemma-4-31b-it
     - google/gemma-4-31b-it:batch
     - google/gemma-4-31b-it:free
+    - google/gemma-4-31b-it:tee
 upstream:
   openrouter:
     canonical_slug: google/gemma-4-31b-it-20260402

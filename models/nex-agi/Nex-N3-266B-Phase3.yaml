@@ -1,0 +1,49 @@
+schema_version: 2
+id: nex-agi/nex-n3-266b-phase3
+name: Nex-N3-266B-Phase3
+provider: Nex AGI
+developer: nex-agi
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nex-agi/Nex-N3-266B-Phase3
+identifiers:
+  huggingface:
+    - nex-agi/Nex-N3-266B-Phase3
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nex-agi/Nex-N3-266B-Phase3
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nex-agi/Nex-N3-266B-Phase3
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nex-agi/Nex-N3-266B-Phase3
+upstream:
+  huggingface:
+    id: nex-agi/Nex-N3-266B-Phase3
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - nex_n3
+      - text-generation
+      - nex-n3
+      - moe
+      - base-model
+      - pre-annealing
+      - 1m-context
+      - sparse-attention
+      - continued-pretraining
+      - custom_code
+      - en
+      - zh
+      - dataset:nex-agi/Nex-N3-266B-Base-PretrainData
+      - dataset:nex-agi/Nex-N3-266B-Base-Tiny-SFT
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us

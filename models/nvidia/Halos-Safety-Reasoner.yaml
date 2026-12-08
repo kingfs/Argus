@@ -1,0 +1,45 @@
+schema_version: 2
+id: nvidia/halos-safety-reasoner
+name: Halos-Safety-Reasoner
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/Halos-Safety-Reasoner
+identifiers:
+  huggingface:
+    - nvidia/Halos-Safety-Reasoner
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/Halos-Safety-Reasoner
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Halos-Safety-Reasoner
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Halos-Safety-Reasoner
+upstream:
+  huggingface:
+    id: nvidia/Halos-Safety-Reasoner
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen3_5
+      - image-text-to-text
+      - autonomous-driving
+      - simulation
+      - safety-evaluation
+      - conversational
+      - en
+      - base_model:Qwen/Qwen3.5-9B
+      - base_model:finetune:Qwen/Qwen3.5-9B
+      - license:openmdw-1.1
+      - endpoints_compatible
+      - region:us
