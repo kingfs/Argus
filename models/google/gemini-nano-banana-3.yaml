@@ -1,0 +1,69 @@
+schema_version: 2
+id: google/gemini-nano-banana-3
+name: 'Google: Nano Banana 3'
+provider: Google
+developer: google
+lifecycle: candidate
+description: Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....
+description_cn: Nano Banana 3（Gemini Nano Banana 3）是谷歌的图像生成与编辑模型，为 Nano Banana 2.1 的升级版本。它接受文本和图像输入，并返回图像，可选附带文本。
+context_length: 131072
+max_output: 65536
+features:
+  - CapChat
+  - CapFunctionCall
+  - CapJsonMode
+  - ModalityImageIn
+  - ModalityImageOut
+  - ModalityTextIn
+  - ModalityTextOut
+discovered_at: 2026-12-09T13:50:44.855716624Z
+identifiers:
+  openrouter:
+    - google/gemini-nano-banana-3
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: google/gemini-nano-banana-3-20261208
+    supported_parameters:
+      - include_reasoning
+      - max_tokens
+      - reasoning
+      - reasoning_effort
+      - response_format
+      - seed
+      - structured_outputs
+      - temperature
+      - tool_choice
+      - tools
+      - top_p
+    input_modalities:
+      - image
+      - text
+    output_modalities:
+      - image
+      - text
+    fetched_at: 2026-12-09T13:50:49.65912802Z
+reasoning:
+  supported: true
+  default_enabled: true
+  default_effort: minimal
+  supported_efforts:
+    - high
+    - minimal
+    - none

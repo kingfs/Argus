@@ -17,6 +17,7 @@ features:
   - ModalityVideoIn
 aliases:
   - qwen/qwen3.5-27b-gptq-int4
+  - qwen/qwen3.5-27b:tee
 discovered_at: 2026-07-29T10:43:34.210465259Z
 links:
   model_card: https://huggingface.co/Qwen/Qwen3.5-27B
@@ -25,6 +26,7 @@ identifiers:
     - Qwen/Qwen3.5-27B
   openrouter:
     - qwen/qwen3.5-27b
+    - qwen/qwen3.5-27b:tee
 upstream:
   openrouter:
     canonical_slug: qwen/qwen3.5-27b-20260224

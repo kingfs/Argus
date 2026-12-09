@@ -17,6 +17,7 @@ features:
 aliases:
   - qwen/qwen3.8-27b:batch
   - qwen/qwen3.8-27b:free
+  - qwen/qwen3.8-27b:tee
 discovered_at: 2026-08-15T02:42:18.018684289Z
 links:
   model_card: https://huggingface.co/Qwen/Qwen3.8-27B
@@ -27,6 +28,7 @@ identifiers:
     - qwen/qwen3.8-27b
     - qwen/qwen3.8-27b:batch
     - qwen/qwen3.8-27b:free
+    - qwen/qwen3.8-27b:tee
 provenance:
   context_length:
     source: openrouter

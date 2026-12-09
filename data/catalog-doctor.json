@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1182,
-    "compiled": 669,
-    "candidates": 487,
+    "models": 1189,
+    "compiled": 670,
+    "candidates": 493,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
-    "identity_gaps": 143,
-    "unverified_identities": 264
+    "identity_gaps": 145,
+    "unverified_identities": 266
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1156,
+    "model": 1163,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 863,
-      "openrouter": 319
+      "official_huggingface": 868,
+      "openrouter": 321
     },
     "unverified": [
       {
@@ -443,6 +443,11 @@
         "source": "openrouter"
       },
       {
+        "id": "google/gemini-nano-banana-3",
+        "provider": "google",
+        "source": "openrouter"
+      },
+      {
         "id": "google/gemini-omni-1.1-flash",
         "provider": "google",
         "source": "openrouter"
@@ -499,6 +504,11 @@
       },
       {
         "id": "meta/muse-ember",
+        "provider": "meta",
+        "source": "openrouter"
+      },
+      {
+        "id": "meta/muse-ember-1.1",
         "provider": "meta",
         "source": "openrouter"
       },
@@ -1429,6 +1439,9 @@
     "allenai/bar-2x7b-base",
     "allenai/olmicro-1.4b-base",
     "allenai/olmicro-2.7b-base",
+    "allenai/olmicro-275m-base",
+    "allenai/olmicro-450m-base",
+    "allenai/olmicro-810m-base",
     "arcee-ai/trinity-large-base",
     "arcee-ai/trinity-mini-base",
     "arcee-ai/trinity-nano-base",
@@ -1710,6 +1723,10 @@
       "provider": "google"
     },
     {
+      "id": "google/gemini-nano-banana-3",
+      "provider": "google"
+    },
+    {
       "id": "google/gemini-omni-1.1-flash",
       "provider": "google"
     },
@@ -1755,6 +1772,10 @@
     },
     {
       "id": "meta/muse-ember",
+      "provider": "meta"
+    },
+    {
+      "id": "meta/muse-ember-1.1",
       "provider": "meta"
     },
     {

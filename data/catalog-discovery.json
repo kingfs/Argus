@@ -1,7 +1,7 @@
 {
   "providers": 54,
-  "models": 1177,
-  "models_with_official_links": 975,
+  "models": 1184,
+  "models_with_official_links": 981,
   "uncataloged_publishers": {
     "Anthracite-Org": 1,
     "Cognitivecomputations": 1,
@@ -4113,6 +4113,18 @@
         "base_model:openai-community/gpt2",
         "base_model:finetune:openai-community/gpt2",
         "license:apache-2.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "eleutherai",
+      "organization": "EleutherAI",
+      "repository_id": "EleutherAI/midspeed",
+      "status": "new",
+      "url": "https://huggingface.co/EleutherAI/midspeed",
+      "last_modified": "2026-12-09T12:15:53Z",
+      "tags": [
+        "safetensors",
         "region:us"
       ]
     },
@@ -39472,6 +39484,30 @@
     {
       "provider_id": "allenai",
       "organization": "allenai",
+      "repository_id": "allenai/RobotDLSS",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:image-to-image",
+      "url": "https://huggingface.co/allenai/RobotDLSS",
+      "last_modified": "2026-12-09T12:53:20Z",
+      "pipeline_tag": "image-to-image",
+      "tags": [
+        "robotdlss",
+        "safetensors",
+        "robotics",
+        "sim-to-real",
+        "neural-rendering",
+        "video",
+        "one-step-diffusion",
+        "image-to-image",
+        "base_model:black-forest-labs/FLUX.2-klein-4B",
+        "base_model:finetune:black-forest-labs/FLUX.2-klein-4B",
+        "license:other",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "allenai",
+      "organization": "allenai",
       "repository_id": "allenai/SAGE-MM-Molmo2-8B-SFT",
       "status": "new",
       "url": "https://huggingface.co/allenai/SAGE-MM-Molmo2-8B-SFT",
@@ -41260,6 +41296,27 @@
         "en",
         "license:apache-2.0",
         "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "allenai",
+      "organization": "allenai",
+      "repository_id": "allenai/false-negative-filter",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:text-classification",
+      "url": "https://huggingface.co/allenai/false-negative-filter",
+      "last_modified": "2026-12-07T22:53:39Z",
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "modernbert",
+        "text-classification",
+        "base_model:answerdotai/ModernBERT-large",
+        "base_model:finetune:answerdotai/ModernBERT-large",
+        "text-embeddings-inference",
         "endpoints_compatible",
         "region:us"
       ]
@@ -43072,9 +43129,8 @@
       "organization": "allenai",
       "repository_id": "allenai/olmOCR-2-7B-1025-FP8",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-quantization:fp8",
       "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025-FP8",
-      "last_modified": "2026-02-19T17:30:13Z",
+      "last_modified": "2026-12-09T01:02:02Z",
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
@@ -43090,8 +43146,8 @@
         "text-generation-inference",
         "endpoints_compatible",
         "compressed-tensors",
-        "region:us",
-        "deploy:azure"
+        "deploy:azure",
+        "region:us"
       ]
     },
     {
@@ -43315,7 +43371,8 @@
       "provider_id": "allenai",
       "organization": "allenai",
       "repository_id": "allenai/olmicro-275m-base",
-      "status": "new",
+      "registry_id": "allenai/olmicro-275m-base",
+      "status": "materialized",
       "url": "https://huggingface.co/allenai/olmicro-275m-base",
       "last_modified": "2026-11-30T10:05:56Z",
       "pipeline_tag": "text-generation",
@@ -43340,7 +43397,8 @@
       "provider_id": "allenai",
       "organization": "allenai",
       "repository_id": "allenai/olmicro-450m-base",
-      "status": "new",
+      "registry_id": "allenai/olmicro-450m-base",
+      "status": "materialized",
       "url": "https://huggingface.co/allenai/olmicro-450m-base",
       "last_modified": "2026-11-30T10:05:58Z",
       "pipeline_tag": "text-generation",
@@ -43365,7 +43423,8 @@
       "provider_id": "allenai",
       "organization": "allenai",
       "repository_id": "allenai/olmicro-810m-base",
-      "status": "new",
+      "registry_id": "allenai/olmicro-810m-base",
+      "status": "materialized",
       "url": "https://huggingface.co/allenai/olmicro-810m-base",
       "last_modified": "2026-11-30T10:36:30Z",
       "pipeline_tag": "text-generation",
@@ -44948,6 +45007,82 @@
         "adapter-transformers",
         "bert",
         "dataset:allenai/scirepeval",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "allenai",
+      "organization": "allenai",
+      "repository_id": "allenai/specter3-base",
+      "status": "new",
+      "url": "https://huggingface.co/allenai/specter3-base",
+      "last_modified": "2026-12-08T19:23:24Z",
+      "tags": [
+        "sentence-transformers",
+        "safetensors",
+        "qwen3",
+        "en",
+        "dataset:allenai/specter-bench",
+        "base_model:microsoft/harrier-oss-v1-0.6b",
+        "base_model:finetune:microsoft/harrier-oss-v1-0.6b",
+        "license:apache-2.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "allenai",
+      "organization": "allenai",
+      "repository_id": "allenai/specter3-large",
+      "status": "new",
+      "url": "https://huggingface.co/allenai/specter3-large",
+      "last_modified": "2026-12-08T19:23:25Z",
+      "tags": [
+        "sentence-transformers",
+        "safetensors",
+        "qwen3",
+        "en",
+        "dataset:allenai/specter-bench",
+        "base_model:Octen/Octen-Embedding-4B",
+        "base_model:finetune:Octen/Octen-Embedding-4B",
+        "license:apache-2.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "allenai",
+      "organization": "allenai",
+      "repository_id": "allenai/specter3-late",
+      "status": "new",
+      "url": "https://huggingface.co/allenai/specter3-late",
+      "last_modified": "2026-12-08T19:23:27Z",
+      "tags": [
+        "sentence-transformers",
+        "safetensors",
+        "qwen3_5",
+        "en",
+        "dataset:allenai/specter-bench",
+        "base_model:perplexity-ai/pplx-embed-v2-late-0.6b",
+        "base_model:finetune:perplexity-ai/pplx-embed-v2-late-0.6b",
+        "license:apache-2.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "allenai",
+      "organization": "allenai",
+      "repository_id": "allenai/specter3-small",
+      "status": "new",
+      "url": "https://huggingface.co/allenai/specter3-small",
+      "last_modified": "2026-12-08T19:23:22Z",
+      "tags": [
+        "sentence-transformers",
+        "safetensors",
+        "gemma3_text",
+        "en",
+        "dataset:allenai/specter-bench",
+        "base_model:microsoft/harrier-oss-v1-270m",
+        "base_model:finetune:microsoft/harrier-oss-v1-270m",
+        "license:apache-2.0",
         "region:us"
       ]
     },
@@ -65666,6 +65801,27 @@
         "magenta-realtime-2",
         "tflite",
         "text-to-audio",
+        "arxiv:2508.04651",
+        "arxiv:2508.05207",
+        "arxiv:2205.01917",
+        "arxiv:2208.12415",
+        "license:cc-by-4.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "google",
+      "organization": "google",
+      "repository_id": "google/magenta-realtime-3",
+      "status": "new",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "last_modified": "2026-12-07T17:06:51Z",
+      "pipeline_tag": "audio-to-audio",
+      "tags": [
+        "magenta-realtime-3",
+        "tflite",
+        "text-to-audio",
+        "audio-to-audio",
         "arxiv:2508.04651",
         "arxiv:2508.05207",
         "arxiv:2205.01917",
@@ -95325,7 +95481,8 @@
       "provider_id": "ibm-granite",
       "organization": "ibm-granite",
       "repository_id": "ibm-granite/granite-vision-5.0-4b",
-      "status": "new",
+      "registry_id": "ibm-granite/granite-vision-5.0-4b",
+      "status": "materialized",
       "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b",
       "last_modified": "2026-11-29T08:46:51Z",
       "pipeline_tag": "image-text-to-text",
@@ -111647,7 +111804,8 @@
       "provider_id": "microsoft",
       "organization": "microsoft",
       "repository_id": "microsoft/udop-large",
-      "status": "new",
+      "registry_id": "microsoft/udop-large",
+      "status": "materialized",
       "url": "https://huggingface.co/microsoft/udop-large",
       "last_modified": "2025-12-02T20:34:10Z",
       "pipeline_tag": "image-text-to-text",
@@ -120197,6 +120355,18 @@
     {
       "provider_id": "nvidia",
       "organization": "nvidia",
+      "repository_id": "nvidia/EgoHand-v2-EA",
+      "status": "new",
+      "url": "https://huggingface.co/nvidia/EgoHand-v2-EA",
+      "last_modified": "2026-12-08T18:50:50Z",
+      "tags": [
+        "license:other",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "nvidia",
+      "organization": "nvidia",
       "repository_id": "nvidia/FasterViT",
       "status": "new",
       "url": "https://huggingface.co/nvidia/FasterViT",
@@ -122320,6 +122490,29 @@
         "en",
         "arxiv:2402.03885",
         "license:apache-2.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "nvidia",
+      "organization": "nvidia",
+      "repository_id": "nvidia/Kumo-Labs-Tabular-Language-Predictor",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:tabular-classification",
+      "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor",
+      "last_modified": "2026-12-08T15:13:30Z",
+      "pipeline_tag": "tabular-classification",
+      "tags": [
+        "safetensors",
+        "tabular-foundation-model",
+        "structured-data-models",
+        "tabular-classification",
+        "arxiv:2612.11190",
+        "base_model:nvidia/Kumo-Tabular",
+        "base_model:merge:nvidia/Kumo-Tabular",
+        "base_model:nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
+        "base_model:merge:nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
+        "license:openmdw-1.1",
         "region:us"
       ]
     },
@@ -128526,9 +128719,8 @@
       "organization": "nvidia",
       "repository_id": "nvidia/Nemotron-3-Embed-1B-BF16",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-quantization:bf16",
       "url": "https://huggingface.co/nvidia/Nemotron-3-Embed-1B-BF16",
-      "last_modified": "2026-08-27T23:53:03Z",
+      "last_modified": "2026-12-09T09:18:33Z",
       "pipeline_tag": "sentence-similarity",
       "tags": [
         "sentence-transformers",
@@ -128577,6 +128769,7 @@
         "uk",
         "ur",
         "vi",
+        "arxiv:2612.02850",
         "arxiv:2407.14679",
         "arxiv:2502.13595",
         "base_model:mistralai/Ministral-3-3B-Instruct-2512",
@@ -128592,9 +128785,8 @@
       "organization": "nvidia",
       "repository_id": "nvidia/Nemotron-3-Embed-1B-NVFP4",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-quantization:nvfp4",
       "url": "https://huggingface.co/nvidia/Nemotron-3-Embed-1B-NVFP4",
-      "last_modified": "2026-08-28T16:42:39Z",
+      "last_modified": "2026-12-09T09:16:49Z",
       "pipeline_tag": "sentence-similarity",
       "tags": [
         "vllm",
@@ -128641,6 +128833,7 @@
         "uk",
         "ur",
         "vi",
+        "arxiv:2612.02850",
         "base_model:nvidia/Nemotron-3-Embed-1B-BF16",
         "base_model:quantized:nvidia/Nemotron-3-Embed-1B-BF16",
         "license:other",
@@ -128655,9 +128848,8 @@
       "organization": "nvidia",
       "repository_id": "nvidia/Nemotron-3-Embed-8B-BF16",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-quantization:bf16",
       "url": "https://huggingface.co/nvidia/Nemotron-3-Embed-8B-BF16",
-      "last_modified": "2026-08-28T15:59:43Z",
+      "last_modified": "2026-12-09T09:19:52Z",
       "pipeline_tag": "sentence-similarity",
       "tags": [
         "sentence-transformers",
@@ -128706,6 +128898,7 @@
         "uk",
         "ur",
         "vi",
+        "arxiv:2612.02850",
         "arxiv:2502.13595",
         "base_model:mistralai/Ministral-3-8B-Instruct-2512",
         "base_model:finetune:mistralai/Ministral-3-8B-Instruct-2512",
@@ -128867,7 +129060,7 @@
       "repository_id": "nvidia/Nemotron-3.5-Embed-1B-BF16",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Nemotron-3.5-Embed-1B-BF16",
-      "last_modified": "2026-12-02T13:33:18Z",
+      "last_modified": "2026-12-09T09:25:20Z",
       "pipeline_tag": "visual-document-retrieval",
       "tags": [
         "sentence-transformers",
@@ -128917,6 +129110,7 @@
         "uk",
         "ur",
         "vi",
+        "arxiv:2612.02850",
         "base_model:mistralai/Ministral-3-3B-Instruct-2512-BF16",
         "base_model:finetune:mistralai/Ministral-3-3B-Instruct-2512-BF16",
         "license:other",
@@ -128930,7 +129124,7 @@
       "repository_id": "nvidia/Nemotron-3.5-Embed-1B-NVFP4",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Nemotron-3.5-Embed-1B-NVFP4",
-      "last_modified": "2026-12-02T13:34:02Z",
+      "last_modified": "2026-12-09T09:36:04Z",
       "pipeline_tag": "visual-document-retrieval",
       "tags": [
         "vllm",
@@ -128946,6 +129140,7 @@
         "transformers",
         "visual-document-retrieval",
         "multilingual",
+        "arxiv:2612.02850",
         "base_model:nvidia/Nemotron-3.5-Embed-1B-BF16",
         "base_model:quantized:nvidia/Nemotron-3.5-Embed-1B-BF16",
         "license:other",
@@ -128961,7 +129156,7 @@
       "repository_id": "nvidia/Nemotron-3.5-Embed-8B-BF16",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Nemotron-3.5-Embed-8B-BF16",
-      "last_modified": "2026-12-02T13:35:36Z",
+      "last_modified": "2026-12-09T09:37:27Z",
       "pipeline_tag": "visual-document-retrieval",
       "tags": [
         "sentence-transformers",
@@ -129011,6 +129206,7 @@
         "uk",
         "ur",
         "vi",
+        "arxiv:2612.02850",
         "base_model:mistralai/Ministral-3-8B-Instruct-2512-BF16",
         "base_model:finetune:mistralai/Ministral-3-8B-Instruct-2512-BF16",
         "license:other",
@@ -129024,7 +129220,7 @@
       "repository_id": "nvidia/Nemotron-3.5-Embed-8B-NVFP4",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Nemotron-3.5-Embed-8B-NVFP4",
-      "last_modified": "2026-12-02T13:36:47Z",
+      "last_modified": "2026-12-09T09:40:11Z",
       "pipeline_tag": "visual-document-retrieval",
       "tags": [
         "transformers",
@@ -129073,6 +129269,7 @@
         "uk",
         "ur",
         "vi",
+        "arxiv:2612.02850",
         "base_model:mistralai/Ministral-3-8B-Instruct-2512-BF16",
         "base_model:quantized:mistralai/Ministral-3-8B-Instruct-2512-BF16",
         "license:other",
@@ -129114,7 +129311,7 @@
       "repository_id": "nvidia/Nemotron-3.5-Rerank-1B-BF16",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16",
-      "last_modified": "2026-11-25T22:05:24Z",
+      "last_modified": "2026-12-09T09:43:00Z",
       "pipeline_tag": "text-ranking",
       "tags": [
         "sentence-transformers",
@@ -129165,6 +129362,7 @@
         "uk",
         "ur",
         "vi",
+        "arxiv:2612.02850",
         "base_model:mistralai/Ministral-3-3B-Instruct-2512-BF16",
         "base_model:finetune:mistralai/Ministral-3-3B-Instruct-2512-BF16",
         "license:other",
@@ -129177,7 +129375,7 @@
       "repository_id": "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
-      "last_modified": "2026-11-30T18:13:27Z",
+      "last_modified": "2026-12-09T09:44:24Z",
       "pipeline_tag": "text-ranking",
       "tags": [
         "transformers",
@@ -129227,6 +129425,7 @@
         "ur",
         "vi",
         "yo",
+        "arxiv:2612.02850",
         "base_model:mistralai/Ministral-3-3B-Instruct-2512-BF16",
         "base_model:quantized:mistralai/Ministral-3-3B-Instruct-2512-BF16",
         "license:other",
@@ -129242,7 +129441,7 @@
       "repository_id": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-8B-BF16",
-      "last_modified": "2026-12-02T13:39:18Z",
+      "last_modified": "2026-12-09T09:46:05Z",
       "pipeline_tag": "text-ranking",
       "tags": [
         "sentence-transformers",
@@ -129293,6 +129492,7 @@
         "uk",
         "ur",
         "vi",
+        "arxiv:2612.02850",
         "base_model:mistralai/Ministral-3-8B-Instruct-2512-BF16",
         "base_model:finetune:mistralai/Ministral-3-8B-Instruct-2512-BF16",
         "license:other",
@@ -129306,7 +129506,7 @@
       "repository_id": "nvidia/Nemotron-3.5-Rerank-8B-NVFP4",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-8B-NVFP4",
-      "last_modified": "2026-12-02T13:40:55Z",
+      "last_modified": "2026-12-09T09:47:42Z",
       "pipeline_tag": "text-ranking",
       "tags": [
         "vllm",
@@ -129355,6 +129555,7 @@
         "uk",
         "ur",
         "vi",
+        "arxiv:2612.02850",
         "base_model:nvidia/Nemotron-3.5-Rerank-8B-BF16",
         "base_model:quantized:nvidia/Nemotron-3.5-Rerank-8B-BF16",
         "license:other",
@@ -149498,6 +149699,37 @@
         "multimodal-embedding",
         "mrl",
         "structured-decision",
+        "image-text-to-text",
+        "conversational",
+        "arxiv:2611.27365",
+        "base_model:tencent/WePocketModel1.0-2B",
+        "base_model:finetune:tencent/WePocketModel1.0-2B",
+        "license:apache-2.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "tencent",
+      "organization": "tencent",
+      "repository_id": "tencent/WePocketModel1.0-2B-MLX-4bit",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-quantization:4bit",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit",
+      "last_modified": "2026-12-09T09:42:42Z",
+      "pipeline_tag": "image-text-to-text",
+      "tags": [
+        "mlx",
+        "safetensors",
+        "qwen3_5",
+        "wepocketmodel",
+        "apple-silicon",
+        "multimodal",
+        "on-device",
+        "multimodal-embedding",
+        "mrl",
+        "structured-decision",
+        "4-bit",
+        "quantized",
         "image-text-to-text",
         "conversational",
         "arxiv:2611.27365",

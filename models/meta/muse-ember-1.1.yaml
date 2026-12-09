@@ -1,0 +1,41 @@
+schema_version: 2
+id: meta/muse-ember-1.1
+name: 'Meta: Muse Ember 1.1 (free)'
+provider: Meta
+developer: meta
+description: Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...
+description_cn: Muse Ember 1.1 是 Meta 推出的轻量级执行模型，是 [Muse Ember](/meta/muse-ember) 的继任者。它适用于高并发的编码和智能体任务，例如编码子任务、文档处理...
+context_length: 1048576
+max_output: 524288
+features:
+  - CapChat
+  - CapFunctionCall
+  - CapJsonMode
+  - ModalityAudioIn
+  - ModalityFileIn
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+  - ModalityVideoIn
+aliases:
+  - meta/muse-ember-1.1:free
+discovered_at: 2026-12-09T13:50:44.856033807Z
+identifiers:
+  openrouter:
+    - meta/muse-ember-1.1
+    - meta/muse-ember-1.1:free
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter

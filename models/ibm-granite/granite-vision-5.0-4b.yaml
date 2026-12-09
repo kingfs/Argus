@@ -1,0 +1,70 @@
+schema_version: 2
+id: ibm-granite/granite-vision-5.0-4b
+name: granite-vision-5.0-4b
+provider: IBM Granite
+developer: ibm-granite
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/ibm-granite/granite-vision-5.0-4b
+identifiers:
+  huggingface:
+    - ibm-granite/granite-vision-5.0-4b
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/ibm-granite/granite-vision-5.0-4b
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/ibm-granite/granite-vision-5.0-4b
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/ibm-granite/granite-vision-5.0-4b
+upstream:
+  huggingface:
+    id: ibm-granite/granite-vision-5.0-4b
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - granite4_vision
+      - image-text-to-text
+      - granite
+      - granite-vision
+      - documents
+      - chart
+      - table
+      - extraction
+      - chart-understanding
+      - kvp
+      - docling
+      - conversational
+      - en
+      - de
+      - es
+      - fr
+      - ja
+      - pt
+      - ar
+      - cs
+      - it
+      - ko
+      - nl
+      - zh
+      - dataset:ibm-granite/ChartNet
+      - arxiv:1911.10683
+      - arxiv:2603.11243
+      - arxiv:2502.09927
+      - arxiv:2603.27064
+      - arxiv:2402.03300
+      - arxiv:2203.12555
+      - arxiv:2406.04334
+      - base_model:google/siglip2-so400m-patch16-384
+      - base_model:finetune:google/siglip2-so400m-patch16-384
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us
