@@ -58,6 +58,7 @@ upstream:
       - response_format
       - seed
       - stop
+      - strict_tool_schemas
       - structured_outputs
       - temperature
       - tool_choice
@@ -71,7 +72,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-12-02T23:28:16.912803459Z
+    fetched_at: 2026-12-10T16:03:56.227307669Z
 reasoning:
   supported: true
   mandatory: true

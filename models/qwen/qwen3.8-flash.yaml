@@ -49,8 +49,10 @@ upstream:
       - include_reasoning
       - logprobs
       - max_tokens
+      - min_p
       - presence_penalty
       - reasoning
+      - repetition_penalty
       - response_format
       - seed
       - stop
@@ -67,7 +69,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-12-06T09:35:01.805958416Z
+    fetched_at: 2026-12-10T16:03:56.223150262Z
   huggingface:
     id: Qwen/Qwen3.8-Flash-Next
     revision: de4b8e4d43b917e7706784d8bb445c9af86a3540

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "ibm-granite/granite-vision-3.3-2b-chart2csv-preview",
+  "status": "partially_accepted",
+  "created_at": "2026-12-10T16:05:27.388785375Z",
+  "source": {
+    "url": "https://huggingface.co/ibm-granite/granite-vision-3.3-2b-chart2csv-preview/resolve/298ed4d871264431ec555fa93901bc094579b005/README.md",
+    "revision": "298ed4d871264431ec555fa93901bc094579b005",
+    "sha256": "baaa1c800de5a8f8b6e0afcb5cd1f1c4a64ca6572549015fc9ceee6ab8fbfe9c"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "Chart2CSV is a specialized vision-language model fine-tuned for the accurate extraction of tabular data from charts and visualizations. Built on top of ibm-granite/granite-vision-3.3-2b, it produces machine-readable CSV outputs with improved numeric fidelity compared to general-purpose VLMs.",
+      "evidence": "Chart2CSV is a specialized vision-language model fine-tuned for the accurate extraction of tabular data from charts and visualizations. Built on top of [ibm-granite/granite-vision-3.3-2b]",
+      "section": "granite-vision-3.3-2b-chart2csv-preview",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut",
+        "ModalityImageIn"
+      ],
+      "evidence": "convert the information in this chart into a data table in CSV format.",
+      "section": "Generation",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.supported",
+      "value": false,
+      "evidence": "Chart2CSV is optimized specifically for chart-to-CSV extraction and may not perform reliably on general vision-language tasks outside this scope.",
+      "section": "Responsible Use and Limitations",
+      "confidence": "medium"
+    }
+  ]
+}

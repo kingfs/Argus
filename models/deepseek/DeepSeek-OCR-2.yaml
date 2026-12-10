@@ -4,6 +4,8 @@ name: DeepSeek-OCR-2
 provider: DeepSeek
 developer: deepseek
 lifecycle: candidate
+description: 'DeepSeek-OCR 2: Visual Causal Flow is a multilingual vision-language model specializing in OCR and document-to-markdown conversion, supporting dynamic resolution inference.'
+description_cn: 'DeepSeek-OCR 2: 视觉因果流是一款专注于光学字符识别（OCR）和文档转 Markdown 的多语言视觉语言模型，支持动态分辨率推理。'
 context_length: 0
 features:
   - ModalityImageIn
@@ -15,6 +17,9 @@ identifiers:
   huggingface:
     - deepseek-ai/DeepSeek-OCR-2
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/deepseek-ai/DeepSeek-OCR-2/resolve/aaa02f3811945a91062062994c5c4a3f4c0af2b0/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/deepseek-ai/DeepSeek-OCR-2
@@ -24,6 +29,9 @@ provenance:
   name:
     source: official_huggingface
     url: https://huggingface.co/deepseek-ai/DeepSeek-OCR-2
+  reasoning.supported:
+    source: official_model_card
+    url: https://huggingface.co/deepseek-ai/DeepSeek-OCR-2/resolve/aaa02f3811945a91062062994c5c4a3f4c0af2b0/README.md
 upstream:
   huggingface:
     id: deepseek-ai/DeepSeek-OCR-2
@@ -44,3 +52,5 @@ upstream:
       - license:apache-2.0
       - eval-results
       - region:us
+reasoning:
+  supported: false

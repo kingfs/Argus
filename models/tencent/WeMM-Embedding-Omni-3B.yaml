@@ -1,0 +1,46 @@
+schema_version: 2
+id: tencent/wemm-embedding-omni-3b
+name: WeMM-Embedding-Omni-3B
+provider: Tencent Hunyuan
+developer: tencent
+lifecycle: candidate
+context_length: 0
+features:
+  - CapEmbedding
+  - ModalityTextIn
+links:
+  model_card: https://huggingface.co/tencent/WeMM-Embedding-Omni-3B
+identifiers:
+  huggingface:
+    - tencent/WeMM-Embedding-Omni-3B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/tencent/WeMM-Embedding-Omni-3B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/tencent/WeMM-Embedding-Omni-3B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/tencent/WeMM-Embedding-Omni-3B
+upstream:
+  huggingface:
+    id: tencent/WeMM-Embedding-Omni-3B
+    pipeline_tag: feature-extraction
+    tags:
+      - sentence-transformers
+      - safetensors
+      - qwen3_5
+      - feature-extraction
+      - transformers
+      - multimodal
+      - embedding
+      - mrl
+      - multimodal-embedding
+      - audio-embedding
+      - custom_code
+      - arxiv:2612.15097
+      - arxiv:2608.24053
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us

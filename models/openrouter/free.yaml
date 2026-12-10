@@ -24,7 +24,6 @@ upstream:
     supported_parameters:
       - frequency_penalty
       - include_reasoning
-      - logit_bias
       - logprobs
       - max_completion_tokens
       - max_tokens
@@ -48,4 +47,4 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-08T12:29:54.793832156Z
+    fetched_at: 2026-12-10T16:03:56.220118009Z

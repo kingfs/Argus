@@ -4,6 +4,8 @@ name: granite-vision-3.3-2b-chart2csv-preview
 provider: IBM Granite
 developer: ibm-granite
 lifecycle: candidate
+description: Chart2CSV is a specialized vision-language model fine-tuned for the accurate extraction of tabular data from charts and visualizations. Built on top of ibm-granite/granite-vision-3.3-2b, it produces machine-readable CSV outputs with improved numeric fidelity compared to general-purpose VLMs.
+description_cn: Chart2CSV 是一款针对图表和可视化数据准确提取表格数据而微调的专业视觉语言模型。基于 ibm-granite/granite-vision-3.3-2b 构建，相比通用视觉语言模型，其生成的机器可读 CSV 输出具有更高的数值保真度。
 context_length: 0
 features:
   - ModalityImageIn
@@ -15,6 +17,9 @@ identifiers:
   huggingface:
     - ibm-granite/granite-vision-3.3-2b-chart2csv-preview
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/ibm-granite/granite-vision-3.3-2b-chart2csv-preview/resolve/298ed4d871264431ec555fa93901bc094579b005/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/ibm-granite/granite-vision-3.3-2b-chart2csv-preview

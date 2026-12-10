@@ -3,7 +3,9 @@ id: ibm-granite/granite-8b-code-base-4k
 name: granite-8b-code-base-4k
 provider: IBM Granite
 developer: ibm-granite
-lifecycle: candidate
+lifecycle: active
+description: decoder-only code model designed for code generative tasks (e.g., code generation, code explanation, code fixing, etc.)
+description_cn: 仅解码器架构的代码模型，专为代码生成任务设计（如代码生成、代码解释、代码修复等）。
 context_length: 4096
 features:
   - ModalityTextIn
@@ -17,6 +19,9 @@ provenance:
   context_length:
     source: official_huggingface_config
     url: https://huggingface.co/ibm-granite/granite-8b-code-base-4k
+  description:
+    source: official_model_card
+    url: https://huggingface.co/ibm-granite/granite-8b-code-base-4k/resolve/d21e874b592aebc1a355d203e932d9055574b685/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/ibm-granite/granite-8b-code-base-4k

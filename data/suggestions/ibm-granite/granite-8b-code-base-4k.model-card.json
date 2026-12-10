@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "ibm-granite/granite-8b-code-base-4k",
+  "status": "partially_accepted",
+  "created_at": "2026-12-10T16:04:44.457177794Z",
+  "source": {
+    "url": "https://huggingface.co/ibm-granite/granite-8b-code-base-4k/resolve/d21e874b592aebc1a355d203e932d9055574b685/README.md",
+    "revision": "d21e874b592aebc1a355d203e932d9055574b685",
+    "sha256": "af5b047c25bf0a575e8b0f9252f876f8f2671f4605a23d479846f19d940ee374"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "decoder-only code model designed for code generative tasks (e.g., code generation, code explanation, code fixing, etc.)",
+      "evidence": "s a decoder-only code model designed for code generative tasks (e.g., code generation, code explanation, code fixing, etc.)",
+      "section": "## Model Summary",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut"
+      ],
+      "evidence": "All Granite Code Base models, including the **8B parameter model**, are able to handle these tasks as they were trained on a large amount of code data",
+      "section": "### Intended use",
+      "confidence": "medium"
+    }
+  ]
+}

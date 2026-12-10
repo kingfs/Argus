@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "deepseek/deepseek-ocr-2",
+  "status": "partially_accepted",
+  "created_at": "2026-12-10T16:04:01.470155011Z",
+  "source": {
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-OCR-2/resolve/aaa02f3811945a91062062994c5c4a3f4c0af2b0/README.md",
+    "revision": "aaa02f3811945a91062062994c5c4a3f4c0af2b0",
+    "sha256": "507812c8e4620f72625305377daa697faf7135d7400ac25ab4b7d6299a92d60b"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "DeepSeek-OCR 2: Visual Causal Flow is a multilingual vision-language model specializing in OCR and document-to-markdown conversion, supporting dynamic resolution inference.",
+      "evidence": "DeepSeek-OCR 2: Visual Causal Flow... pipeline_tag: image-text-to-text... language: - multilingual... tags: - vision-language - ocr... \u003cimage\u003e\\n\u003c|grounding|\u003eConvert the document to markdown.",
+      "section": "Usage",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut",
+        "ModalityImageIn"
+      ],
+      "evidence": "pipeline_tag: image-text-to-text",
+      "section": "YAML Frontmatter",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.supported",
+      "value": false,
+      "evidence": "No mention of reasoning capabilities or chains of thought in the card text.",
+      "section": "Full Card",
+      "confidence": "high"
+    }
+  ]
+}

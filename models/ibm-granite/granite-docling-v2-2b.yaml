@@ -4,7 +4,10 @@ name: granite-docling-v2-2b
 provider: IBM Granite
 developer: ibm-granite
 lifecycle: candidate
+description: A compact vision-language model that converts a page image into DocLang, an XML vocabulary for documents that records element type, position, and reading order. It outputs headings, paragraphs, lists, tables, LaTeX formulas, code, and pictures. It supports multilingual text and handwriting recognition.
+description_cn: 一款紧凑型视觉语言模型，可将页面图像转换为 DocLang（一种记录文档元素类型、位置和阅读顺序的 XML 词汇表）。其输出包括标题、段落、列表、表格、LaTeX 公式、代码和图片。支持多语言文本和手写识别。
 context_length: 0
+max_output: 16384
 features:
   - ModalityImageIn
   - ModalityTextIn
@@ -15,12 +18,18 @@ identifiers:
   huggingface:
     - ibm-granite/granite-docling-v2-2b
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/ibm-granite/granite-docling-v2-2b/resolve/1188de9c73d1944d15bbd03ea8691fffe9d1ac09/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/ibm-granite/granite-docling-v2-2b
   id:
     source: official_huggingface
     url: https://huggingface.co/ibm-granite/granite-docling-v2-2b
+  max_output:
+    source: official_model_card
+    url: https://huggingface.co/ibm-granite/granite-docling-v2-2b/resolve/1188de9c73d1944d15bbd03ea8691fffe9d1ac09/README.md
   name:
     source: official_huggingface
     url: https://huggingface.co/ibm-granite/granite-docling-v2-2b

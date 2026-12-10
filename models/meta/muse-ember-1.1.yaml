@@ -1,6 +1,6 @@
 schema_version: 2
 id: meta/muse-ember-1.1
-name: 'Meta: Muse Ember 1.1 (free)'
+name: 'Meta: Muse Ember 1.1'
 provider: Meta
 developer: meta
 description: Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...
