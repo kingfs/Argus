@@ -1,7 +1,7 @@
 {
   "providers": 54,
-  "models": 1189,
-  "models_with_official_links": 986,
+  "models": 1194,
+  "models_with_official_links": 991,
   "uncataloged_publishers": {
     "Anthracite-Org": 1,
     "Cognitivecomputations": 1,
@@ -2521,7 +2521,7 @@
       "repository_id": "CohereLabs/cohere-transcribe-2.0",
       "status": "new",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "last_modified": "2026-12-07T14:20:39Z",
+      "last_modified": "2026-12-11T13:35:52Z",
       "pipeline_tag": "automatic-speech-recognition",
       "tags": [
         "transformers",
@@ -2559,7 +2559,7 @@
       "repository_id": "CohereLabs/cohere-transcribe-2.0-nano",
       "status": "new",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
-      "last_modified": "2026-12-07T14:20:40Z",
+      "last_modified": "2026-12-11T13:35:53Z",
       "pipeline_tag": "automatic-speech-recognition",
       "tags": [
         "transformers",
@@ -4122,7 +4122,7 @@
       "repository_id": "EleutherAI/midspeed",
       "status": "new",
       "url": "https://huggingface.co/EleutherAI/midspeed",
-      "last_modified": "2026-12-10T13:29:20Z",
+      "last_modified": "2026-12-10T16:56:23Z",
       "tags": [
         "safetensors",
         "region:us"
@@ -5897,7 +5897,7 @@
       "repository_id": "LiquidAI/LFM3-Audio-2B-GGUF",
       "status": "packaging",
       "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B-GGUF",
-      "last_modified": "2026-11-03T07:41:01Z",
+      "last_modified": "2026-12-10T19:33:34Z",
       "pipeline_tag": "any-to-any",
       "tags": [
         "gguf",
@@ -45050,7 +45050,8 @@
       "provider_id": "allenai",
       "organization": "allenai",
       "repository_id": "allenai/specter3-large",
-      "status": "new",
+      "registry_id": "allenai/specter3-large",
+      "status": "materialized",
       "url": "https://huggingface.co/allenai/specter3-large",
       "last_modified": "2026-12-09T17:43:56Z",
       "pipeline_tag": "feature-extraction",
@@ -45073,7 +45074,8 @@
       "provider_id": "allenai",
       "organization": "allenai",
       "repository_id": "allenai/specter3-late",
-      "status": "new",
+      "registry_id": "allenai/specter3-late",
+      "status": "materialized",
       "url": "https://huggingface.co/allenai/specter3-late",
       "last_modified": "2026-12-09T17:43:58Z",
       "pipeline_tag": "feature-extraction",
@@ -45096,7 +45098,8 @@
       "provider_id": "allenai",
       "organization": "allenai",
       "repository_id": "allenai/specter3-small",
-      "status": "new",
+      "registry_id": "allenai/specter3-small",
+      "status": "materialized",
       "url": "https://huggingface.co/allenai/specter3-small",
       "last_modified": "2026-12-09T17:43:54Z",
       "pipeline_tag": "feature-extraction",
@@ -58188,9 +58191,10 @@
       "provider_id": "google",
       "organization": "google",
       "repository_id": "google/datagemma-rag-27b-it",
-      "status": "new",
+      "registry_id": "google/datagemma-rag-27b-it",
+      "status": "materialized",
       "url": "https://huggingface.co/google/datagemma-rag-27b-it",
-      "last_modified": "2024-09-12T13:05:08Z",
+      "last_modified": "2026-12-11T14:22:05Z",
       "pipeline_tag": "text-generation",
       "tags": [
         "transformers",
@@ -58210,9 +58214,10 @@
       "provider_id": "google",
       "organization": "google",
       "repository_id": "google/datagemma-rig-27b-it",
-      "status": "new",
+      "registry_id": "google/datagemma-rig-27b-it",
+      "status": "materialized",
       "url": "https://huggingface.co/google/datagemma-rig-27b-it",
-      "last_modified": "2024-09-16T18:58:12Z",
+      "last_modified": "2026-12-11T14:22:07Z",
       "pipeline_tag": "text-generation",
       "tags": [
         "transformers",
@@ -109613,6 +109618,99 @@
     {
       "provider_id": "microsoft",
       "organization": "microsoft",
+      "repository_id": "microsoft/moge-2-vitb-normal",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:depth-estimation",
+      "url": "https://huggingface.co/microsoft/moge-2-vitb-normal",
+      "last_modified": "2026-12-11T05:12:48Z",
+      "pipeline_tag": "depth-estimation",
+      "tags": [
+        "depth-estimation",
+        "base_model:facebook/dinov2-base",
+        "base_model:finetune:facebook/dinov2-base",
+        "license:cc-by-nc-sa-4.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "microsoft",
+      "organization": "microsoft",
+      "repository_id": "microsoft/moge-2-vitl",
+      "status": "new",
+      "url": "https://huggingface.co/microsoft/moge-2-vitl",
+      "last_modified": "2026-12-11T05:14:07Z",
+      "tags": [
+        "license:cc-by-nc-sa-4.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "microsoft",
+      "organization": "microsoft",
+      "repository_id": "microsoft/moge-2-vitl-normal",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:depth-estimation",
+      "url": "https://huggingface.co/microsoft/moge-2-vitl-normal",
+      "last_modified": "2026-12-11T05:13:57Z",
+      "pipeline_tag": "depth-estimation",
+      "tags": [
+        "depth-estimation",
+        "base_model:facebook/dinov2-large",
+        "base_model:finetune:facebook/dinov2-large",
+        "license:cc-by-nc-sa-4.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "microsoft",
+      "organization": "microsoft",
+      "repository_id": "microsoft/moge-2-vits-normal",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:depth-estimation",
+      "url": "https://huggingface.co/microsoft/moge-2-vits-normal",
+      "last_modified": "2026-12-11T05:13:46Z",
+      "pipeline_tag": "depth-estimation",
+      "tags": [
+        "depth-estimation",
+        "base_model:facebook/dinov2-small",
+        "base_model:finetune:facebook/dinov2-small",
+        "license:cc-by-nc-sa-4.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "microsoft",
+      "organization": "microsoft",
+      "repository_id": "microsoft/moge-3-vitg",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:depth-estimation",
+      "url": "https://huggingface.co/microsoft/moge-3-vitg",
+      "last_modified": "2026-12-11T05:14:17Z",
+      "pipeline_tag": "depth-estimation",
+      "tags": [
+        "depth-estimation",
+        "license:cc-by-nc-sa-4.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "microsoft",
+      "organization": "microsoft",
+      "repository_id": "microsoft/moge-3-vitl",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:depth-estimation",
+      "url": "https://huggingface.co/microsoft/moge-3-vitl",
+      "last_modified": "2026-12-11T05:14:29Z",
+      "pipeline_tag": "depth-estimation",
+      "tags": [
+        "depth-estimation",
+        "license:cc-by-nc-sa-4.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "microsoft",
+      "organization": "microsoft",
       "repository_id": "microsoft/mothernet",
       "status": "new",
       "url": "https://huggingface.co/microsoft/mothernet",
@@ -116759,9 +116857,8 @@
       "organization": "nvidia",
       "repository_id": "nvidia/Alpamayo-1.5-10B",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-pipeline:robotics",
       "url": "https://huggingface.co/nvidia/Alpamayo-1.5-10B",
-      "last_modified": "2026-08-07T05:10:21Z",
+      "last_modified": "2026-12-10T23:59:28Z",
       "pipeline_tag": "robotics",
       "tags": [
         "safetensors",
@@ -116782,9 +116879,8 @@
       "organization": "nvidia",
       "repository_id": "nvidia/Alpamayo-R1-10B",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-pipeline:robotics",
       "url": "https://huggingface.co/nvidia/Alpamayo-R1-10B",
-      "last_modified": "2026-08-04T14:18:29Z",
+      "last_modified": "2026-12-11T00:00:02Z",
       "pipeline_tag": "robotics",
       "tags": [
         "transformers",
@@ -133869,6 +133965,30 @@
     {
       "provider_id": "nvidia",
       "organization": "nvidia",
+      "repository_id": "nvidia/Qwen3.8-27B-SoloSpec",
+      "status": "packaging",
+      "url": "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec",
+      "last_modified": "2026-12-11T17:07:09Z",
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "peft",
+        "safetensors",
+        "nvidia",
+        "Qwen3.8-27B",
+        "SoloSpec",
+        "speculative-decoding",
+        "lora",
+        "text-generation",
+        "arxiv:2106.09685",
+        "base_model:Qwen/Qwen3.8-27B",
+        "base_model:adapter:Qwen/Qwen3.8-27B",
+        "license:other",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "nvidia",
+      "organization": "nvidia",
       "repository_id": "nvidia/Qwen3.8-Flash-Next-FP4-Local",
       "registry_id": "nvidia/qwen3.8-flash-next-fp4-local",
       "status": "materialized",
@@ -149311,9 +149431,8 @@
       "organization": "tencent",
       "repository_id": "tencent/WeMM-Embedding-Omni-0.9B-FP8",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-quantization:fp8",
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B-FP8",
-      "last_modified": "2026-12-10T05:14:39Z",
+      "last_modified": "2026-12-11T15:45:24Z",
       "pipeline_tag": "feature-extraction",
       "tags": [
         "sentence-transformers",
@@ -149398,9 +149517,8 @@
       "organization": "tencent",
       "repository_id": "tencent/WeMM-Embedding-Omni-35B-A3B-FP8",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-quantization:fp8",
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B-FP8",
-      "last_modified": "2026-12-10T05:14:39Z",
+      "last_modified": "2026-12-11T15:45:24Z",
       "pipeline_tag": "feature-extraction",
       "tags": [
         "sentence-transformers",
@@ -149484,9 +149602,8 @@
       "organization": "tencent",
       "repository_id": "tencent/WeMM-Embedding-Omni-3B-FP8",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-quantization:fp8",
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-3B-FP8",
-      "last_modified": "2026-12-10T05:14:42Z",
+      "last_modified": "2026-12-11T15:45:26Z",
       "pipeline_tag": "feature-extraction",
       "tags": [
         "sentence-transformers",
@@ -149571,9 +149688,8 @@
       "organization": "tencent",
       "repository_id": "tencent/WeMM-Embedding-Omni-5B-FP8",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-quantization:fp8",
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-5B-FP8",
-      "last_modified": "2026-12-10T05:14:43Z",
+      "last_modified": "2026-12-11T15:45:27Z",
       "pipeline_tag": "feature-extraction",
       "tags": [
         "sentence-transformers",
@@ -149658,9 +149774,8 @@
       "organization": "tencent",
       "repository_id": "tencent/WeMM-Embedding-Omni-9B-FP8",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-quantization:fp8",
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B-FP8",
-      "last_modified": "2026-12-10T05:14:45Z",
+      "last_modified": "2026-12-11T15:45:29Z",
       "pipeline_tag": "feature-extraction",
       "tags": [
         "sentence-transformers",

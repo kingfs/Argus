@@ -51,7 +51,6 @@ upstream:
       - frequency_penalty
       - include_reasoning
       - logit_bias
-      - logprobs
       - max_tokens
       - min_p
       - presence_penalty
@@ -65,14 +64,13 @@ upstream:
       - tool_choice
       - tools
       - top_k
-      - top_logprobs
       - top_p
     input_modalities:
       - image
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-10T16:03:56.216652919Z
+    fetched_at: 2026-12-11T17:16:22.643362115Z
   huggingface:
     id: inclusionAI/Ling-3.2-flash
     revision: e3042e5f03c61d012b1574a0956bb03b16f464fc

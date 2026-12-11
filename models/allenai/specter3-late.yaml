@@ -1,0 +1,42 @@
+schema_version: 2
+id: allenai/specter3-late
+name: specter3-late
+provider: Allen Institute for AI
+developer: allenai
+lifecycle: candidate
+context_length: 0
+features:
+  - CapEmbedding
+  - ModalityTextIn
+links:
+  model_card: https://huggingface.co/allenai/specter3-late
+identifiers:
+  huggingface:
+    - allenai/specter3-late
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/allenai/specter3-late
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/allenai/specter3-late
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/allenai/specter3-late
+upstream:
+  huggingface:
+    id: allenai/specter3-late
+    pipeline_tag: feature-extraction
+    tags:
+      - sentence-transformers
+      - safetensors
+      - qwen3_5
+      - multi-vector
+      - feature-extraction
+      - en
+      - dataset:allenai/specter-bench
+      - base_model:perplexity-ai/pplx-embed-v2-late-0.6b
+      - base_model:finetune:perplexity-ai/pplx-embed-v2-late-0.6b
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us

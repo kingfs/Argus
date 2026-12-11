@@ -45,9 +45,7 @@ upstream:
       - max_tokens
       - reasoning
       - reasoning_effort
-      - response_format
       - seed
-      - structured_outputs
       - temperature
       - tool_choice
       - tools
@@ -58,7 +56,7 @@ upstream:
     output_modalities:
       - image
       - text
-    fetched_at: 2026-12-09T13:50:49.65912802Z
+    fetched_at: 2026-12-11T17:16:22.642512059Z
 reasoning:
   supported: true
   default_enabled: true

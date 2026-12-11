@@ -30,7 +30,6 @@ upstream:
     supported_parameters:
       - include_reasoning
       - max_completion_tokens
-      - max_tokens
       - reasoning
       - reasoning_effort
       - response_format
@@ -46,7 +45,7 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2024-09-30"
-    fetched_at: 2026-10-02T07:39:22.014277009Z
+    fetched_at: 2026-12-11T17:16:22.645500643Z
 reasoning:
   supported: true
   mandatory: true

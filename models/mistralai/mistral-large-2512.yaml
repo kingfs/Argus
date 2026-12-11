@@ -43,6 +43,7 @@ upstream:
       - temperature
       - tool_choice
       - tools
+      - top_k
       - top_p
     input_modalities:
       - file
@@ -50,7 +51,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-11-11T08:32:26.04032343Z
+    fetched_at: 2026-12-11T17:16:22.644646816Z
   huggingface:
     id: mistralai/Mistral-Large-3-675B-Instruct-2512
     revision: 383ffea2c7d60dfd44ca960e8e691709d4fdb9cd

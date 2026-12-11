@@ -1,0 +1,41 @@
+schema_version: 2
+id: google/datagemma-rig-27b-it
+name: datagemma-rig-27b-it
+provider: Google
+developer: google
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/google/datagemma-rig-27b-it
+identifiers:
+  huggingface:
+    - google/datagemma-rig-27b-it
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/google/datagemma-rig-27b-it
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/google/datagemma-rig-27b-it
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/google/datagemma-rig-27b-it
+upstream:
+  huggingface:
+    id: google/datagemma-rig-27b-it
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - gemma2
+      - text-generation
+      - conversational
+      - base_model:google/gemma-2-27b-it
+      - base_model:finetune:google/gemma-2-27b-it
+      - license:gemma
+      - text-generation-inference
+      - endpoints_compatible
+      - region:us

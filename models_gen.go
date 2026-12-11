@@ -8244,7 +8244,7 @@ func init() {
 			SummaryVal:      "您的提示将由元模型处理，并自动路由至以下数十种模型之一（见下文），以优化输出质量。",
 			TagList:         []string{"auto", "chat", "fast", "mini", "nano", "preview", "pro", "reasoning", "thinking", "turbo"},
 			ContextLenVal:   2000000,
-			MaxOutputVal:    0,
+			MaxOutputVal:    128000,
 			FeaturesVal:     CapChat | ModalityTextIn | ModalityTextOut,
 			AliasList:       []string{"auto"},
 		},

@@ -1,0 +1,42 @@
+schema_version: 2
+id: allenai/specter3-large
+name: specter3-large
+provider: Allen Institute for AI
+developer: allenai
+lifecycle: candidate
+context_length: 0
+features:
+  - CapEmbedding
+  - ModalityTextIn
+links:
+  model_card: https://huggingface.co/allenai/specter3-large
+identifiers:
+  huggingface:
+    - allenai/specter3-large
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/allenai/specter3-large
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/allenai/specter3-large
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/allenai/specter3-large
+upstream:
+  huggingface:
+    id: allenai/specter3-large
+    pipeline_tag: feature-extraction
+    tags:
+      - sentence-transformers
+      - safetensors
+      - qwen3
+      - feature-extraction
+      - en
+      - dataset:allenai/specter-bench
+      - base_model:Octen/Octen-Embedding-4B
+      - base_model:finetune:Octen/Octen-Embedding-4B
+      - license:apache-2.0
+      - text-embeddings-inference
+      - endpoints_compatible
+      - region:us

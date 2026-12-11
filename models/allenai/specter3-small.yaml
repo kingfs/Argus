@@ -1,0 +1,42 @@
+schema_version: 2
+id: allenai/specter3-small
+name: specter3-small
+provider: Allen Institute for AI
+developer: allenai
+lifecycle: candidate
+context_length: 0
+features:
+  - CapEmbedding
+  - ModalityTextIn
+links:
+  model_card: https://huggingface.co/allenai/specter3-small
+identifiers:
+  huggingface:
+    - allenai/specter3-small
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/allenai/specter3-small
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/allenai/specter3-small
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/allenai/specter3-small
+upstream:
+  huggingface:
+    id: allenai/specter3-small
+    pipeline_tag: feature-extraction
+    tags:
+      - sentence-transformers
+      - safetensors
+      - gemma3_text
+      - feature-extraction
+      - en
+      - dataset:allenai/specter-bench
+      - base_model:microsoft/harrier-oss-v1-270m
+      - base_model:finetune:microsoft/harrier-oss-v1-270m
+      - license:apache-2.0
+      - text-embeddings-inference
+      - endpoints_compatible
+      - region:us
