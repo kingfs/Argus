@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1199,
+    "models": 1205,
     "compiled": 671,
-    "candidates": 502,
+    "candidates": 508,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
     "identity_gaps": 145,
-    "unverified_identities": 266
+    "unverified_identities": 267
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1173,
+    "model": 1179,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 878,
-      "openrouter": 321
+      "official_huggingface": 883,
+      "openrouter": 322
     },
     "unverified": [
       {
@@ -943,6 +943,11 @@
         "source": "openrouter"
       },
       {
+        "id": "openai/gpt-6.3-astra",
+        "provider": "openai",
+        "source": "openrouter"
+      },
+      {
         "id": "openai/gpt-audio",
         "provider": "openai",
         "source": "openrouter"
@@ -1442,6 +1447,7 @@
     "allenai/olmicro-275m-base",
     "allenai/olmicro-450m-base",
     "allenai/olmicro-810m-base",
+    "allenai/specter3-base",
     "arcee-ai/trinity-large-base",
     "arcee-ai/trinity-mini-base",
     "arcee-ai/trinity-nano-base",
@@ -1484,6 +1490,7 @@
     "tencent/wedlm-8b-base",
     "tencent/youtu-llm-2b-base",
     "tencent/youtu-llm-a7b-base",
+    "thinkingmachines/inkling-2-mini-base",
     "xiaomi/mimo-7b-base",
     "xiaomi/mimo-v2-flash-base",
     "xiaomi/mimo-v2.5-base",

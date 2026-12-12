@@ -1,0 +1,42 @@
+schema_version: 2
+id: meituan/vgr-searcher-9b
+name: VGR-Searcher-9B
+provider: Meituan LongCat
+developer: meituan
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/meituan-longcat/VGR-Searcher-9B
+identifiers:
+  huggingface:
+    - meituan-longcat/VGR-Searcher-9B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/meituan-longcat/VGR-Searcher-9B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/meituan-longcat/VGR-Searcher-9B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/meituan-longcat/VGR-Searcher-9B
+upstream:
+  huggingface:
+    id: meituan-longcat/VGR-Searcher-9B
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen3_5
+      - image-text-to-text
+      - conversational
+      - arxiv:2611.35691
+      - base_model:meituan-longcat/VGR-Searcher-9B-SFT
+      - base_model:finetune:meituan-longcat/VGR-Searcher-9B-SFT
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us

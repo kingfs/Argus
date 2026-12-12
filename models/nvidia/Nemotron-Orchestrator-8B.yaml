@@ -1,0 +1,42 @@
+schema_version: 2
+id: nvidia/nemotron-orchestrator-8b
+name: Nemotron-Orchestrator-8B
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/Nemotron-Orchestrator-8B
+identifiers:
+  huggingface:
+    - nvidia/Nemotron-Orchestrator-8B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/Nemotron-Orchestrator-8B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Nemotron-Orchestrator-8B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Nemotron-Orchestrator-8B
+upstream:
+  huggingface:
+    id: nvidia/Nemotron-Orchestrator-8B
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - qwen3
+      - text-generation
+      - conversational
+      - arxiv:2511.21689
+      - base_model:Qwen/Qwen3-8B
+      - base_model:finetune:Qwen/Qwen3-8B
+      - eval-results
+      - text-generation-inference
+      - endpoints_compatible
+      - region:us

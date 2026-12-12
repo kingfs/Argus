@@ -20,7 +20,6 @@ aliases:
   - openai/gpt-6.2-astra-pro
   - openai/gpt-6.2-astra-pro:batch
   - openai/gpt-6.2-astra:batch
-  - ~openai/gpt-astra-latest
 discovered_at: 2026-11-18T09:22:33.693931814Z
 links:
   documentation: https://platform.openai.com/docs/models
@@ -30,7 +29,6 @@ identifiers:
     - openai/gpt-6.2-astra-pro
     - openai/gpt-6.2-astra-pro:batch
     - openai/gpt-6.2-astra:batch
-    - ~openai/gpt-astra-latest
 provenance:
   context_length:
     source: openrouter

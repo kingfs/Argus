@@ -1,0 +1,41 @@
+schema_version: 2
+id: thinkingmachines/inkling-2-mini-base
+name: Inkling-2-Mini-Base
+provider: Thinking Machines Lab
+developer: thinkingmachines
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base
+identifiers:
+  huggingface:
+    - thinkingmachines/Inkling-2-Mini-Base
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base
+upstream:
+  huggingface:
+    id: thinkingmachines/Inkling-2-Mini-Base
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - inkling2_loop
+      - image-text-to-text
+      - moe
+      - license:apache-2.0
+      - endpoints_compatible
+      - 8-bit
+      - modelopt
+      - region:us

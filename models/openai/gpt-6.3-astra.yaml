@@ -1,0 +1,80 @@
+schema_version: 2
+id: openai/gpt-6.3-astra
+name: 'OpenAI: GPT-6.3 Astra'
+provider: OpenAI
+developer: openai
+lifecycle: candidate
+description: GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...
+description_cn: GPT-6.3 Astra 是 OpenAI GPT-6.3 系列的旗舰模型，专为应对最具挑战性的任务打造。适用于智能体式编程、前端与物理工程以及专业工作……
+context_length: 1050000
+max_output: 128000
+features:
+  - CapChat
+  - CapFunctionCall
+  - CapJsonMode
+  - ModalityAudioIn
+  - ModalityFileIn
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+aliases:
+  - openai/gpt-6.3-astra:batch
+  - ~openai/gpt-astra-latest
+discovered_at: 2026-12-12T16:10:23.751564869Z
+links:
+  documentation: https://platform.openai.com/docs/models
+identifiers:
+  openrouter:
+    - openai/gpt-6.3-astra
+    - openai/gpt-6.3-astra:batch
+    - ~openai/gpt-astra-latest
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: openai/gpt-6.3-astra-20261211
+    supported_parameters:
+      - include_reasoning
+      - max_tokens
+      - reasoning
+      - reasoning_effort
+      - response_format
+      - seed
+      - structured_outputs
+      - tool_choice
+      - tools
+      - verbosity
+    input_modalities:
+      - audio
+      - file
+      - image
+      - text
+    output_modalities:
+      - text
+    fetched_at: 2026-12-12T16:10:30.721320898Z
+reasoning:
+  supported: true
+  mandatory: true
+  default_enabled: true
+  default_effort: medium
+  supported_efforts:
+    - high
+    - low
+    - max
+    - medium
+    - xhigh
