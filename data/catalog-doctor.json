@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1205,
+    "models": 1210,
     "compiled": 671,
-    "candidates": 508,
+    "candidates": 513,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
@@ -12,13 +12,13 @@
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1179,
+    "model": 1184,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 883,
+      "official_huggingface": 888,
       "openrouter": 322
     },
     "unverified": [
@@ -1465,6 +1465,7 @@
     "moonshotai/kimi-k2-base",
     "moonshotai/kimi-linear-48b-a3b-base",
     "nex-agi/nex-n3-266b-base",
+    "nvidia/hymba-1.5b-base",
     "nvidia/nemotron-3-nano-30b-a3b-base",
     "nvidia/nemotron-3-super-120b-a12b-base",
     "nvidia/nemotron-3-ultra-550b-a55b-base",

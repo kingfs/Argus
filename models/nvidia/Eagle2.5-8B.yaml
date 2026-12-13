@@ -1,0 +1,48 @@
+schema_version: 2
+id: nvidia/eagle2.5-8b
+name: Eagle2.5-8B
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/Eagle2.5-8B
+identifiers:
+  huggingface:
+    - nvidia/Eagle2.5-8B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/Eagle2.5-8B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Eagle2.5-8B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Eagle2.5-8B
+upstream:
+  huggingface:
+    id: nvidia/Eagle2.5-8B
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - eagle_2_5_vl
+      - feature-extraction
+      - eagle
+      - VLM
+      - image-text-to-text
+      - conversational
+      - custom_code
+      - multilingual
+      - arxiv:2504.15271
+      - base_model:Qwen/Qwen2.5-7B-Instruct
+      - base_model:merge:Qwen/Qwen2.5-7B-Instruct
+      - base_model:google/siglip2-so400m-patch16-512
+      - base_model:merge:google/siglip2-so400m-patch16-512
+      - license:other
+      - region:us

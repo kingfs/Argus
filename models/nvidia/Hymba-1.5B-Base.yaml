@@ -1,0 +1,39 @@
+schema_version: 2
+id: nvidia/hymba-1.5b-base
+name: Hymba-1.5B-Base
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/Hymba-1.5B-Base
+identifiers:
+  huggingface:
+    - nvidia/Hymba-1.5B-Base
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/Hymba-1.5B-Base
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Hymba-1.5B-Base
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Hymba-1.5B-Base
+upstream:
+  huggingface:
+    id: nvidia/Hymba-1.5B-Base
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - hymba
+      - text-generation
+      - conversational
+      - custom_code
+      - arxiv:2411.13676
+      - license:other
+      - region:us

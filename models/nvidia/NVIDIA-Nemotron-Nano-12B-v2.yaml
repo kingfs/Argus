@@ -1,0 +1,58 @@
+schema_version: 2
+id: nvidia/nvidia-nemotron-nano-12b-v2
+name: NVIDIA-Nemotron-Nano-12B-v2
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-12B-v2
+identifiers:
+  huggingface:
+    - nvidia/NVIDIA-Nemotron-Nano-12B-v2
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-12B-v2
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-12B-v2
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-12B-v2
+upstream:
+  huggingface:
+    id: nvidia/NVIDIA-Nemotron-Nano-12B-v2
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - nvidia
+      - pytorch
+      - text-generation
+      - conversational
+      - en
+      - es
+      - fr
+      - de
+      - it
+      - ja
+      - dataset:nvidia/Nemotron-Post-Training-Dataset-v1
+      - dataset:nvidia/Nemotron-Post-Training-Dataset-v2
+      - dataset:nvidia/Nemotron-Pretraining-Dataset-sample
+      - dataset:nvidia/Nemotron-CC-v2
+      - dataset:nvidia/Nemotron-CC-Math-v1
+      - dataset:nvidia/Nemotron-Pretraining-SFT-v1
+      - arxiv:2504.03624
+      - arxiv:2508.14444
+      - arxiv:2412.02595
+      - base_model:nvidia/NVIDIA-Nemotron-Nano-12B-v2-Base
+      - base_model:finetune:nvidia/NVIDIA-Nemotron-Nano-12B-v2-Base
+      - license:other
+      - endpoints_compatible
+      - region:us
+      - deploy:sagemaker
+      - deploy:azure

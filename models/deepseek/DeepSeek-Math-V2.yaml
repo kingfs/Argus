@@ -1,0 +1,41 @@
+schema_version: 2
+id: deepseek/deepseek-math-v2
+name: DeepSeek-Math-V2
+provider: DeepSeek
+developer: deepseek
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/deepseek-ai/DeepSeek-Math-V2
+identifiers:
+  huggingface:
+    - deepseek-ai/DeepSeek-Math-V2
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/deepseek-ai/DeepSeek-Math-V2
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/deepseek-ai/DeepSeek-Math-V2
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/deepseek-ai/DeepSeek-Math-V2
+upstream:
+  huggingface:
+    id: deepseek-ai/DeepSeek-Math-V2
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - deepseek_v32
+      - text-generation
+      - conversational
+      - base_model:deepseek-ai/DeepSeek-Math-V2
+      - base_model:quantized:deepseek-ai/DeepSeek-Math-V2
+      - license:apache-2.0
+      - endpoints_compatible
+      - fp8
+      - region:us
