@@ -1,7 +1,7 @@
 {
   "providers": 54,
-  "models": 1210,
-  "models_with_official_links": 1007,
+  "models": 1204,
+  "models_with_official_links": 1004,
   "uncataloged_publishers": {
     "Anthracite-Org": 1,
     "Cognitivecomputations": 1,
@@ -15,7 +15,6 @@
     "neversleep": 2,
     "raifle": 1,
     "sao10k": 2,
-    "stealth": 3,
     "switchpoint": 1,
     "typesafe": 1,
     "unbiased": 1

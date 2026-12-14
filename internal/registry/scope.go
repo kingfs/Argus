@@ -135,6 +135,11 @@ func ScopeReason(m Model) string {
 	if strings.TrimSpace(m.Kind) != "" {
 		return ""
 	}
+	// OpenRouter's anonymous "Stealth" namespace has no reviewable publisher:
+	// those records cannot establish model identity and are never collected.
+	if isAnonymousStealth(m) {
+		return "out-of-scope-anonymous:stealth"
+	}
 	// A precision or compression variant is the same model as the checkpoint it
 	// was derived from, so it never becomes a record of its own.
 	if format := QuantizationFormat(m); format != "" {
@@ -171,6 +176,27 @@ func ScopeReason(m Model) string {
 // catalog does not collect.
 func IsOutOfScope(m Model) bool {
 	return ScopeReason(m) != ""
+}
+
+// isAnonymousStealth reports whether m comes from OpenRouter's anonymous
+// "stealth" namespace. Those entries are unnamed previews with no publisher to
+// review, no official identity and no stable model card, so they never become
+// catalog records. Only explicit namespace/publisher signals count; arbitrary
+// words in a description must not exclude a regular model.
+func isAnonymousStealth(m Model) bool {
+	for _, id := range append([]string{m.ID}, m.Identifiers.OpenRouter...) {
+		normalized := strings.ToLower(strings.TrimPrefix(strings.TrimSpace(id), routingNamespacePrefix))
+		if strings.HasPrefix(normalized, "stealth/") {
+			return true
+		}
+	}
+	for _, value := range []string{m.Provider, m.Developer} {
+		normalized := strings.ToLower(strings.TrimSpace(value))
+		if normalized == "stealth" {
+			return true
+		}
+	}
+	return strings.HasPrefix(strings.ToLower(strings.TrimSpace(m.Name)), "stealth:")
 }
 
 // identityText joins the publisher-authored fields that describe what a record

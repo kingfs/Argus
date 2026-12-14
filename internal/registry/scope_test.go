@@ -214,3 +214,30 @@ func TestInScopePipelineAllowlist(t *testing.T) {
 		}
 	}
 }
+
+func TestScopeReasonExcludesAnonymousStealthModels(t *testing.T) {
+	cases := []struct {
+		name  string
+		model Model
+		want  string
+	}{
+		{"stealth id namespace", Model{ID: "stealth/ox-alpha", Name: "Ox Alpha", Provider: "Stealth", Developer: "stealth"}, "out-of-scope-anonymous:stealth"},
+		{"stealth routing alias id", Model{ID: "~stealth/union-alpha", Name: "Union Alpha"}, "out-of-scope-anonymous:stealth"},
+		{"stealth developer spelling", Model{ID: "openrouter/unknown-preview", Name: "Unknown Preview", Developer: "stealth"}, "out-of-scope-anonymous:stealth"},
+		{"stealth name prefix", Model{ID: "openrouter/preview-1", Name: "Stealth: Preview 1"}, "out-of-scope-anonymous:stealth"},
+		{"stealth openrouter identifier", Model{ID: "preview/model", Name: "Preview", Identifiers: ModelIdentifiers{OpenRouter: []string{"stealth/preview"}}}, "out-of-scope-anonymous:stealth"},
+		{"regular model mentioning stealth in description", Model{ID: "openai/gpt-5", Name: "GPT-5", Description: "A stealth release from OpenAI."}, ""},
+		{"publisher named stealth technologies", Model{ID: "stealth-technologies/model", Name: "Model", Provider: "Stealth Technologies", Developer: "stealth-technologies"}, ""},
+	}
+	for _, tc := range cases {
+		t.Run(tc.name, func(t *testing.T) {
+			if got := ScopeReason(tc.model); got != tc.want {
+				t.Fatalf("ScopeReason = %q, want %q", got, tc.want)
+			}
+			wantCompiled := tc.want == ""
+			if got := IsCompiledKind(ClassifyKind(tc.model)); got != wantCompiled {
+				t.Fatalf("IsCompiledKind = %t, want %t", got, wantCompiled)
+			}
+		})
+	}
+}

@@ -44,6 +44,10 @@ to:
 
 It does not collect:
 
+- **anonymous Stealth models**: OpenRouter's `stealth/` namespace (and records
+  published as `Stealth`) has no reviewable publisher, official identity or
+  stable model card. Such records are marked `out-of-scope-anonymous:stealth`
+  and never reach compiled artifacts, even when they look like a chat model;
 - **domain-science models**, even when a publisher exposes them through a
   language-model pipeline tag: protein, DNA/RNA, genome, molecule, chemistry,
   materials, climate and other field-specific research models, including
