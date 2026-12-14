@@ -2,8 +2,8 @@
   "schema_version": 3,
   "summary": {
     "models": 1210,
-    "compiled": 671,
-    "candidates": 513,
+    "compiled": 669,
+    "candidates": 515,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
@@ -18,8 +18,8 @@
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 888,
-      "openrouter": 322
+      "official_huggingface": 891,
+      "openrouter": 319
     },
     "unverified": [
       {
@@ -1452,6 +1452,7 @@
     "arcee-ai/trinity-mini-base",
     "arcee-ai/trinity-nano-base",
     "baidu/ernie-5.5-flash-base",
+    "bytedance-seed/seed-oss-36b-base",
     "bytedance-seed/stable-diffcoder-8b-base",
     "cohere/tiny-aya-base",
     "ibm-granite/granite-4.0-1b-base",

@@ -1,0 +1,51 @@
+schema_version: 2
+id: microsoft/phi-4-reasoning-plus
+name: Phi-4-reasoning-plus
+provider: Microsoft
+developer: microsoft
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/microsoft/Phi-4-reasoning-plus
+identifiers:
+  huggingface:
+    - microsoft/Phi-4-reasoning-plus
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/microsoft/Phi-4-reasoning-plus
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/microsoft/Phi-4-reasoning-plus
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/microsoft/Phi-4-reasoning-plus
+upstream:
+  huggingface:
+    id: microsoft/Phi-4-reasoning-plus
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - phi3
+      - text-generation
+      - phi
+      - nlp
+      - math
+      - code
+      - chat
+      - conversational
+      - reasoning
+      - en
+      - arxiv:2504.21318
+      - base_model:microsoft/phi-4
+      - base_model:finetune:microsoft/phi-4
+      - license:mit
+      - eval-results
+      - text-generation-inference
+      - endpoints_compatible
+      - region:us
+      - deploy:azure

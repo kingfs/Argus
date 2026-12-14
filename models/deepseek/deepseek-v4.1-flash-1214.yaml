@@ -1,0 +1,112 @@
+schema_version: 2
+id: deepseek/deepseek-v4.1-flash-1214
+name: 'DeepSeek: DeepSeek V4.1 Flash 1214'
+provider: DeepSeek
+developer: deepseek
+lifecycle: active
+description: DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...
+description_cn: DeepSeek V4.1 Flash 1214 是 DeepSeek 于 12 月 14 日发布的更新，专为编码智能体和计算机使用场景设计。该模型支持并行调用工具，使智能体能够同时从独立任务中获取结果……
+context_length: 1048576
+max_output: 393216
+features:
+  - CapChat
+  - CapFunctionCall
+  - CapJsonMode
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+aliases:
+  - ~deepseek/deepseek-flash-latest
+discovered_at: 2026-12-14T16:29:29.731468716Z
+links:
+  model_card: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+identifiers:
+  huggingface:
+    - deepseek-ai/DeepSeek-V4.1-Flash-1214
+  openrouter:
+    - deepseek/deepseek-v4.1-flash-1214
+    - ~deepseek/deepseek-flash-latest
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: deepseek/deepseek-v4.1-flash-20261214
+    huggingface_id: deepseek-ai/DeepSeek-V4.1-Flash-1214
+    supported_parameters:
+      - frequency_penalty
+      - include_reasoning
+      - logit_bias
+      - logprobs
+      - max_tokens
+      - min_p
+      - presence_penalty
+      - reasoning
+      - reasoning_effort
+      - repetition_penalty
+      - response_format
+      - seed
+      - stop
+      - strict_tool_schemas
+      - structured_outputs
+      - temperature
+      - tool_choice
+      - tools
+      - top_k
+      - top_logprobs
+      - top_p
+    input_modalities:
+      - image
+      - text
+    output_modalities:
+      - text
+    fetched_at: 2026-12-14T16:29:34.125870859Z
+  huggingface:
+    id: deepseek-ai/DeepSeek-V4.1-Flash-1214
+    revision: 1589ebaad349c28fa53ee02584ff0b48c1728522
+    pipeline_tag: image-text-to-text
+    model_type: deepseek_v41
+    architectures:
+      - DeepseekV41ForCausalLM
+    license: mit
+    tags:
+      - 8-bit
+      - conversational
+      - deepseek_v41
+      - endpoints_compatible
+      - eval-results
+      - fp8
+      - image-text-to-text
+      - license:mit
+      - region:us
+      - safetensors
+      - text-generation
+      - transformers
+    tokenizer_model_max_length: 1048576
+    structured_files:
+      - config.json
+      - tokenizer_config.json
+    fetched_at: 2026-12-14T16:29:34.504492792Z
+reasoning:
+  supported: true
+  default_enabled: true
+  default_effort: high
+  supported_efforts:
+    - high
+    - low
+    - max
+    - none

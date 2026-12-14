@@ -1,0 +1,40 @@
+schema_version: 2
+id: bytedance-seed/seed-oss-36b-base-wosyn
+name: Seed-OSS-36B-Base-woSyn
+provider: ByteDance Seed
+developer: bytedance-seed
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Base-woSyn
+identifiers:
+  huggingface:
+    - ByteDance-Seed/Seed-OSS-36B-Base-woSyn
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Base-woSyn
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Base-woSyn
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Base-woSyn
+upstream:
+  huggingface:
+    id: ByteDance-Seed/Seed-OSS-36B-Base-woSyn
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - seed_oss
+      - text-generation
+      - vllm
+      - conversational
+      - license:apache-2.0
+      - eval-results
+      - endpoints_compatible
+      - region:us
