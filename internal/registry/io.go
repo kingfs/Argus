@@ -21,6 +21,7 @@ func Decode(data []byte) (Model, error) {
 
 func Scan(root string) ([]Model, error) {
 	var models []Model
+	seen := make(map[string]string)
 	err := filepath.Walk(root, func(path string, info os.FileInfo, err error) error {
 		if err != nil {
 			return err
@@ -33,6 +34,11 @@ func Scan(root string) ([]Model, error) {
 			return err
 		}
 		if model.ID != "" {
+			key := strings.ToLower(model.ID)
+			if previous, ok := seen[key]; ok {
+				return fmt.Errorf("duplicate model ID %q in %s and %s", model.ID, previous, path)
+			}
+			seen[key] = path
 			models = append(models, model)
 		}
 		return nil

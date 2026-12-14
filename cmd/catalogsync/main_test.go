@@ -82,7 +82,7 @@ func TestMaterializeCandidateIsExcludedUntilReady(t *testing.T) {
 	if err := materializeCandidates(&r, []provider.Provider{p}, nil, config{ModelsDir: root, Limit: 1}); err != nil {
 		t.Fatal(err)
 	}
-	model, err := registry.Load(filepath.Join(root, "example", "New-Model.yaml"))
+	model, err := registry.Load(filepath.Join(root, "example", "new-model.yaml"))
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -157,7 +157,7 @@ func TestMaterializeCandidatesRefusesOutOfScopeRepository(t *testing.T) {
 	if got.ScopeReason != "out-of-scope-domain:protein" {
 		t.Fatalf("scope reason = %q", got.ScopeReason)
 	}
-	if _, err := registry.Load(filepath.Join(root, "microsoft", "Dayhoff-170M-GRS-SS-14000.yaml")); err == nil {
+	if _, err := registry.Load(filepath.Join(root, "microsoft", "dayhoff-170m-grs-ss-14000.yaml")); err == nil {
 		t.Fatal("an out-of-scope repository must not be materialized")
 	}
 }
@@ -176,7 +176,7 @@ func TestMaterializeCandidatesRefusesPackagingRepository(t *testing.T) {
 	if got := r.HuggingFaceCandidates[0].Status; got != statusPackaging {
 		t.Fatalf("status = %q, want %q", got, statusPackaging)
 	}
-	if _, err := registry.Load(filepath.Join(root, "microsoft", "Fara-7B-onnx.yaml")); err == nil {
+	if _, err := registry.Load(filepath.Join(root, "microsoft", "fara-7b-onnx.yaml")); err == nil {
 		t.Fatal("a packaging repository must not be materialized")
 	}
 }
@@ -213,7 +213,7 @@ func TestMaterializeCandidatesKeepsOutOfPolicyTasksQueued(t *testing.T) {
 	if got := byRepo["microsoft/VibeVoice-ASR"].Status; got != "new" {
 		t.Fatalf("asr status = %q, want new", got)
 	}
-	if _, err := registry.Load(filepath.Join(root, "qwen", "Qwen3.5-32B.yaml")); err != nil {
+	if _, err := registry.Load(filepath.Join(root, "qwen", "qwen3.5-32b.yaml")); err != nil {
 		t.Fatalf("an in-policy text model must be materialized: %v", err)
 	}
 }

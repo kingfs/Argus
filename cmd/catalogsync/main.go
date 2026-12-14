@@ -465,7 +465,8 @@ func materializeCandidates(r *report, providers []provider.Provider, models []re
 		if !ok {
 			continue
 		}
-		id := p.ID + "/" + strings.ToLower(modelSuffix(candidate.RepositoryID))
+		suffix := strings.ToLower(modelSuffix(candidate.RepositoryID))
+		id := p.ID + "/" + suffix
 		if known[strings.ToLower(id)] {
 			candidate.Status = "registered"
 			continue
@@ -475,7 +476,11 @@ func materializeCandidates(r *report, providers []provider.Provider, models []re
 			candidate.Status = "serving_variant"
 			continue
 		}
-		path := filepath.Join(cfg.ModelsDir, p.ID, safeFilename(model.Name)+".yaml")
+		// Use the normalized ID for the filename, not the display name: HF
+		// repository names keep their original casing, while OpenRouter uses
+		// lowercase IDs. Two differently-cased files for one model would both
+		// be loaded by registry.Scan and render as duplicate catalog cards.
+		path := filepath.Join(cfg.ModelsDir, p.ID, safeFilename(suffix)+".yaml")
 		if err := os.MkdirAll(filepath.Dir(path), 0o755); err != nil {
 			return err
 		}

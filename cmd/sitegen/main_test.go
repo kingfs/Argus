@@ -49,6 +49,39 @@ func TestBuildCatalogCleansProviderAndOmitsFreeTag(t *testing.T) {
 	}
 }
 
+func TestBuildCatalogFallsBackToProviderLinks(t *testing.T) {
+	catalog := buildCatalog([]provider.Provider{{
+		ID: "google", Name: "Google",
+		Official: provider.Official{
+			Homepage:      "https://deepmind.google/",
+			Documentation: "https://ai.google.dev/gemini-api/docs/models",
+		},
+	}}, []registry.Model{
+		{ID: "google/gemini-nano-banana-3", Name: "Google: Nano Banana 3", Provider: "Google", ContextLen: 1, Features: []string{"CapChat"}},
+		{
+			ID: "google/gemini-test", Name: "Google: Test", Provider: "Google", ContextLen: 1, Features: []string{"CapChat"},
+			Links: registry.ModelLinks{Official: "https://example.com/model", ModelCard: "https://huggingface.co/example/model"},
+		},
+	}, nil)
+
+	first := catalog.Models[0]
+	if first.Links["official"] != "https://deepmind.google/" || first.Links["documentation"] != "https://ai.google.dev/gemini-api/docs/models" {
+		t.Fatalf("provider links were not used as fallback: %+v", first.Links)
+	}
+	second := catalog.Models[1]
+	if second.Links["official"] != "https://example.com/model" {
+		t.Fatalf("model-specific official link was overwritten: %+v", second.Links)
+	}
+	if second.Links["model_card"] != "https://huggingface.co/example/model" || second.Links["documentation"] != "https://ai.google.dev/gemini-api/docs/models" {
+		t.Fatalf("unexpected merged links: %+v", second.Links)
+	}
+
+	bare := buildCatalog(nil, []registry.Model{{ID: "x/y", Name: "Y", Provider: "X", ContextLen: 1, Features: []string{"CapChat"}}}, nil)
+	if bare.Models[0].Links != nil {
+		t.Fatalf("model without any links should stay nil: %+v", bare.Models[0].Links)
+	}
+}
+
 func TestBuildCatalogSkipsServingVariants(t *testing.T) {
 	catalog := buildCatalog(nil, []registry.Model{
 		{ID: "deepseek/deepseek-v4-flash", Name: "DeepSeek: DeepSeek V4 Flash", Provider: "DeepSeek", ContextLen: 1, Features: []string{"CapChat"}},

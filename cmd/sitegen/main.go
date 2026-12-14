@@ -157,7 +157,7 @@ func buildCatalog(providers []provider.Provider, models []registry.Model, releas
 			Provider: sp.Name, ProviderID: sp.ID, Developer: m.Developer, Lifecycle: m.Lifecycle,
 			Description: m.Description, DescriptionCN: m.DescriptionCN, ContextLength: m.ContextLen,
 			MaxOutput: m.MaxOutput, ReleasedAt: modelReleaseDate(m, releaseDates), Authority: sp.Authority,
-			Tags: tags, Aliases: m.Aliases, Links: modelLinks(m.Links),
+			Tags: tags, Aliases: m.Aliases, Links: modelLinks(m.Links, sp),
 		})
 		result.Stats.Models++
 		if contains(tags, "multimodal") {
@@ -219,8 +219,18 @@ func modelTags(m registry.Model) []string {
 	return tags
 }
 
-func modelLinks(l registry.ModelLinks) map[string]string {
+func modelLinks(l registry.ModelLinks, provider siteProvider) map[string]string {
 	links := map[string]string{"official": l.Official, "documentation": l.Documentation, "model_card": l.ModelCard, "paper": l.Paper, "repository": l.Repository}
+	// A reviewed publisher's official page and docs apply to its models even
+	// when the individual YAML record has no upstream model card (typical for
+	// closed API models such as Gemini or Grok). Without this fallback those
+	// cards render with no links at all in the default catalog view.
+	if links["official"] == "" {
+		links["official"] = provider.Homepage
+	}
+	if links["documentation"] == "" {
+		links["documentation"] = provider.Documentation
+	}
 	for key, value := range links {
 		if value == "" {
 			delete(links, key)
