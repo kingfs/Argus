@@ -1,0 +1,44 @@
+schema_version: 2
+id: nvidia/nemotron-research-reasoning-qwen-1.5b
+name: Nemotron-Research-Reasoning-Qwen-1.5B
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/Nemotron-Research-Reasoning-Qwen-1.5B
+identifiers:
+  huggingface:
+    - nvidia/Nemotron-Research-Reasoning-Qwen-1.5B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/Nemotron-Research-Reasoning-Qwen-1.5B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Nemotron-Research-Reasoning-Qwen-1.5B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Nemotron-Research-Reasoning-Qwen-1.5B
+upstream:
+  huggingface:
+    id: nvidia/Nemotron-Research-Reasoning-Qwen-1.5B
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - qwen2
+      - text-generation
+      - conversational
+      - en
+      - arxiv:2505.24864
+      - arxiv:2510.01180
+      - base_model:deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B
+      - base_model:finetune:deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B
+      - license:cc-by-nc-4.0
+      - text-generation-inference
+      - endpoints_compatible
+      - region:us

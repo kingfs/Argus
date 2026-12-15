@@ -43,7 +43,6 @@ provenance:
 upstream:
   openrouter:
     canonical_slug: qwen/qwen3.8-flash-20260826
-    huggingface_id: Qwen/Qwen3.8-Flash-Next
     supported_parameters:
       - frequency_penalty
       - include_reasoning
@@ -69,7 +68,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-12-10T16:03:56.223150262Z
+    fetched_at: 2026-12-15T20:56:55.043291837Z
   huggingface:
     id: Qwen/Qwen3.8-Flash-Next
     revision: de4b8e4d43b917e7706784d8bb445c9af86a3540

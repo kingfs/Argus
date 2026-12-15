@@ -1,0 +1,95 @@
+schema_version: 2
+id: qwen/qwen3.8-flash-next
+name: 'Qwen: Qwen3.8 Flash Next'
+provider: Qwen
+developer: qwen
+description: Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...
+description_cn: Qwen3.8-Flash-Next 是阿里 Qwen 团队推出的开源权重多模态推理模型，托管的 Qwen3.8 Flash 即基于此模型构建。它支持文本、图像和视频输入，并具备原生...
+context_length: 262144
+max_output: 32768
+features:
+  - CapChat
+  - CapJsonMode
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+  - ModalityVideoIn
+discovered_at: 2026-12-15T20:56:48.251255756Z
+links:
+  model_card: https://huggingface.co/Qwen/Qwen3.8-Flash-Next
+identifiers:
+  huggingface:
+    - Qwen/Qwen3.8-Flash-Next
+  openrouter:
+    - qwen/qwen3.8-flash-next
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: qwen/qwen3.8-flash-next-20260826
+    huggingface_id: Qwen/Qwen3.8-Flash-Next
+    supported_parameters:
+      - frequency_penalty
+      - include_reasoning
+      - max_tokens
+      - min_p
+      - presence_penalty
+      - reasoning
+      - repetition_penalty
+      - response_format
+      - seed
+      - stop
+      - structured_outputs
+      - temperature
+      - top_k
+      - top_p
+    input_modalities:
+      - image
+      - text
+      - video
+    output_modalities:
+      - text
+    fetched_at: 2026-12-15T20:56:55.043707934Z
+  huggingface:
+    id: Qwen/Qwen3.8-Flash-Next
+    revision: 812d96e10a0dd82b69d749e68693698cf6c36daa
+    pipeline_tag: image-text-to-text
+    model_type: qwen4_exp
+    architectures:
+      - Qwen4ExpForConditionalGeneration
+    license: other
+    tags:
+      - conversational
+      - endpoints_compatible
+      - eval-results
+      - image-text-to-text
+      - license:other
+      - qwen4_exp
+      - region:us
+      - safetensors
+      - transformers
+    tokenizer_model_max_length: 262144
+    processor_class: Qwen3VLProcessor
+    structured_files:
+      - config.json
+      - preprocessor_config.json
+      - tokenizer_config.json
+    fetched_at: 2026-12-15T20:56:55.788288016Z
+reasoning:
+  supported: true
+  default_enabled: true

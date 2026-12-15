@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1210,
-    "compiled": 669,
-    "candidates": 515,
+    "models": 1216,
+    "compiled": 670,
+    "candidates": 520,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
@@ -12,13 +12,13 @@
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1184,
+    "model": 1190,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 891,
+      "official_huggingface": 897,
       "openrouter": 319
     },
     "unverified": [
@@ -1492,6 +1492,7 @@
     "tencent/wedlm-8b-base",
     "tencent/youtu-llm-2b-base",
     "tencent/youtu-llm-a7b-base",
+    "tencent/youtu-vl-a4b-base",
     "thinkingmachines/inkling-2-mini-base",
     "xiaomi/mimo-7b-base",
     "xiaomi/mimo-v2-flash-base",

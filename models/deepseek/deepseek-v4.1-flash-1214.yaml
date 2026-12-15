@@ -16,6 +16,7 @@ features:
   - ModalityTextIn
   - ModalityTextOut
 aliases:
+  - deepseek/deepseek-v4.1-flash-1214:batch
   - ~deepseek/deepseek-flash-latest
 discovered_at: 2026-12-14T16:29:29.731468716Z
 links:
@@ -25,6 +26,7 @@ identifiers:
     - deepseek-ai/DeepSeek-V4.1-Flash-1214
   openrouter:
     - deepseek/deepseek-v4.1-flash-1214
+    - deepseek/deepseek-v4.1-flash-1214:batch
     - ~deepseek/deepseek-flash-latest
 provenance:
   context_length:
@@ -52,8 +54,10 @@ upstream:
       - include_reasoning
       - logit_bias
       - logprobs
+      - max_completion_tokens
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - reasoning_effort
@@ -74,7 +78,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-14T16:29:34.125870859Z
+    fetched_at: 2026-12-15T20:56:55.035977627Z
   huggingface:
     id: deepseek-ai/DeepSeek-V4.1-Flash-1214
     revision: 1589ebaad349c28fa53ee02584ff0b48c1728522

@@ -47,13 +47,10 @@ upstream:
     supported_parameters:
       - frequency_penalty
       - include_reasoning
-      - logit_bias
       - logprobs
       - max_tokens
-      - min_p
       - presence_penalty
       - reasoning
-      - repetition_penalty
       - response_format
       - seed
       - stop
@@ -68,7 +65,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-11-24T11:43:41.776639637Z
+    fetched_at: 2026-12-15T20:56:55.037894805Z
   huggingface:
     id: inclusionAI/Ling-3.0-flash
     revision: c12bd30a9b032e932c8ce5ad0d211071e23a7fe1

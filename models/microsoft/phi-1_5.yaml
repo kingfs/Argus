@@ -1,0 +1,43 @@
+schema_version: 2
+id: microsoft/phi-1_5
+name: phi-1_5
+provider: Microsoft
+developer: microsoft
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/microsoft/phi-1_5
+identifiers:
+  huggingface:
+    - microsoft/phi-1_5
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/microsoft/phi-1_5
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/microsoft/phi-1_5
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/microsoft/phi-1_5
+upstream:
+  huggingface:
+    id: microsoft/phi-1_5
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - phi
+      - text-generation
+      - nlp
+      - code
+      - en
+      - arxiv:2309.05463
+      - license:mit
+      - text-generation-inference
+      - endpoints_compatible
+      - region:us
+      - deploy:azure
