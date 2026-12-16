@@ -2,12 +2,12 @@
   "schema_version": 1,
   "kind": "model_card",
   "model_id": "baidu/unlimited-svg",
-  "status": "pending",
-  "created_at": "2026-12-14T16:29:36.242606717Z",
+  "status": "partially_accepted",
+  "created_at": "2026-12-16T12:56:49.951524Z",
   "source": {
-    "url": "https://huggingface.co/baidu/Unlimited-SVG/resolve/cc45db73d62f570bc36e40fbee094ef09b132a2f/README.md",
-    "revision": "cc45db73d62f570bc36e40fbee094ef09b132a2f",
-    "sha256": "09a288e4e02079e9067b24b6c820ae68bd8f512c4aa8b389e5ba744b42e6178e"
+    "url": "https://huggingface.co/baidu/Unlimited-SVG/resolve/63a509cb38ff64917dbc76662bf2fdf4856e47b2/README.md",
+    "revision": "63a509cb38ff64917dbc76662bf2fdf4856e47b2",
+    "sha256": "d57e218f50438f3805abf22aea3db6f61a1fa6c7d6d9b35d0906ba21ff841548"
   },
   "generator": {
     "model": "qwen/qwen3.8-27b",
@@ -16,8 +16,8 @@
   "claims": [
     {
       "field": "description",
-      "value": "A multimodal model that redraws any image as a structured, editable SVG using 0.5B activated parameters.",
-      "evidence": "a multimodal model that redraws any image as a structured, editable SVG using just 0.5B activated parameters.",
+      "value": "A multimodal model by Baidu that converts images into structured, editable SVGs using 0.5B activated parameters, supporting 2048x2048 image input and Long-form SVG generation exceeding 10,000 tokens.",
+      "evidence": "We present Unlimited-SVG, a multimodal model that redraws any image as a structured, editable SVG using just 0.5B activated parameters.",
       "section": "## Release",
       "confidence": "high"
     },
@@ -29,7 +29,12 @@
         "ModalityImageIn"
       ],
       "evidence": "pipeline_tag: image-text-to-text",
-      "section": "YAML Front Matter",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.supported",
+      "value": false,
+      "evidence": "pipeline_tag: image-text-to-text",
       "confidence": "high"
     }
   ]

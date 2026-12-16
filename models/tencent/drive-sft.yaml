@@ -1,0 +1,41 @@
+schema_version: 2
+id: tencent/drive-sft
+name: DRIVE-SFT
+provider: Tencent Hunyuan
+developer: tencent
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/tencent/DRIVE-SFT
+identifiers:
+  huggingface:
+    - tencent/DRIVE-SFT
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/tencent/DRIVE-SFT
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/tencent/DRIVE-SFT
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/tencent/DRIVE-SFT
+upstream:
+  huggingface:
+    id: tencent/DRIVE-SFT
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - qwen2
+      - text-generation
+      - conversational
+      - arxiv:2511.06307
+      - base_model:Qwen/Qwen2.5-32B-Instruct
+      - base_model:finetune:Qwen/Qwen2.5-32B-Instruct
+      - text-generation-inference
+      - endpoints_compatible
+      - region:us

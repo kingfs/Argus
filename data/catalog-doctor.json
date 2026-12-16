@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1216,
+    "models": 1222,
     "compiled": 670,
-    "candidates": 520,
+    "candidates": 526,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
-    "identity_gaps": 145,
-    "unverified_identities": 267
+    "identity_gaps": 146,
+    "unverified_identities": 268
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1190,
+    "model": 1196,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 897,
-      "openrouter": 319
+      "official_huggingface": 902,
+      "openrouter": 320
     },
     "unverified": [
       {
@@ -464,6 +464,11 @@
       },
       {
         "id": "google/lyria-3-pro-preview",
+        "provider": "google",
+        "source": "openrouter"
+      },
+      {
+        "id": "google/lyria-4",
         "provider": "google",
         "source": "openrouter"
       },
@@ -1750,6 +1755,10 @@
     },
     {
       "id": "google/lyria-3-pro-preview",
+      "provider": "google"
+    },
+    {
+      "id": "google/lyria-4",
       "provider": "google"
     },
     {

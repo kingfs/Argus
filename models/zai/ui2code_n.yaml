@@ -1,0 +1,44 @@
+schema_version: 2
+id: zai/ui2code_n
+name: UI2Code_N
+provider: Z.ai
+developer: zai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/zai-org/UI2Code_N
+identifiers:
+  huggingface:
+    - zai-org/UI2Code_N
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/zai-org/UI2Code_N
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/zai-org/UI2Code_N
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/zai-org/UI2Code_N
+upstream:
+  huggingface:
+    id: zai-org/UI2Code_N
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - glm4v
+      - image-text-to-text
+      - conversational
+      - zh
+      - en
+      - arxiv:2511.08195
+      - base_model:zai-org/GLM-4.1V-9B-Base
+      - base_model:finetune:zai-org/GLM-4.1V-9B-Base
+      - license:mit
+      - endpoints_compatible
+      - region:us

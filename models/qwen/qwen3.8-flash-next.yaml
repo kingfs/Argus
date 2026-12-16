@@ -56,6 +56,8 @@ upstream:
       - stop
       - structured_outputs
       - temperature
+      - tool_choice
+      - tools
       - top_k
       - top_p
     input_modalities:
@@ -64,7 +66,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-12-15T20:56:55.043707934Z
+    fetched_at: 2026-12-16T12:56:46.903055003Z
   huggingface:
     id: Qwen/Qwen3.8-Flash-Next
     revision: 812d96e10a0dd82b69d749e68693698cf6c36daa

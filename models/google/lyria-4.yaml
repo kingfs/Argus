@@ -1,0 +1,52 @@
+schema_version: 2
+id: google/lyria-4
+name: 'Google: Lyria 4'
+provider: Google
+developer: google
+lifecycle: candidate
+description: Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...
+description_cn: 完整歌曲的定价为每首 0.10 美元。Lyria 4 是谷歌的音乐生成模型，可通过 Gemini API 使用。生成完整歌曲（45 秒至 5 分钟），支持 48...
+context_length: 1048576
+max_output: 65536
+features:
+  - CapChat
+  - CapJsonMode
+  - ModalityAudioIn
+  - ModalityAudioOut
+  - ModalityTextIn
+  - ModalityTextOut
+discovered_at: 2026-12-16T12:56:40.351853429Z
+identifiers:
+  openrouter:
+    - google/lyria-4
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: google/lyria-4-20261215
+    supported_parameters:
+      - max_tokens
+      - response_format
+      - seed
+      - temperature
+      - top_p
+    input_modalities:
+      - audio
+      - text
+    output_modalities:
+      - audio
+      - text
+    fetched_at: 2026-12-16T12:56:46.897685535Z
