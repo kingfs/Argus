@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1222,
+    "models": 1227,
     "compiled": 670,
-    "candidates": 526,
+    "candidates": 531,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
@@ -12,13 +12,13 @@
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1196,
+    "model": 1201,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 902,
+      "official_huggingface": 907,
       "openrouter": 320
     },
     "unverified": [

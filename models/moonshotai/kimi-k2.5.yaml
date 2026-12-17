@@ -29,6 +29,7 @@ upstream:
     supported_parameters:
       - frequency_penalty
       - include_reasoning
+      - max_completion_tokens
       - max_tokens
       - reasoning
       - response_format
@@ -45,7 +46,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-11-24T11:43:41.779449933Z
+    fetched_at: 2026-12-17T07:52:14.522317605Z
   huggingface:
     id: moonshotai/Kimi-K2.5
     revision: 4d01dfe0332d63057c186e0b262165819efb6611

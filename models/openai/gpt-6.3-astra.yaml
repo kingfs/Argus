@@ -50,6 +50,7 @@ upstream:
     canonical_slug: openai/gpt-6.3-astra-20261211
     supported_parameters:
       - include_reasoning
+      - max_completion_tokens
       - max_tokens
       - reasoning
       - reasoning_effort
@@ -66,7 +67,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-12T16:10:30.721320898Z
+    fetched_at: 2026-12-17T07:52:14.525208297Z
 reasoning:
   supported: true
   mandatory: true

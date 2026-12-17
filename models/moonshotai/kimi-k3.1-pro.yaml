@@ -55,6 +55,7 @@ upstream:
       - include_reasoning
       - logit_bias
       - logprobs
+      - max_completion_tokens
       - max_tokens
       - min_p
       - parallel_tool_calls
@@ -78,7 +79,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-11-24T11:43:41.77990738Z
+    fetched_at: 2026-12-17T07:52:14.523609946Z
   huggingface:
     id: moonshotai/Kimi-K3.1-Pro
     revision: d9e99b0792a5e93b78ea9bea62a68167e36ddd9e

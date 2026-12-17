@@ -1,0 +1,47 @@
+schema_version: 2
+id: nex-agi/nex-ic-flash
+name: Nex-IC-Flash
+provider: Nex AGI
+developer: nex-agi
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nex-agi/Nex-IC-Flash
+identifiers:
+  huggingface:
+    - nex-agi/Nex-IC-Flash
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nex-agi/Nex-IC-Flash
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nex-agi/Nex-IC-Flash
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nex-agi/Nex-IC-Flash
+upstream:
+  huggingface:
+    id: nex-agi/Nex-IC-Flash
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen4_exp
+      - image-text-to-text
+      - nex-ic
+      - semiconductor
+      - ic-design
+      - eda
+      - conversational
+      - en
+      - zh
+      - base_model:Qwen/Qwen3.8-Flash-Next
+      - base_model:finetune:Qwen/Qwen3.8-Flash-Next
+      - license:other
+      - endpoints_compatible
+      - region:us

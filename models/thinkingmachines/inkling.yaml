@@ -35,22 +35,14 @@ upstream:
     canonical_slug: thinkingmachines/inkling-20260715
     huggingface_id: thinkingmachines/Inkling
     supported_parameters:
-      - frequency_penalty
       - include_reasoning
-      - logit_bias
-      - logprobs
       - max_tokens
-      - min_p
-      - presence_penalty
       - reasoning
       - reasoning_effort
-      - repetition_penalty
       - stop
       - temperature
       - tool_choice
       - tools
-      - top_k
-      - top_logprobs
       - top_p
     input_modalities:
       - audio
@@ -58,7 +50,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-11-25T10:37:21.564612723Z
+    fetched_at: 2026-12-17T07:52:14.527994893Z
   huggingface:
     id: thinkingmachines/Inkling
     revision: 828496eeae4c243ff1a22f7f28ff83694f2f7bc9

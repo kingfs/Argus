@@ -1,0 +1,48 @@
+schema_version: 2
+id: nex-agi/nex-ic
+name: Nex-IC
+provider: Nex AGI
+developer: nex-agi
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nex-agi/Nex-IC
+identifiers:
+  huggingface:
+    - nex-agi/Nex-IC
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nex-agi/Nex-IC
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nex-agi/Nex-IC
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nex-agi/Nex-IC
+upstream:
+  huggingface:
+    id: nex-agi/Nex-IC
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - deepseek_v41
+      - text-generation
+      - nex-ic
+      - semiconductor
+      - ic-design
+      - eda
+      - image-text-to-text
+      - en
+      - zh
+      - base_model:deepseek-ai/DeepSeek-V4.1-Flash-1017
+      - base_model:finetune:deepseek-ai/DeepSeek-V4.1-Flash-1017
+      - license:mit
+      - endpoints_compatible
+      - fp8
+      - region:us

@@ -1,7 +1,7 @@
 {
   "providers": 54,
-  "models": 1217,
-  "models_with_official_links": 1016,
+  "models": 1222,
+  "models_with_official_links": 1021,
   "uncataloged_publishers": {
     "Anthracite-Org": 1,
     "Cognitivecomputations": 1,
@@ -22048,7 +22048,8 @@
         "license:apache-2.0",
         "endpoints_compatible",
         "fp8",
-        "region:us"
+        "region:us",
+        "deploy:azure"
       ]
     },
     {
@@ -39892,6 +39893,20 @@
     {
       "provider_id": "allenai",
       "organization": "allenai",
+      "repository_id": "allenai/SamudrACE2-CM4",
+      "status": "new",
+      "url": "https://huggingface.co/allenai/SamudrACE2-CM4",
+      "last_modified": "2026-12-16T19:41:12Z",
+      "tags": [
+        "fme",
+        "doi:10.57967/hf/12500",
+        "license:apache-2.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "allenai",
+      "organization": "allenai",
       "repository_id": "allenai/Sera-4.5A-Sympy-T2",
       "status": "new",
       "url": "https://huggingface.co/allenai/Sera-4.5A-Sympy-T2",
@@ -42773,7 +42788,7 @@
       "repository_id": "allenai/maniflow-tb",
       "status": "out_of_scope",
       "url": "https://huggingface.co/allenai/maniflow-tb",
-      "last_modified": "2026-12-16T10:48:34Z",
+      "last_modified": "2026-12-16T17:50:11Z",
       "pipeline_tag": "robotics",
       "tags": [
         "safetensors",
@@ -42889,6 +42904,99 @@
         "dataset:allenai/MolmoWebMix2-Grounding",
         "base_model:Qwen/Qwen3.5-27B",
         "base_model:finetune:Qwen/Qwen3.5-27B",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "allenai",
+      "organization": "allenai",
+      "repository_id": "allenai/molmoweb2_2B",
+      "registry_id": "allenai/molmoweb2_2b",
+      "status": "materialized",
+      "url": "https://huggingface.co/allenai/molmoweb2_2B",
+      "last_modified": "2026-12-16T07:39:22Z",
+      "pipeline_tag": "image-text-to-text",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen3_5",
+        "image-text-to-text",
+        "multimodal",
+        "web-agent",
+        "computer-use",
+        "browser-automation",
+        "molmoweb",
+        "conversational",
+        "en",
+        "dataset:allenai/MolmoWebMix2",
+        "dataset:allenai/MolmoWebMix2-VQA",
+        "dataset:allenai/MolmoWebMix2-Grounding",
+        "base_model:Qwen/Qwen3.5-2B",
+        "base_model:finetune:Qwen/Qwen3.5-2B",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "allenai",
+      "organization": "allenai",
+      "repository_id": "allenai/molmoweb2_2B_stage1",
+      "registry_id": "allenai/molmoweb2_2b_stage1",
+      "status": "materialized",
+      "url": "https://huggingface.co/allenai/molmoweb2_2B_stage1",
+      "last_modified": "2026-12-16T07:39:44Z",
+      "pipeline_tag": "image-text-to-text",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen3_5",
+        "image-text-to-text",
+        "multimodal",
+        "web-agent",
+        "computer-use",
+        "browser-automation",
+        "molmoweb",
+        "conversational",
+        "en",
+        "dataset:allenai/MolmoWebMix2",
+        "dataset:allenai/MolmoWebMix2-VQA",
+        "dataset:allenai/MolmoWebMix2-Grounding",
+        "base_model:Qwen/Qwen3.5-2B",
+        "base_model:finetune:Qwen/Qwen3.5-2B",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "allenai",
+      "organization": "allenai",
+      "repository_id": "allenai/molmoweb2_2B_stage2",
+      "registry_id": "allenai/molmoweb2_2b_stage2",
+      "status": "materialized",
+      "url": "https://huggingface.co/allenai/molmoweb2_2B_stage2",
+      "last_modified": "2026-12-16T07:39:53Z",
+      "pipeline_tag": "image-text-to-text",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen3_5",
+        "image-text-to-text",
+        "multimodal",
+        "web-agent",
+        "computer-use",
+        "browser-automation",
+        "molmoweb",
+        "conversational",
+        "en",
+        "dataset:allenai/MolmoWebMix2",
+        "dataset:allenai/MolmoWebMix2-VQA",
+        "dataset:allenai/MolmoWebMix2-Grounding",
+        "base_model:Qwen/Qwen3.5-2B",
+        "base_model:finetune:Qwen/Qwen3.5-2B",
         "license:apache-2.0",
         "endpoints_compatible",
         "region:us"
@@ -116315,6 +116423,63 @@
     {
       "provider_id": "nex-agi",
       "organization": "nex-agi",
+      "repository_id": "nex-agi/Nex-IC",
+      "registry_id": "nex-agi/nex-ic",
+      "status": "materialized",
+      "url": "https://huggingface.co/nex-agi/Nex-IC",
+      "last_modified": "2026-12-17T01:19:48Z",
+      "pipeline_tag": "image-text-to-text",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v41",
+        "text-generation",
+        "nex-ic",
+        "semiconductor",
+        "ic-design",
+        "eda",
+        "image-text-to-text",
+        "en",
+        "zh",
+        "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "base_model:finetune:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "license:mit",
+        "endpoints_compatible",
+        "fp8",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "nex-agi",
+      "organization": "nex-agi",
+      "repository_id": "nex-agi/Nex-IC-Flash",
+      "registry_id": "nex-agi/nex-ic-flash",
+      "status": "materialized",
+      "url": "https://huggingface.co/nex-agi/Nex-IC-Flash",
+      "last_modified": "2026-12-16T08:57:49Z",
+      "pipeline_tag": "image-text-to-text",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen4_exp",
+        "image-text-to-text",
+        "nex-ic",
+        "semiconductor",
+        "ic-design",
+        "eda",
+        "conversational",
+        "en",
+        "zh",
+        "base_model:Qwen/Qwen3.8-Flash-Next",
+        "base_model:finetune:Qwen/Qwen3.8-Flash-Next",
+        "license:other",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "nex-agi",
+      "organization": "nex-agi",
       "repository_id": "nex-agi/Nex-N2.5-Max",
       "registry_id": "nex-agi/nex-n2.5-max",
       "status": "materialized",
@@ -117060,7 +117225,7 @@
       "repository_id": "nvidia/Alpamayo2-Edge-DFlash2",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Alpamayo2-Edge-DFlash2",
-      "last_modified": "2026-12-15T00:44:19Z",
+      "last_modified": "2026-12-16T22:32:49Z",
       "pipeline_tag": "robotics",
       "tags": [
         "transformers",
@@ -119451,7 +119616,7 @@
       "repository_id": "nvidia/Cosmos3-H-Dreams",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Cosmos3-H-Dreams",
-      "last_modified": "2026-12-15T14:04:09Z",
+      "last_modified": "2026-12-17T07:03:34Z",
       "pipeline_tag": "image-to-video",
       "tags": [
         "nv-medtech",
@@ -120366,6 +120531,21 @@
         "license:mit",
         "8-bit",
         "fp8",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "nvidia",
+      "organization": "nvidia",
+      "repository_id": "nvidia/DenseReward",
+      "status": "new",
+      "url": "https://huggingface.co/nvidia/DenseReward",
+      "last_modified": "2026-12-08T21:37:25Z",
+      "tags": [
+        "safetensors",
+        "video",
+        "reward-model",
+        "video-quality",
         "region:us"
       ]
     },
@@ -122940,13 +123120,16 @@
       "provider_id": "nvidia",
       "organization": "nvidia",
       "repository_id": "nvidia/Kumo-Tabular",
-      "status": "new",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:tabular-classification",
       "url": "https://huggingface.co/nvidia/Kumo-Tabular",
-      "last_modified": "2026-10-14T17:14:39Z",
+      "last_modified": "2026-12-16T16:04:14Z",
+      "pipeline_tag": "tabular-classification",
       "tags": [
         "kumo_tabular",
         "tabular-foundation-model",
         "structured-data-models",
+        "tabular-classification",
         "license:openmdw-1.1",
         "region:us"
       ]
@@ -134365,9 +134548,8 @@
       "organization": "nvidia",
       "repository_id": "nvidia/Qwen4-35B-A3B-NVFP4",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-quantization:nvfp4",
       "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
-      "last_modified": "2026-12-14T20:39:12Z",
+      "last_modified": "2026-12-17T07:13:53Z",
       "pipeline_tag": "text-generation",
       "tags": [
         "Model Optimizer",
