@@ -1,0 +1,40 @@
+schema_version: 2
+id: tencent/qwen4-35b-a3b-dspine2-b8
+name: Qwen4-35B-A3B-DSpine2-b8
+provider: Tencent Hunyuan
+developer: tencent
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8
+identifiers:
+  huggingface:
+    - tencent/Qwen4-35B-A3B-DSpine2-b8
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8
+upstream:
+  huggingface:
+    id: tencent/Qwen4-35B-A3B-DSpine2-b8
+    pipeline_tag: text-generation
+    tags:
+      - safetensors
+      - qwen3
+      - dspine
+      - dspine2
+      - speculative-decoding
+      - draft-model
+      - sglang
+      - text-generation
+      - license:apache-2.0
+      - region:us

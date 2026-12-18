@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1227,
-    "compiled": 670,
-    "candidates": 531,
+    "models": 1234,
+    "compiled": 672,
+    "candidates": 536,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
-    "identity_gaps": 146,
-    "unverified_identities": 268
+    "identity_gaps": 148,
+    "unverified_identities": 270
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1201,
+    "model": 1208,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 907,
-      "openrouter": 320
+      "official_huggingface": 912,
+      "openrouter": 322
     },
     "unverified": [
       {
@@ -594,6 +594,16 @@
       },
       {
         "id": "mistralai/ministral-3b",
+        "provider": "mistral",
+        "source": "openrouter"
+      },
+      {
+        "id": "mistralai/mistral-5-flash",
+        "provider": "mistral",
+        "source": "openrouter"
+      },
+      {
+        "id": "mistralai/mistral-5-nano",
         "provider": "mistral",
         "source": "openrouter"
       },
@@ -1480,6 +1490,7 @@
     "nvidia/nemotron-labs-diffusion-3b-base",
     "nvidia/nemotron-labs-diffusion-8b-base",
     "nvidia/nemotron-labs-twotower-30b-a3b-base",
+    "nvidia/nvidia-nemotron-nano-12b-v2-base",
     "nvidia/sdllm-ar-1.7b-base",
     "nvidia/sdllm-duo-1.7b-base",
     "nvidia/sdllm-esolm-1.7b-base",
@@ -1851,6 +1862,14 @@
     },
     {
       "id": "mistralai/ministral-3b",
+      "provider": "mistral"
+    },
+    {
+      "id": "mistralai/mistral-5-flash",
+      "provider": "mistral"
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
       "provider": "mistral"
     },
     {

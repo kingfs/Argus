@@ -18,7 +18,6 @@ features:
 aliases:
   - deepseek/deepseek-v4.1-flash-1017:batch
   - deepseek/deepseek-v4.1-flash-1017:tee
-  - ~deepseek/deepseek-flash-latest:tee
 discovered_at: 2026-10-18T06:43:14.956433528Z
 links:
   model_card: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017
@@ -29,7 +28,6 @@ identifiers:
     - deepseek/deepseek-v4.1-flash-1017
     - deepseek/deepseek-v4.1-flash-1017:batch
     - deepseek/deepseek-v4.1-flash-1017:tee
-    - ~deepseek/deepseek-flash-latest:tee
 provenance:
   context_length:
     source: openrouter
