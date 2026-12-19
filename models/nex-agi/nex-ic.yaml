@@ -3,9 +3,13 @@ id: nex-agi/nex-ic
 name: Nex-IC
 provider: Nex AGI
 developer: nex-agi
-lifecycle: candidate
-context_length: 0
+lifecycle: active
+description: Nex-IC is a multimodal agentic model from Nex-AGI, built on [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit...
+description_cn: Nex-IC 是 Nex-AGI 推出的面向半导体行业的多模态代理模型，基于 [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) 构建。专为在长周期工作流中驱动电路仿真器和 EDA 工具而设计，支持模拟电路...
+context_length: 262144
+max_output: 235929
 features:
+  - CapChat
   - ModalityImageIn
   - ModalityTextIn
   - ModalityTextOut
@@ -14,17 +18,53 @@ links:
 identifiers:
   huggingface:
     - nex-agi/Nex-IC
+  openrouter:
+    - nex-agi/nex-ic
 provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/nex-agi/Nex-IC
   id:
     source: official_huggingface
     url: https://huggingface.co/nex-agi/Nex-IC
+  max_output:
+    source: openrouter
   name:
     source: official_huggingface
     url: https://huggingface.co/nex-agi/Nex-IC
+  reasoning:
+    source: openrouter
 upstream:
+  openrouter:
+    canonical_slug: nex-agi/nex-ic-20261217
+    huggingface_id: nex-agi/Nex-IC
+    supported_parameters:
+      - frequency_penalty
+      - include_reasoning
+      - logprobs
+      - max_tokens
+      - presence_penalty
+      - reasoning
+      - response_format
+      - seed
+      - stop
+      - structured_outputs
+      - temperature
+      - tool_choice
+      - tools
+      - top_k
+      - top_logprobs
+      - top_p
+    input_modalities:
+      - image
+      - text
+    output_modalities:
+      - text
+    fetched_at: 2026-12-19T07:08:17.576523854Z
   huggingface:
     id: nex-agi/Nex-IC
     pipeline_tag: image-text-to-text
@@ -46,3 +86,5 @@ upstream:
       - endpoints_compatible
       - fp8
       - region:us
+reasoning:
+  supported: true

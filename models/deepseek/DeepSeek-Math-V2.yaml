@@ -4,6 +4,8 @@ name: DeepSeek-Math-V2
 provider: DeepSeek
 developer: deepseek
 lifecycle: candidate
+description: DeepSeekMath-V2 is a model for self-verifiable mathematical reasoning, capable of theorem proving. It was trained using a verifier as a reward model to improve proof quality. The model, built on DeepSeek-V3.2-Exp-Base, achieved gold-level scores on IMO 2025 and CMO 2024, and 118/120 on Putnam 2024 with scaled test-time compute.
+description_cn: DeepSeekMath-V2 是一款支持自验证的数学推理模型，具备定理证明能力。该模型使用验证器作为奖励模型进行训练，以提升证明质量。基于 DeepSeek-V3.2-Exp-Base 构建，该模型在 IMO 2025 和 CMO 2024 上取得金牌水平得分，并在扩展测试时计算资源下于 Putnam 2024 中取得 118/120 的成绩。
 context_length: 0
 features:
   - ModalityTextIn
@@ -14,6 +16,9 @@ identifiers:
   huggingface:
     - deepseek-ai/DeepSeek-Math-V2
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/deepseek-ai/DeepSeek-Math-V2/resolve/6ea7c60b42df79beac8cfa51ccb7e19b9e7b6e95/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/deepseek-ai/DeepSeek-Math-V2
@@ -23,6 +28,9 @@ provenance:
   name:
     source: official_huggingface
     url: https://huggingface.co/deepseek-ai/DeepSeek-Math-V2
+  reasoning.supported:
+    source: official_model_card
+    url: https://huggingface.co/deepseek-ai/DeepSeek-Math-V2/resolve/6ea7c60b42df79beac8cfa51ccb7e19b9e7b6e95/README.md
 upstream:
   huggingface:
     id: deepseek-ai/DeepSeek-Math-V2
@@ -39,3 +47,5 @@ upstream:
       - endpoints_compatible
       - fp8
       - region:us
+reasoning:
+  supported: true

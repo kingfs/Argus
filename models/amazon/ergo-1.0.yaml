@@ -12,6 +12,7 @@ features:
   - ModalityTextIn
   - ModalityTextOut
 aliases:
+  - amazon/ergo-1.0:batch
   - amazon/ergo-1.0:tee
 discovered_at: 2026-12-01T18:12:43.16125434Z
 links:
@@ -21,6 +22,7 @@ identifiers:
     - Amazon-FMR/Ergo
   openrouter:
     - amazon/ergo-1.0
+    - amazon/ergo-1.0:batch
     - amazon/ergo-1.0:tee
 provenance:
   context_length:

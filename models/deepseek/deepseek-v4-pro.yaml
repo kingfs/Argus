@@ -33,6 +33,7 @@ upstream:
       - max_completion_tokens
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - reasoning_effort
@@ -51,7 +52,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-10T16:03:56.214979078Z
+    fetched_at: 2026-12-19T07:08:17.57146347Z
   huggingface:
     id: deepseek-ai/DeepSeek-V4-Pro
     revision: b5968e9190ef611bbf34a7229255be88a0e937c1

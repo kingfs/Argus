@@ -1,0 +1,60 @@
+schema_version: 2
+id: nvidia/nvidia-nemotron-nano-9b-v2-base
+name: NVIDIA-Nemotron-Nano-9B-v2-Base
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-Base
+identifiers:
+  huggingface:
+    - nvidia/NVIDIA-Nemotron-Nano-9B-v2-Base
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-Base
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-Base
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-Base
+upstream:
+  huggingface:
+    id: nvidia/NVIDIA-Nemotron-Nano-9B-v2-Base
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - nvidia
+      - pytorch
+      - text-generation
+      - en
+      - es
+      - fr
+      - de
+      - ja
+      - it
+      - pt
+      - zh
+      - ar
+      - da
+      - ko
+      - nl
+      - pl
+      - ru
+      - sv
+      - th
+      - dataset:nvidia/Nemotron-Pretraining-Dataset-sample
+      - dataset:nvidia/Nemotron-CC-v2
+      - dataset:nvidia/Nemotron-CC-Math-v1
+      - dataset:nvidia/Nemotron-Pretraining-Code-v1
+      - dataset:nvidia/Nemotron-Pretraining-SFT-v1
+      - arxiv:2508.14444
+      - license:other
+      - endpoints_compatible
+      - region:us

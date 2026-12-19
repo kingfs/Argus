@@ -15,7 +15,11 @@ features:
   - ModalityTextIn
   - ModalityTextOut
 discovered_at: 2026-12-18T07:26:27.092330623Z
+links:
+  model_card: https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
 identifiers:
+  huggingface:
+    - mistralai/NemoChonk-Nano-95B-A7B-Preview
   openrouter:
     - mistralai/mistral-5-nano
 provenance:
@@ -38,6 +42,7 @@ provenance:
 upstream:
   openrouter:
     canonical_slug: mistralai/mistral-5-nano-20261217
+    huggingface_id: mistralai/NemoChonk-Nano-95B-A7B-Preview
     supported_parameters:
       - frequency_penalty
       - include_reasoning
@@ -59,7 +64,69 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-18T07:26:30.890720212Z
+    fetched_at: 2026-12-19T07:08:17.575483924Z
+  huggingface:
+    id: mistralai/NemoChonk-Nano-95B-A7B-Preview
+    revision: 8b1fcd46eae2d962c3ccdab0d1dc929990ac2a07
+    pipeline_tag: image-text-to-text
+    license: other
+    tags:
+      - ar
+      - bg
+      - bn
+      - conversational
+      - cs
+      - da
+      - de
+      - el
+      - en
+      - es
+      - et
+      - eval-results
+      - fa
+      - fi
+      - fr
+      - ga
+      - gu
+      - he
+      - hi
+      - hr
+      - hu
+      - id
+      - image-text-to-text
+      - it
+      - ja
+      - kn
+      - ko
+      - license:other
+      - lt
+      - lv
+      - ml
+      - mr
+      - ms
+      - mt
+      - ne
+      - nl
+      - or
+      - pl
+      - pt
+      - region:us
+      - ro
+      - ru
+      - sk
+      - sl
+      - sr
+      - sv
+      - ta
+      - te
+      - th
+      - tr
+      - uk
+      - ur
+      - vLLM
+      - vi
+      - zh
+    fetched_at: 2026-12-19T07:08:18.099132028Z
 reasoning:
   supported: true
   mandatory: true

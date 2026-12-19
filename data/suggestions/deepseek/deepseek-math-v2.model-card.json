@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "deepseek/deepseek-math-v2",
+  "status": "partially_accepted",
+  "created_at": "2026-12-19T07:08:40.276036971Z",
+  "source": {
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-Math-V2/resolve/6ea7c60b42df79beac8cfa51ccb7e19b9e7b6e95/README.md",
+    "revision": "6ea7c60b42df79beac8cfa51ccb7e19b9e7b6e95",
+    "sha256": "80a3fb436883c9f7ba659eae2dd50fb42c5a387f06fcded088a7fb805e93071d"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "DeepSeekMath-V2 is a model for self-verifiable mathematical reasoning, capable of theorem proving. It was trained using a verifier as a reward model to improve proof quality. The model, built on DeepSeek-V3.2-Exp-Base, achieved gold-level scores on IMO 2025 and CMO 2024, and 118/120 on Putnam 2024 with scaled test-time compute.",
+      "evidence": "Towards self-verifiable mathematical reasoning, we investigate how to train an accurate and faithful LLM-based verifier for theorem proving... Our resulting model, DeepSeekMath-V2, demonstrates strong theorem-proving capabilities",
+      "section": "1. Introduction",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut"
+      ],
+      "evidence": "DeepSeekMath-V2 is built on top of DeepSeek-V3.2-Exp-Base.",
+      "section": "4. Quick Start",
+      "confidence": "medium"
+    },
+    {
+      "field": "reasoning.supported",
+      "value": true,
+      "evidence": "Towards self-verifiable mathematical reasoning, we investigate how to train an accurate and faithful LLM-based verifier for theorem proving.",
+      "section": "1. Introduction",
+      "confidence": "high"
+    }
+  ]
+}

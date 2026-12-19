@@ -1,7 +1,7 @@
 {
   "providers": 54,
-  "models": 1229,
-  "models_with_official_links": 1026,
+  "models": 1236,
+  "models_with_official_links": 1031,
   "uncataloged_publishers": {
     "Anthracite-Org": 1,
     "Cognitivecomputations": 1,
@@ -11645,6 +11645,37 @@
     {
       "provider_id": "prime-intellect",
       "organization": "PrimeIntellect",
+      "repository_id": "PrimeIntellect/INTELLECT-4",
+      "registry_id": "prime-intellect/intellect-4",
+      "status": "identity_applied",
+      "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+      "last_modified": "2026-12-19T03:58:43Z",
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "vllm",
+        "safetensors",
+        "deepseek_v4",
+        "prime-intellect",
+        "prime-rl",
+        "verifiers",
+        "prime-agent",
+        "rlm",
+        "agentic",
+        "reinforcement-learning",
+        "mixture-of-experts",
+        "mxfp8",
+        "text-generation",
+        "en",
+        "base_model:deepseek-ai/DeepSeek-V4-Flash-Base",
+        "base_model:finetune:deepseek-ai/DeepSeek-V4-Flash-Base",
+        "license:mit",
+        "modelopt",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "prime-intellect",
+      "organization": "PrimeIntellect",
       "repository_id": "PrimeIntellect/Qwen3-0.6B-Reverse-Text-SFT-untied",
       "status": "new",
       "url": "https://huggingface.co/PrimeIntellect/Qwen3-0.6B-Reverse-Text-SFT-untied",
@@ -22050,8 +22081,8 @@
         "license:apache-2.0",
         "endpoints_compatible",
         "fp8",
-        "region:us",
-        "deploy:azure"
+        "deploy:azure",
+        "region:us"
       ]
     },
     {
@@ -39249,6 +39280,26 @@
     {
       "provider_id": "allenai",
       "organization": "allenai",
+      "repository_id": "allenai/Olmo-Research-Preview-72B-A4B-Base",
+      "registry_id": "allenai/olmo-research-preview-72b-a4b-base",
+      "status": "materialized",
+      "url": "https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base",
+      "last_modified": "2026-12-19T04:29:47Z",
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "vllm",
+        "safetensors",
+        "olmo3moe",
+        "text-generation",
+        "custom_code",
+        "en",
+        "license:other",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "allenai",
+      "organization": "allenai",
       "repository_id": "allenai/OlmoEarth-v1-Base",
       "status": "new",
       "url": "https://huggingface.co/allenai/OlmoEarth-v1-Base",
@@ -48514,7 +48565,7 @@
       "repository_id": "amazon/chronos-3-base",
       "status": "out_of_scope",
       "url": "https://huggingface.co/amazon/chronos-3-base",
-      "last_modified": "2026-12-17T19:01:30Z",
+      "last_modified": "2026-12-18T15:35:09Z",
       "pipeline_tag": "time-series-forecasting",
       "tags": [
         "chronos-forecasting",
@@ -48531,6 +48582,7 @@
         "dataset:Dingdong-Inc/FreshRetailNet-50K",
         "dataset:hq-bench/quito-corpus",
         "license:apache-2.0",
+        "deploy:sagemaker",
         "region:us"
       ]
     },
@@ -48540,7 +48592,7 @@
       "repository_id": "amazon/chronos-3-large",
       "status": "out_of_scope",
       "url": "https://huggingface.co/amazon/chronos-3-large",
-      "last_modified": "2026-12-17T19:01:31Z",
+      "last_modified": "2026-12-18T15:35:06Z",
       "pipeline_tag": "time-series-forecasting",
       "tags": [
         "chronos-forecasting",
@@ -48557,6 +48609,7 @@
         "dataset:Dingdong-Inc/FreshRetailNet-50K",
         "dataset:hq-bench/quito-corpus",
         "license:apache-2.0",
+        "deploy:sagemaker",
         "region:us"
       ]
     },
@@ -48566,7 +48619,7 @@
       "repository_id": "amazon/chronos-3-mini",
       "status": "out_of_scope",
       "url": "https://huggingface.co/amazon/chronos-3-mini",
-      "last_modified": "2026-12-17T19:01:33Z",
+      "last_modified": "2026-12-18T15:35:15Z",
       "pipeline_tag": "time-series-forecasting",
       "tags": [
         "chronos-forecasting",
@@ -48583,6 +48636,7 @@
         "dataset:Dingdong-Inc/FreshRetailNet-50K",
         "dataset:hq-bench/quito-corpus",
         "license:apache-2.0",
+        "deploy:sagemaker",
         "region:us"
       ]
     },
@@ -48592,7 +48646,7 @@
       "repository_id": "amazon/chronos-3-small",
       "status": "out_of_scope",
       "url": "https://huggingface.co/amazon/chronos-3-small",
-      "last_modified": "2026-12-17T19:01:35Z",
+      "last_modified": "2026-12-18T15:35:12Z",
       "pipeline_tag": "time-series-forecasting",
       "tags": [
         "chronos-forecasting",
@@ -48608,6 +48662,117 @@
         "dataset:Datadog/BOOM",
         "dataset:Dingdong-Inc/FreshRetailNet-50K",
         "dataset:hq-bench/quito-corpus",
+        "license:apache-2.0",
+        "deploy:sagemaker",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "amazon",
+      "organization": "amazon",
+      "repository_id": "amazon/chronos-3-synth-base",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:time-series-forecasting",
+      "url": "https://huggingface.co/amazon/chronos-3-synth-base",
+      "last_modified": "2026-12-18T15:44:35Z",
+      "pipeline_tag": "time-series-forecasting",
+      "tags": [
+        "chronos-forecasting",
+        "safetensors",
+        "chronos3",
+        "time series",
+        "forecasting",
+        "foundation models",
+        "pretrained models",
+        "time-series-forecasting",
+        "license:apache-2.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "amazon",
+      "organization": "amazon",
+      "repository_id": "amazon/chronos-3-synth-large",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:time-series-forecasting",
+      "url": "https://huggingface.co/amazon/chronos-3-synth-large",
+      "last_modified": "2026-12-18T15:44:34Z",
+      "pipeline_tag": "time-series-forecasting",
+      "tags": [
+        "chronos-forecasting",
+        "safetensors",
+        "chronos3",
+        "time series",
+        "forecasting",
+        "foundation models",
+        "pretrained models",
+        "time-series-forecasting",
+        "license:apache-2.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "amazon",
+      "organization": "amazon",
+      "repository_id": "amazon/chronos-3-synth-mini",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:time-series-forecasting",
+      "url": "https://huggingface.co/amazon/chronos-3-synth-mini",
+      "last_modified": "2026-12-18T15:44:40Z",
+      "pipeline_tag": "time-series-forecasting",
+      "tags": [
+        "chronos-forecasting",
+        "safetensors",
+        "chronos3",
+        "time series",
+        "forecasting",
+        "foundation models",
+        "pretrained models",
+        "time-series-forecasting",
+        "license:apache-2.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "amazon",
+      "organization": "amazon",
+      "repository_id": "amazon/chronos-3-synth-small",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:time-series-forecasting",
+      "url": "https://huggingface.co/amazon/chronos-3-synth-small",
+      "last_modified": "2026-12-18T15:44:38Z",
+      "pipeline_tag": "time-series-forecasting",
+      "tags": [
+        "chronos-forecasting",
+        "safetensors",
+        "chronos3",
+        "time series",
+        "forecasting",
+        "foundation models",
+        "pretrained models",
+        "time-series-forecasting",
+        "license:apache-2.0",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "amazon",
+      "organization": "amazon",
+      "repository_id": "amazon/chronos-3-synth-tiny",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:time-series-forecasting",
+      "url": "https://huggingface.co/amazon/chronos-3-synth-tiny",
+      "last_modified": "2026-12-18T15:44:41Z",
+      "pipeline_tag": "time-series-forecasting",
+      "tags": [
+        "chronos-forecasting",
+        "safetensors",
+        "chronos3",
+        "time series",
+        "forecasting",
+        "foundation models",
+        "pretrained models",
+        "time-series-forecasting",
         "license:apache-2.0",
         "region:us"
       ]
@@ -48618,7 +48783,7 @@
       "repository_id": "amazon/chronos-3-tiny",
       "status": "out_of_scope",
       "url": "https://huggingface.co/amazon/chronos-3-tiny",
-      "last_modified": "2026-12-17T19:01:36Z",
+      "last_modified": "2026-12-18T15:35:18Z",
       "pipeline_tag": "time-series-forecasting",
       "tags": [
         "chronos-forecasting",
@@ -48635,6 +48800,7 @@
         "dataset:Dingdong-Inc/FreshRetailNet-50K",
         "dataset:hq-bench/quito-corpus",
         "license:apache-2.0",
+        "deploy:sagemaker",
         "region:us"
       ]
     },
@@ -56321,7 +56487,6 @@
       "organization": "dots-studio",
       "repository_id": "dots-studio/dots.scribe-fp8",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-quantization:fp8",
       "url": "https://huggingface.co/dots-studio/dots.scribe-fp8",
       "last_modified": "2026-12-17T16:57:38Z",
       "pipeline_tag": "automatic-speech-recognition",
@@ -59203,7 +59368,6 @@
       "organization": "google",
       "repository_id": "google/embeddinggemma-biomed",
       "status": "out_of_scope",
-      "scope_reason": "out-of-scope-domain:biomedicine",
       "url": "https://huggingface.co/google/embeddinggemma-biomed",
       "last_modified": "2026-12-17T16:52:04Z",
       "pipeline_tag": "feature-extraction",
@@ -116003,11 +116167,15 @@
       "provider_id": "mistral",
       "organization": "mistralai",
       "repository_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "status": "new",
+      "registry_id": "mistral/nemochonk-flash-422b-a24b-preview",
+      "status": "materialized",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "last_modified": "2026-12-17T22:03:11Z",
+      "last_modified": "2026-12-18T17:04:41Z",
+      "pipeline_tag": "image-text-to-text",
       "tags": [
         "vLLM",
+        "conversational",
+        "image-text-to-text",
         "en",
         "fr",
         "de",
@@ -116066,11 +116234,15 @@
       "provider_id": "mistral",
       "organization": "mistralai",
       "repository_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "status": "new",
+      "registry_id": "mistral/nemochonk-nano-95b-a7b-preview",
+      "status": "materialized",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "last_modified": "2026-12-17T22:03:08Z",
+      "last_modified": "2026-12-18T17:04:27Z",
+      "pipeline_tag": "image-text-to-text",
       "tags": [
         "vLLM",
+        "conversational",
+        "image-text-to-text",
         "en",
         "fr",
         "de",
@@ -119918,7 +120090,7 @@
       "repository_id": "nvidia/Cosmos3-H-Dreams",
       "status": "out_of_scope",
       "url": "https://huggingface.co/nvidia/Cosmos3-H-Dreams",
-      "last_modified": "2026-12-17T09:22:57Z",
+      "last_modified": "2026-12-18T20:12:36Z",
       "pipeline_tag": "image-to-video",
       "tags": [
         "nv-medtech",
@@ -127729,6 +127901,7 @@
         "base_model:nvidia/Nemotron-Labs-Diffusion-8B",
         "base_model:finetune:nvidia/Nemotron-Labs-Diffusion-8B",
         "license:openmdw-1.1",
+        "deploy:sagemaker",
         "region:us"
       ]
     },
@@ -127759,6 +127932,7 @@
         "base_model:quantized:nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
         "license:openmdw-1.1",
         "8-bit",
+        "deploy:sagemaker",
         "region:us"
       ]
     },
@@ -129171,7 +129345,8 @@
       "provider_id": "nvidia",
       "organization": "nvidia",
       "repository_id": "nvidia/NVIDIA-Nemotron-Nano-9B-v2-Base",
-      "status": "new",
+      "registry_id": "nvidia/nvidia-nemotron-nano-9b-v2-base",
+      "status": "materialized",
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-Base",
       "last_modified": "2025-11-04T20:55:11Z",
       "pipeline_tag": "text-generation",
@@ -131253,6 +131428,35 @@
         "text-generation",
         "en",
         "arxiv:2607.05196",
+        "license:other",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "nvidia",
+      "organization": "nvidia",
+      "repository_id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "registry_id": "nvidia/nemotron-labs-cascade-3-30b-a3b",
+      "status": "materialized",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "last_modified": "2026-12-19T00:12:06Z",
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "nemotron_h",
+        "text-generation",
+        "nvidia",
+        "nemotron-labs-cascade-3",
+        "mixture-of-experts",
+        "reasoning",
+        "agentic-coding",
+        "tool-use",
+        "conversational",
+        "custom_code",
+        "base_model:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16",
+        "base_model:finetune:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16",
         "license:other",
         "endpoints_compatible",
         "region:us"

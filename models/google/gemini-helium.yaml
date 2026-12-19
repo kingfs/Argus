@@ -1,0 +1,81 @@
+schema_version: 2
+id: google/gemini-helium
+name: 'Google: Gemini Helium'
+provider: Google
+developer: google
+lifecycle: candidate
+description: Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.
+description_cn: Gemini Helium 是 Gemini Hydrogen 的后续版本，接收文本、图像、音频、PDF 和视频，并生成文本。支持推理、函数调用、JSON Schema 输出及 Google 搜索。
+context_length: 1048576
+max_output: 65536
+features:
+  - CapChat
+  - CapFunctionCall
+  - CapJsonMode
+  - ModalityAudioIn
+  - ModalityFileIn
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+  - ModalityVideoIn
+aliases:
+  - google/gemini-helium:batch
+  - ~google/gemini-flash-latest
+discovered_at: 2026-12-19T07:08:12.491193486Z
+identifiers:
+  openrouter:
+    - google/gemini-helium
+    - google/gemini-helium:batch
+    - ~google/gemini-flash-latest
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: google/gemini-helium-20261218
+    supported_parameters:
+      - include_reasoning
+      - max_tokens
+      - reasoning
+      - reasoning_effort
+      - response_format
+      - seed
+      - stop
+      - structured_outputs
+      - temperature
+      - tool_choice
+      - tools
+      - top_p
+    input_modalities:
+      - audio
+      - file
+      - image
+      - text
+      - video
+    output_modalities:
+      - text
+    fetched_at: 2026-12-19T07:08:17.573280471Z
+reasoning:
+  supported: true
+  mandatory: true
+  default_effort: medium
+  supported_efforts:
+    - high
+    - low
+    - medium
+    - minimal
+    - xhigh

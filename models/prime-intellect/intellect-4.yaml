@@ -1,0 +1,109 @@
+schema_version: 2
+id: prime-intellect/intellect-4
+name: 'Prime Intellect: INTELLECT-4'
+provider: Prime-Intellect
+developer: prime-intellect
+lifecycle: active
+description: 'INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...'
+description_cn: INTELLECT-4 是 Prime Intellect 推出的 284B 参数混合专家模型（激活 13B），基于 DeepSeek-V4-Flash-Base 后训练，适用于长时程代理任务。它作为递归语言模型训练：通过编写来行动...
+context_length: 1048576
+max_output: 131072
+features:
+  - CapChat
+  - CapFunctionCall
+  - CapJsonMode
+  - ModalityTextIn
+  - ModalityTextOut
+aliases:
+  - prime-intellect/intellect-4:free
+discovered_at: 2026-12-19T07:08:12.489186888Z
+links:
+  model_card: https://huggingface.co/PrimeIntellect/INTELLECT-4
+identifiers:
+  huggingface:
+    - PrimeIntellect/INTELLECT-4
+  openrouter:
+    - prime-intellect/intellect-4
+    - prime-intellect/intellect-4:free
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: prime-intellect/intellect-4-20261218
+    huggingface_id: PrimeIntellect/INTELLECT-4
+    supported_parameters:
+      - include_reasoning
+      - logprobs
+      - max_tokens
+      - parallel_tool_calls
+      - reasoning
+      - reasoning_effort
+      - response_format
+      - structured_outputs
+      - temperature
+      - tool_choice
+      - tools
+      - top_logprobs
+      - top_p
+    input_modalities:
+      - text
+    output_modalities:
+      - text
+    fetched_at: 2026-12-19T07:08:17.58025595Z
+  huggingface:
+    id: PrimeIntellect/INTELLECT-4
+    revision: 05bf9276cb6da316739290690c9de1d7531b2d14
+    pipeline_tag: text-generation
+    model_type: deepseek_v4
+    architectures:
+      - DeepseekV4ForCausalLM
+    license: mit
+    tags:
+      - agentic
+      - base_model:deepseek-ai/DeepSeek-V4-Flash-Base
+      - base_model:finetune:deepseek-ai/DeepSeek-V4-Flash-Base
+      - deepseek_v4
+      - en
+      - license:mit
+      - mixture-of-experts
+      - modelopt
+      - mxfp8
+      - prime-agent
+      - prime-intellect
+      - prime-rl
+      - region:us
+      - reinforcement-learning
+      - rlm
+      - safetensors
+      - text-generation
+      - verifiers
+      - vllm
+    config_context_length: 1048576
+    tokenizer_model_max_length: 1048576
+    structured_files:
+      - config.json
+      - tokenizer_config.json
+    fetched_at: 2026-12-19T07:08:18.165116859Z
+reasoning:
+  supported: true
+  mandatory: true
+  default_effort: max
+  supported_efforts:
+    - high
+    - low
+    - max

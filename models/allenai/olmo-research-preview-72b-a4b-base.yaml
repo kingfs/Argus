@@ -1,0 +1,38 @@
+schema_version: 2
+id: allenai/olmo-research-preview-72b-a4b-base
+name: Olmo-Research-Preview-72B-A4B-Base
+provider: Allen Institute for AI
+developer: allenai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base
+identifiers:
+  huggingface:
+    - allenai/Olmo-Research-Preview-72B-A4B-Base
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base
+upstream:
+  huggingface:
+    id: allenai/Olmo-Research-Preview-72B-A4B-Base
+    pipeline_tag: text-generation
+    tags:
+      - vllm
+      - safetensors
+      - olmo3moe
+      - text-generation
+      - custom_code
+      - en
+      - license:other
+      - region:us
