@@ -21,12 +21,14 @@ features:
 aliases:
   - google/gemini-helium:batch
   - ~google/gemini-flash-latest
+  - ~google/gemini-helium-latest
 discovered_at: 2026-12-19T07:08:12.491193486Z
 identifiers:
   openrouter:
     - google/gemini-helium
     - google/gemini-helium:batch
     - ~google/gemini-flash-latest
+    - ~google/gemini-helium-latest
 provenance:
   context_length:
     source: openrouter

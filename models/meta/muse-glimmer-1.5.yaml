@@ -1,0 +1,105 @@
+schema_version: 2
+id: meta/muse-glimmer-1.5
+name: 'Meta: Muse Glimmer 1.5'
+provider: Meta
+developer: meta
+description: Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...
+context_length: 1048576
+max_output: 943718
+features:
+  - CapChat
+  - CapFunctionCall
+  - CapJsonMode
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+  - ModalityVideoIn
+discovered_at: 2026-12-20T07:15:49.559273438Z
+links:
+  model_card: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+identifiers:
+  huggingface:
+    - meta-models/Muse-Glimmer-1.5-30B
+  openrouter:
+    - meta/muse-glimmer-1.5
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: meta/muse-glimmer-1.5-20261218
+    huggingface_id: meta-models/Muse-Glimmer-1.5-30B
+    supported_parameters:
+      - frequency_penalty
+      - include_reasoning
+      - logit_bias
+      - max_tokens
+      - min_p
+      - presence_penalty
+      - reasoning
+      - reasoning_effort
+      - repetition_penalty
+      - response_format
+      - seed
+      - stop
+      - structured_outputs
+      - temperature
+      - tool_choice
+      - tools
+      - top_k
+      - top_p
+    input_modalities:
+      - image
+      - text
+      - video
+    output_modalities:
+      - text
+    knowledge_cutoff: "2026-02-28"
+    fetched_at: 2026-12-20T07:15:53.855129644Z
+  huggingface:
+    id: meta-models/Muse-Glimmer-1.5-30B
+    revision: 4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa
+    pipeline_tag: image-text-to-text
+    model_type: muse_glimmer
+    architectures:
+      - MuseGlimmerForConditionalGeneration
+    license: apache-2.0
+    tags:
+      - arxiv:2504.13181
+      - arxiv:2609.19969
+      - conversational
+      - endpoints_compatible
+      - image-text-to-text
+      - license:apache-2.0
+      - muse_glimmer
+      - region:us
+      - safetensors
+      - transformers
+    tokenizer_model_max_length: 1048576
+    structured_files:
+      - config.json
+      - tokenizer_config.json
+    fetched_at: 2026-12-20T07:15:54.392097356Z
+reasoning:
+  supported: true
+  mandatory: true
+  default_effort: medium
+  supported_efforts:
+    - high
+    - low
+    - medium
+    - xhigh

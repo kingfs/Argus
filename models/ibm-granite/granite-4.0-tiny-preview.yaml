@@ -1,0 +1,42 @@
+schema_version: 2
+id: ibm-granite/granite-4.0-tiny-preview
+name: granite-4.0-tiny-preview
+provider: IBM Granite
+developer: ibm-granite
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/ibm-granite/granite-4.0-tiny-preview
+identifiers:
+  huggingface:
+    - ibm-granite/granite-4.0-tiny-preview
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/ibm-granite/granite-4.0-tiny-preview
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/ibm-granite/granite-4.0-tiny-preview
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/ibm-granite/granite-4.0-tiny-preview
+upstream:
+  huggingface:
+    id: ibm-granite/granite-4.0-tiny-preview
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - granitemoehybrid
+      - text-generation
+      - language
+      - granite-4.0
+      - conversational
+      - base_model:ibm-granite/granite-4.0-tiny-base-preview
+      - base_model:finetune:ibm-granite/granite-4.0-tiny-base-preview
+      - license:apache-2.0
+      - region:us
+      - deploy:azure

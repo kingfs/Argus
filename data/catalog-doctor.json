@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1241,
-    "compiled": 674,
-    "candidates": 541,
+    "models": 1247,
+    "compiled": 675,
+    "candidates": 546,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
     "identity_gaps": 147,
-    "unverified_identities": 269
+    "unverified_identities": 270
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1215,
+    "model": 1221,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 920,
-      "openrouter": 321
+      "official_huggingface": 925,
+      "openrouter": 322
     },
     "unverified": [
       {
@@ -519,6 +519,11 @@
       },
       {
         "id": "meta/muse-ember-1.1",
+        "provider": "meta",
+        "source": "openrouter"
+      },
+      {
+        "id": "meta/muse-glimmer-1.5",
         "provider": "meta",
         "source": "openrouter"
       },

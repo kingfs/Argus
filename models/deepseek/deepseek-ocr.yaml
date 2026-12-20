@@ -1,0 +1,50 @@
+schema_version: 2
+id: deepseek/deepseek-ocr
+name: DeepSeek-OCR
+provider: DeepSeek
+developer: deepseek
+lifecycle: candidate
+description: DeepSeek-OCR is a multilingual vision-language model for image-to-text conversion, supporting document conversion to markdown.
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/deepseek-ai/DeepSeek-OCR
+identifiers:
+  huggingface:
+    - deepseek-ai/DeepSeek-OCR
+provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/deepseek-ai/DeepSeek-OCR/resolve/9f30c71f441d010e5429c532364a86705536c53a/README.md
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/deepseek-ai/DeepSeek-OCR
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/deepseek-ai/DeepSeek-OCR
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/deepseek-ai/DeepSeek-OCR
+upstream:
+  huggingface:
+    id: deepseek-ai/DeepSeek-OCR
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - deepseek_vl_v2
+      - feature-extraction
+      - deepseek
+      - vision-language
+      - ocr
+      - custom_code
+      - image-text-to-text
+      - multilingual
+      - arxiv:2510.18234
+      - license:mit
+      - eval-results
+      - deploy:sagemaker
+      - region:us
