@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1247,
+    "models": 1252,
     "compiled": 675,
-    "candidates": 546,
+    "candidates": 551,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
@@ -12,13 +12,13 @@
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1221,
+    "model": 1226,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 925,
+      "official_huggingface": 930,
       "openrouter": 322
     },
     "unverified": [
@@ -1473,6 +1473,9 @@
     "cohere/tiny-aya-base",
     "ibm-granite/granite-4.0-1b-base",
     "ibm-granite/granite-4.0-h-1b-base",
+    "ibm-granite/granite-4.0-h-micro-base",
+    "ibm-granite/granite-4.0-h-tiny-base",
+    "ibm-granite/granite-4.0-micro-base",
     "ibm-granite/granite-4.1-30b-base",
     "ibm-granite/granite-4.1-3b-base",
     "ibm-granite/granite-4.1-8b-base",

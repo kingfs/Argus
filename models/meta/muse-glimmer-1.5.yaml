@@ -4,6 +4,7 @@ name: 'Meta: Muse Glimmer 1.5'
 provider: Meta
 developer: meta
 description: Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...
+description_cn: Muse Glimmer 1.5 是 Meta 超级智能实验室推出的 30B 密集参数开源多模态模型，专为可在单张消费级 GPU 上本地运行的智能体和编码工作流而设计。与……相比
 context_length: 1048576
 max_output: 943718
 features:
@@ -47,6 +48,7 @@ upstream:
       - frequency_penalty
       - include_reasoning
       - logit_bias
+      - logprobs
       - max_tokens
       - min_p
       - presence_penalty
@@ -61,6 +63,7 @@ upstream:
       - tool_choice
       - tools
       - top_k
+      - top_logprobs
       - top_p
     input_modalities:
       - image
@@ -69,7 +72,7 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2026-02-28"
-    fetched_at: 2026-12-20T07:15:53.855129644Z
+    fetched_at: 2026-12-21T07:59:55.967121867Z
   huggingface:
     id: meta-models/Muse-Glimmer-1.5-30B
     revision: 4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa

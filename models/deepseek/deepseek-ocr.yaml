@@ -5,6 +5,7 @@ provider: DeepSeek
 developer: deepseek
 lifecycle: candidate
 description: DeepSeek-OCR is a multilingual vision-language model for image-to-text conversion, supporting document conversion to markdown.
+description_cn: DeepSeek-OCR 是一款用于图像转文本的多语言视觉语言模型，支持将文档转换为 Markdown 格式。
 context_length: 0
 features:
   - ModalityImageIn
