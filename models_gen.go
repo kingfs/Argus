@@ -6446,7 +6446,7 @@ func init() {
 			ContextLenVal:   1048576,
 			MaxOutputVal:    943718,
 			FeaturesVal:     CapChat | CapFunctionCall | CapJsonMode | ModalityImageIn | ModalityTextIn | ModalityTextOut | ModalityVideoIn | CapMultimodal,
-			AliasList:       []string{"kimi-k3.1-pro", "moonshotai/kimi-k3.1-pro:batch", "~moonshotai/kimi-pro-latest"},
+			AliasList:       []string{"kimi-k3.1-pro", "moonshotai/kimi-k3.1-pro:batch", "moonshotai/kimi-k3.1-pro:tee", "~moonshotai/kimi-pro-latest", "~moonshotai/kimi-pro-latest:tee"},
 		},
 		"morph/morph-v3-fast": {
 			IDVal:           "morph/morph-v3-fast",
@@ -12044,7 +12044,7 @@ func init() {
 			ContextLenVal:   1048576,
 			MaxOutputVal:    131072,
 			FeaturesVal:     CapChat | CapFunctionCall | CapJsonMode | ModalityTextIn | ModalityTextOut,
-			AliasList:       []string{"z-ai/glm-5.3:batch", "z-ai/glm-5.3:free", "~z-ai/glm-latest:free"},
+			AliasList:       []string{"z-ai/glm-5.3:batch", "z-ai/glm-5.3:free", "z-ai/glm-5.3:tee", "~z-ai/glm-latest:free", "~z-ai/glm-latest:tee"},
 		},
 		"z-ai/glm-5.3-flash": {
 			IDVal:           "z-ai/glm-5.3-flash",
@@ -12682,6 +12682,7 @@ func init() {
 		"moonshotai/kimi-k2.7-code:batch":                               "moonshotai/kimi-k2.7-code",
 		"moonshotai/kimi-k2:free":                                       "moonshotai/kimi-k2",
 		"moonshotai/kimi-k3.1-pro:batch":                                "moonshotai/kimi-k3.1-pro",
+		"moonshotai/kimi-k3.1-pro:tee":                                  "moonshotai/kimi-k3.1-pro",
 		"moonshotai/kimi-k3:batch":                                      "moonshotai/kimi-k3",
 		"moonshotai/kimi-k3:tee":                                        "moonshotai/kimi-k3",
 		"morph-v3-fast":                                                 "morph/morph-v3-fast",
@@ -13059,6 +13060,7 @@ func init() {
 		"z-ai/glm-5.3-flash:tee":                   "z-ai/glm-5.3-flash",
 		"z-ai/glm-5.3:batch":                       "z-ai/glm-5.3",
 		"z-ai/glm-5.3:free":                        "z-ai/glm-5.3",
+		"z-ai/glm-5.3:tee":                         "z-ai/glm-5.3",
 		"zai/glm-5-fp8":                            "zai/glm-5",
 		"zai/glm-5.1-fp8":                          "zai/glm-5.1",
 		"zai/glm-5.3-bf16":                         "zai/glm-5.3",
@@ -13069,9 +13071,11 @@ func init() {
 		"~moonshotai/kimi-latest":                  "moonshotai/kimi-k3",
 		"~moonshotai/kimi-latest:tee":              "moonshotai/kimi-k3",
 		"~moonshotai/kimi-pro-latest":              "moonshotai/kimi-k3.1-pro",
+		"~moonshotai/kimi-pro-latest:tee":          "moonshotai/kimi-k3.1-pro",
 		"~openai/gpt-mini-latest":                  "openai/gpt-5.4-mini",
 		"~z-ai/glm-flash-latest":                   "z-ai/glm-5.3-flash",
 		"~z-ai/glm-flash-latest:tee":               "z-ai/glm-5.3-flash",
 		"~z-ai/glm-latest:free":                    "z-ai/glm-5.3",
+		"~z-ai/glm-latest:tee":                     "z-ai/glm-5.3",
 	}
 }

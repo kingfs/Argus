@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1252,
+    "models": 1260,
     "compiled": 675,
-    "candidates": 551,
+    "candidates": 559,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
     "identity_gaps": 147,
-    "unverified_identities": 270
+    "unverified_identities": 273
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1226,
+    "model": 1234,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 930,
-      "openrouter": 322
+      "official_huggingface": 935,
+      "openrouter": 325
     },
     "unverified": [
       {
@@ -193,6 +193,11 @@
         "source": "openrouter"
       },
       {
+        "id": "anthropic/claude-opus-5.6",
+        "provider": "anthropic",
+        "source": "openrouter"
+      },
+      {
         "id": "anthropic/claude-sonnet-4",
         "provider": "anthropic",
         "source": "openrouter"
@@ -214,6 +219,11 @@
       },
       {
         "id": "anthropic/claude-sonnet-5.5",
+        "provider": "anthropic",
+        "source": "openrouter"
+      },
+      {
+        "id": "anthropic/claude-sonnet-5.6",
         "provider": "anthropic",
         "source": "openrouter"
       },
@@ -949,6 +959,11 @@
       },
       {
         "id": "openai/gpt-6.2-astra",
+        "provider": "openai",
+        "source": "openrouter"
+      },
+      {
+        "id": "openai/gpt-6.2-cyber",
         "provider": "openai",
         "source": "openrouter"
       },

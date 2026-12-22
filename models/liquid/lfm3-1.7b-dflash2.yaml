@@ -1,0 +1,44 @@
+schema_version: 2
+id: liquid/lfm3-1.7b-dflash2
+name: LFM3-1.7B-DFlash2
+provider: Liquid AI
+developer: liquid
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2
+identifiers:
+  huggingface:
+    - LiquidAI/LFM3-1.7B-DFlash2
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2
+upstream:
+  huggingface:
+    id: LiquidAI/LFM3-1.7B-DFlash2
+    pipeline_tag: text-generation
+    tags:
+      - safetensors
+      - lfm3_dflash2_draft
+      - liquid
+      - lfm3
+      - edge
+      - speculative-decoding
+      - dflash2
+      - draft-model
+      - text-generation
+      - arxiv:2612.00514
+      - base_model:LiquidAI/LFM3-1.7B
+      - base_model:finetune:LiquidAI/LFM3-1.7B
+      - license:other
+      - region:us

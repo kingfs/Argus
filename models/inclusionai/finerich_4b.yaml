@@ -1,0 +1,45 @@
+schema_version: 2
+id: inclusionai/finerich_4b
+name: finerich_4B
+provider: InclusionAI
+developer: inclusionai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/inclusionAI/finerich_4B
+identifiers:
+  huggingface:
+    - inclusionAI/finerich_4B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/inclusionAI/finerich_4B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/finerich_4B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/finerich_4B
+upstream:
+  huggingface:
+    id: inclusionAI/finerich_4B
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen3_vl
+      - image-text-to-text
+      - finerich
+      - document-understanding
+      - optical-character-recognition
+      - visual-grounding
+      - visual-question-answering
+      - grpo
+      - conversational
+      - arxiv:2612.11339
+      - endpoints_compatible
+      - region:us

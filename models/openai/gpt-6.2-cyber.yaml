@@ -1,0 +1,55 @@
+schema_version: 2
+id: openai/gpt-6.2-cyber
+name: 'OpenAI: GPT-6.2 Cyber'
+provider: OpenAI
+developer: openai
+lifecycle: candidate
+description: GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited...
+description_cn: GPT-6.2 Cyber 是 OpenAI 推出的用于授权安全研究的推理模型。它可以帮助维护者审查代码、编写补丁，并验证修复是否解决了报告的安全性漏洞。访问权限受限……
+context_length: 1050000
+max_output: 128000
+features:
+  - CapChat
+  - CapJsonMode
+  - ModalityTextIn
+  - ModalityTextOut
+discovered_at: 2026-12-22T08:06:20.628732995Z
+links:
+  documentation: https://platform.openai.com/docs/models
+identifiers:
+  openrouter:
+    - openai/gpt-6.2-cyber
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: openai/gpt-6.2-cyber-20261221
+    supported_parameters:
+      - include_reasoning
+      - max_tokens
+      - reasoning
+      - response_format
+      - seed
+      - structured_outputs
+    input_modalities:
+      - text
+    output_modalities:
+      - text
+    fetched_at: 2026-12-22T08:06:25.001700233Z
+reasoning:
+  supported: true

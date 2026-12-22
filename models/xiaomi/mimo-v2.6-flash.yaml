@@ -49,7 +49,6 @@ upstream:
       - frequency_penalty
       - include_reasoning
       - logit_bias
-      - logprobs
       - max_tokens
       - min_p
       - presence_penalty
@@ -64,7 +63,6 @@ upstream:
       - tool_choice
       - tools
       - top_k
-      - top_logprobs
       - top_p
     input_modalities:
       - audio
@@ -73,7 +71,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-12-10T16:03:56.225632925Z
+    fetched_at: 2026-12-22T08:06:25.004606414Z
   huggingface:
     id: XiaomiMiMo/MiMo-V2.6-Flash-RL
     revision: 5711b268169967567844e1e560e8a3966da959b1

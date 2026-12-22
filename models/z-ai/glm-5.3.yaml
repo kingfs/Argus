@@ -16,7 +16,9 @@ features:
 aliases:
   - z-ai/glm-5.3:batch
   - z-ai/glm-5.3:free
+  - z-ai/glm-5.3:tee
   - ~z-ai/glm-latest:free
+  - ~z-ai/glm-latest:tee
 discovered_at: 2026-08-19T02:47:49.376206738Z
 links:
   model_card: https://huggingface.co/zai-org/GLM-5.3
@@ -27,7 +29,9 @@ identifiers:
     - z-ai/glm-5.3
     - z-ai/glm-5.3:batch
     - z-ai/glm-5.3:free
+    - z-ai/glm-5.3:tee
     - ~z-ai/glm-latest:free
+    - ~z-ai/glm-latest:tee
 provenance:
   context_length:
     source: openrouter

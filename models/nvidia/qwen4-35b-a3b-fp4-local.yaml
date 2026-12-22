@@ -1,0 +1,47 @@
+schema_version: 2
+id: nvidia/qwen4-35b-a3b-fp4-local
+name: Qwen4-35B-A3B-FP4-Local
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local
+identifiers:
+  huggingface:
+    - nvidia/Qwen4-35B-A3B-FP4-Local
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local
+upstream:
+  huggingface:
+    id: nvidia/Qwen4-35B-A3B-FP4-Local
+    pipeline_tag: image-text-to-text
+    tags:
+      - Model Optimizer
+      - safetensors
+      - qwen4_moe
+      - nvidia
+      - ModelOpt
+      - Qwen4
+      - quantized
+      - FP4
+      - fp4
+      - image-text-to-text
+      - base_model:Qwen/Qwen4-35B-A3B
+      - base_model:quantized:Qwen/Qwen4-35B-A3B
+      - license:apache-2.0
+      - 8-bit
+      - modelopt
+      - region:us
