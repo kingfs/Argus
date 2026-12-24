@@ -1,0 +1,53 @@
+schema_version: 2
+id: inclusionai/agent-venus-125ba6b
+name: Agent-Venus-125BA6B
+provider: InclusionAI
+developer: inclusionai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/inclusionAI/Agent-Venus-125BA6B
+identifiers:
+  huggingface:
+    - inclusionAI/Agent-Venus-125BA6B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/inclusionAI/Agent-Venus-125BA6B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Agent-Venus-125BA6B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Agent-Venus-125BA6B
+upstream:
+  huggingface:
+    id: inclusionAI/Agent-Venus-125BA6B
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen4_exp
+      - image-text-to-text
+      - agent
+      - agent-venus
+      - multimodal
+      - reasoning
+      - tool-use
+      - function-calling
+      - computer-use
+      - gui
+      - safety
+      - moe
+      - conversational
+      - en
+      - zh
+      - base_model:Qwen/Qwen3.8-Flash-Next
+      - base_model:finetune:Qwen/Qwen3.8-Flash-Next
+      - license:other
+      - endpoints_compatible
+      - region:us

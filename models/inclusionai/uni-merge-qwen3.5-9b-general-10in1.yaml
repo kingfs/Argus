@@ -1,0 +1,81 @@
+schema_version: 2
+id: inclusionai/uni-merge-qwen3.5-9b-general-10in1
+name: Uni-Merge-Qwen3.5-9B-General-10in1
+provider: InclusionAI
+developer: inclusionai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1
+identifiers:
+  huggingface:
+    - inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1
+upstream:
+  huggingface:
+    id: inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen3_5
+      - image-text-to-text
+      - merge
+      - model-merging
+      - uni-merge
+      - unimerge
+      - cads-flow
+      - multimodal
+      - 9b
+      - general-10in1
+      - llm
+      - mllm
+      - vlm
+      - ocr
+      - gui
+      - gui-agent
+      - coding
+      - math
+      - reasoning
+      - spatial-reasoning
+      - conversational
+      - en
+      - zh
+      - base_model:Cloudflare/clairic-flash
+      - base_model:merge:Cloudflare/clairic-flash
+      - base_model:ConnorYU/Qwen3.5-9B-GRPO-ifeval-v0-think-step200
+      - base_model:merge:ConnorYU/Qwen3.5-9B-GRPO-ifeval-v0-think-step200
+      - base_model:Qwen/Qwen3.5-9B
+      - base_model:merge:Qwen/Qwen3.5-9B
+      - base_model:Tesslate/OmniCoder-9B
+      - base_model:merge:Tesslate/OmniCoder-9B
+      - base_model:empero-ai/Qwen3.8-9B-Distill
+      - base_model:merge:empero-ai/Qwen3.8-9B-Distill
+      - base_model:empero-ai/Qwythos-9B-v2
+      - base_model:merge:empero-ai/Qwythos-9B-v2
+      - base_model:inclusionAI/VISTA-9B
+      - base_model:merge:inclusionAI/VISTA-9B
+      - base_model:inclusionAI/ZoomGain-9B
+      - base_model:merge:inclusionAI/ZoomGain-9B
+      - base_model:microsoft/Sico-GUI-9B
+      - base_model:merge:microsoft/Sico-GUI-9B
+      - base_model:ornith-ai/Ornith-1.5-9B
+      - base_model:merge:ornith-ai/Ornith-1.5-9B
+      - base_model:tencent/UI-Mate-9B
+      - base_model:merge:tencent/UI-Mate-9B
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us

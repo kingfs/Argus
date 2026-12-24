@@ -46,6 +46,7 @@ upstream:
     canonical_slug: meta/muse-ember-1.1-20261208
     supported_parameters:
       - include_reasoning
+      - max_completion_tokens
       - max_tokens
       - reasoning
       - reasoning_effort
@@ -66,7 +67,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-12-16T12:56:46.898633888Z
+    fetched_at: 2026-12-24T07:58:28.384679668Z
 reasoning:
   supported: true
   mandatory: true

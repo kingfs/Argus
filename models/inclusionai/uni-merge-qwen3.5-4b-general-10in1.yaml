@@ -1,0 +1,81 @@
+schema_version: 2
+id: inclusionai/uni-merge-qwen3.5-4b-general-10in1
+name: Uni-Merge-Qwen3.5-4B-General-10in1
+provider: InclusionAI
+developer: inclusionai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1
+identifiers:
+  huggingface:
+    - inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1
+upstream:
+  huggingface:
+    id: inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen3_5
+      - image-text-to-text
+      - merge
+      - model-merging
+      - uni-merge
+      - unimerge
+      - cads-flow
+      - multimodal
+      - 4b
+      - general-10in1
+      - llm
+      - mllm
+      - vlm
+      - ocr
+      - document-parsing
+      - gui
+      - coding
+      - math
+      - reasoning
+      - spatial-reasoning
+      - conversational
+      - en
+      - zh
+      - base_model:Qwen/Qwen3.5-4B
+      - base_model:merge:Qwen/Qwen3.5-4B
+      - base_model:TokenRhythm/NeoHorse-1-4B
+      - base_model:merge:TokenRhythm/NeoHorse-1-4B
+      - base_model:ccore/Qwen3.5-4B-3D-Coder
+      - base_model:merge:ccore/Qwen3.5-4B-3D-Coder
+      - base_model:empero-ai/Qwen3.8-4B-Distill
+      - base_model:merge:empero-ai/Qwen3.8-4B-Distill
+      - base_model:h2oai/h2o-lightning-4b
+      - base_model:merge:h2oai/h2o-lightning-4b
+      - base_model:inclusionAI/ZoomGain-4B
+      - base_model:merge:inclusionAI/ZoomGain-4B
+      - base_model:lightonai/LightOnOCR-3-4B
+      - base_model:merge:lightonai/LightOnOCR-3-4B
+      - base_model:llamaindex/OCRia-1
+      - base_model:merge:llamaindex/OCRia-1
+      - base_model:numind/NuExtract3
+      - base_model:merge:numind/NuExtract3
+      - base_model:occ-ai/OCC-4B
+      - base_model:merge:occ-ai/OCC-4B
+      - base_model:tencent/WePocketModel1.0-4B
+      - base_model:merge:tencent/WePocketModel1.0-4B
+      - license:other
+      - endpoints_compatible
+      - region:us

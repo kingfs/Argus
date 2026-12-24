@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1265,
-    "compiled": 675,
-    "candidates": 564,
+    "models": 1271,
+    "compiled": 677,
+    "candidates": 568,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
-    "identity_gaps": 147,
-    "unverified_identities": 273
+    "identity_gaps": 146,
+    "unverified_identities": 272
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1239,
+    "model": 1245,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 940,
-      "openrouter": 325
+      "official_huggingface": 947,
+      "openrouter": 324
     },
     "unverified": [
       {
@@ -1378,11 +1378,6 @@
         "source": "openrouter"
       },
       {
-        "id": "z-ai/glm-5.4",
-        "provider": "zai",
-        "source": "openrouter"
-      },
-      {
         "id": "z-ai/glm-5v-turbo",
         "provider": "zai",
         "source": "openrouter"
@@ -2114,10 +2109,6 @@
     },
     {
       "id": "z-ai/glm-5.3-prime",
-      "provider": "zai"
-    },
-    {
-      "id": "z-ai/glm-5.4",
       "provider": "zai"
     },
     {

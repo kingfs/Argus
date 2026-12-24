@@ -43,6 +43,7 @@ upstream:
     canonical_slug: meta/muse-spark-1.3-20260902
     supported_parameters:
       - include_reasoning
+      - max_completion_tokens
       - max_tokens
       - reasoning
       - reasoning_effort
@@ -62,7 +63,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-11-11T08:32:26.038926397Z
+    fetched_at: 2026-12-24T07:58:28.38512789Z
 reasoning:
   supported: true
   mandatory: true

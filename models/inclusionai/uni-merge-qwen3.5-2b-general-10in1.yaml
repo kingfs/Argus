@@ -1,0 +1,80 @@
+schema_version: 2
+id: inclusionai/uni-merge-qwen3.5-2b-general-10in1
+name: Uni-Merge-Qwen3.5-2B-General-10in1
+provider: InclusionAI
+developer: inclusionai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-2B-General-10in1
+identifiers:
+  huggingface:
+    - inclusionAI/Uni-Merge-Qwen3.5-2B-General-10in1
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-2B-General-10in1
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-2B-General-10in1
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-2B-General-10in1
+upstream:
+  huggingface:
+    id: inclusionAI/Uni-Merge-Qwen3.5-2B-General-10in1
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen3_5
+      - image-text-to-text
+      - merge
+      - model-merging
+      - uni-merge
+      - unimerge
+      - cads-flow
+      - multimodal
+      - 2b
+      - general-10in1
+      - llm
+      - mllm
+      - vlm
+      - ocr
+      - document-parsing
+      - gui
+      - sql
+      - math
+      - reasoning
+      - conversational
+      - en
+      - zh
+      - base_model:AlioLeuchtmann/qwen-3.5-sql-27B-Distill-2B
+      - base_model:merge:AlioLeuchtmann/qwen-3.5-sql-27B-Distill-2B
+      - base_model:AminiTech/Soma-1X-lite
+      - base_model:merge:AminiTech/Soma-1X-lite
+      - base_model:Qwen/Qwen3.5-2B
+      - base_model:merge:Qwen/Qwen3.5-2B
+      - base_model:allenai/tmax-2b
+      - base_model:merge:allenai/tmax-2b
+      - base_model:empero-ai/Qwen3.8-2B-Distill
+      - base_model:merge:empero-ai/Qwen3.8-2B-Distill
+      - base_model:infly/Infinity-Parser2-Flash
+      - base_model:merge:infly/Infinity-Parser2-Flash
+      - base_model:moganai/MoganOCR-TR
+      - base_model:merge:moganai/MoganOCR-TR
+      - base_model:occ-ai/Qwen3.5-2B-Unloop
+      - base_model:merge:occ-ai/Qwen3.5-2B-Unloop
+      - base_model:tencent/WePocketModel1.0-2B
+      - base_model:merge:tencent/WePocketModel1.0-2B
+      - base_model:trl-lab/qwen3.5-2b-grpo-sqale
+      - base_model:merge:trl-lab/qwen3.5-2b-grpo-sqale
+      - base_model:typhoon-ai/typhoon-ocr2-2b
+      - base_model:merge:typhoon-ai/typhoon-ocr2-2b
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us

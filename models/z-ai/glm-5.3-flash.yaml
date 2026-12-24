@@ -58,7 +58,6 @@ upstream:
       - include_reasoning
       - logit_bias
       - logprobs
-      - max_completion_tokens
       - max_tokens
       - min_p
       - parallel_tool_calls
@@ -82,7 +81,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-12-22T08:06:25.005385989Z
+    fetched_at: 2026-12-24T07:58:28.553430004Z
   huggingface:
     id: zai-org/GLM-5.3-Flash
     revision: 04c4e9e95c5da8862dced7e5056455116f83a7e0

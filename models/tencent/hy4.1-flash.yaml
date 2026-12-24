@@ -1,0 +1,106 @@
+schema_version: 2
+id: tencent/hy4.1-flash
+name: 'Tencent: Hy4.1 flash'
+provider: Tencent
+developer: tencent
+lifecycle: active
+description: Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...
+description_cn: Hy4.1 flash 是腾讯推出的一款开源多模态推理模型，拥有 120 亿激活参数，约为旗舰模型 [Hy4](https://openrouter.ai/tencent/hy4) 的四分之一。该模型支持文本和图像输入，具有 100 万 token...
+context_length: 1048576
+max_output: 65536
+features:
+  - CapChat
+  - CapFunctionCall
+  - CapJsonMode
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+discovered_at: 2026-12-24T07:58:23.372862576Z
+links:
+  model_card: https://huggingface.co/tencent/Hy4.1-flash
+identifiers:
+  huggingface:
+    - tencent/Hy4.1-flash
+  openrouter:
+    - tencent/hy4.1-flash
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: tencent/hy4.1-flash-20261224
+    huggingface_id: tencent/Hy4.1-flash
+    supported_parameters:
+      - frequency_penalty
+      - include_reasoning
+      - logit_bias
+      - max_completion_tokens
+      - max_tokens
+      - min_p
+      - presence_penalty
+      - reasoning
+      - reasoning_effort
+      - repetition_penalty
+      - response_format
+      - seed
+      - stop
+      - structured_outputs
+      - temperature
+      - tool_choice
+      - tools
+      - top_k
+      - top_p
+    input_modalities:
+      - image
+      - text
+    output_modalities:
+      - text
+    fetched_at: 2026-12-24T07:58:28.548716921Z
+  huggingface:
+    id: tencent/Hy4.1-flash
+    revision: 0db369642c550cab91645d0c4a6bc1739da2ac0c
+    pipeline_tag: image-text-to-text
+    model_type: hy_v4_flash
+    architectures:
+      - HYV4FlashForConditionalGeneration
+    license: other
+    tags:
+      - conversational
+      - endpoints_compatible
+      - hunyuan
+      - hy4.1-flash
+      - hy_v4_flash
+      - image-text-to-text
+      - instruct
+      - license:other
+      - moe
+      - multimodal
+      - region:us
+      - safetensors
+      - text-generation
+      - transformers
+    structured_files:
+      - config.json
+      - tokenizer_config.json
+    fetched_at: 2026-12-24T07:58:29.273346816Z
+reasoning:
+  supported: true
+  default_enabled: true
+  default_effort: high
+  supported_efforts:
+    - high
+    - none

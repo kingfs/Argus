@@ -49,7 +49,6 @@ upstream:
       - include_reasoning
       - logit_bias
       - logprobs
-      - max_completion_tokens
       - max_tokens
       - min_p
       - presence_penalty
@@ -70,7 +69,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-11-24T11:43:41.784837925Z
+    fetched_at: 2026-12-24T07:58:28.548384115Z
   huggingface:
     id: tencent/Hy4-flash
     revision: d88c9dfd96ba4f2e6b92adba0b8e8f1c8696f959

@@ -3,7 +3,7 @@ id: z-ai/glm-5.4
 name: 'Z.ai: GLM 5.4'
 provider: Z-Ai
 developer: zai
-lifecycle: candidate
+lifecycle: active
 description: GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.
 description_cn: GLM-5.4 是智谱 AI（Z.ai）首款具备原生视觉能力的旗舰模型，采用智谱 AI 首款循环 Transformer（Loop Transformer）架构，具备增强的推理和通用编程能力。
 context_length: 1048576
@@ -19,7 +19,11 @@ features:
 aliases:
   - ~z-ai/glm-latest
 discovered_at: 2026-12-02T23:28:09.861664385Z
+links:
+  model_card: https://huggingface.co/zai-org/GLM-5.4
 identifiers:
+  huggingface:
+    - zai-org/GLM-5.4
   openrouter:
     - z-ai/glm-5.4
     - ~z-ai/glm-latest
@@ -51,6 +55,7 @@ upstream:
       - logprobs
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - reasoning_effort
@@ -72,7 +77,33 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-12-10T16:03:56.227307669Z
+    fetched_at: 2026-12-24T07:58:28.553790539Z
+  huggingface:
+    id: zai-org/GLM-5.4
+    revision: e123c583d8cea643b7fec941d9b4b925a4ca4c2b
+    pipeline_tag: text-generation
+    model_type: glm_loop
+    architectures:
+      - GlmLoopForConditionalGeneration
+    license: other
+    tags:
+      - arxiv:2602.15763
+      - conversational
+      - en
+      - endpoints_compatible
+      - glm_loop
+      - license:other
+      - mxfp8
+      - region:us
+      - safetensors
+      - text-generation
+      - transformers
+      - zh
+    tokenizer_model_max_length: 1048576
+    structured_files:
+      - config.json
+      - tokenizer_config.json
+    fetched_at: 2026-12-24T07:58:29.482681736Z
 reasoning:
   supported: true
   mandatory: true
