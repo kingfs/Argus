@@ -1,0 +1,52 @@
+schema_version: 2
+id: inclusionai/agent-venus-35ba3b
+name: Agent-Venus-35BA3B
+provider: InclusionAI
+developer: inclusionai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/inclusionAI/Agent-Venus-35BA3B
+identifiers:
+  huggingface:
+    - inclusionAI/Agent-Venus-35BA3B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/inclusionAI/Agent-Venus-35BA3B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Agent-Venus-35BA3B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Agent-Venus-35BA3B
+upstream:
+  huggingface:
+    id: inclusionAI/Agent-Venus-35BA3B
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen4_moe
+      - image-text-to-text
+      - agent
+      - agent-venus
+      - multimodal
+      - reasoning
+      - tool-use
+      - function-calling
+      - computer-use
+      - gui
+      - safety
+      - moe
+      - en
+      - zh
+      - base_model:Qwen/Qwen4-35B-A3B
+      - base_model:finetune:Qwen/Qwen4-35B-A3B
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us

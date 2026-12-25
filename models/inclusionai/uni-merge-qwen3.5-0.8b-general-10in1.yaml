@@ -1,0 +1,83 @@
+schema_version: 2
+id: inclusionai/uni-merge-qwen3.5-0.8b-general-10in1
+name: Uni-Merge-Qwen3.5-0.8B-General-10in1
+provider: InclusionAI
+developer: inclusionai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1
+identifiers:
+  huggingface:
+    - inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1
+upstream:
+  huggingface:
+    id: inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen3_5
+      - image-text-to-text
+      - arxiv:2612.38977
+      - merge
+      - model-merging
+      - uni-merge
+      - unimerge
+      - calibflow
+      - multimodal
+      - 0.8b
+      - edge
+      - general-10in1
+      - llm
+      - mllm
+      - vlm
+      - ocr
+      - gui
+      - coding
+      - math
+      - reasoning
+      - spatial-reasoning
+      - conversational
+      - en
+      - zh
+      - multilingual
+      - base_model:ATH-MaaS/OvisOCR3
+      - base_model:merge:ATH-MaaS/OvisOCR3
+      - base_model:Hcompany/Holo-3.1-0.8B
+      - base_model:merge:Hcompany/Holo-3.1-0.8B
+      - base_model:OmniJev/OneJev1.6-0.8B
+      - base_model:merge:OmniJev/OneJev1.6-0.8B
+      - base_model:Qwen/Qwen3.5-0.8B
+      - base_model:merge:Qwen/Qwen3.5-0.8B
+      - base_model:apodex/Apodex-1.0-0.8B-SFT
+      - base_model:merge:apodex/Apodex-1.0-0.8B-SFT
+      - base_model:internlm/Sage-Decision-1.5-0.8B
+      - base_model:merge:internlm/Sage-Decision-1.5-0.8B
+      - base_model:occ-ai/Qwen3.5-0.8B-Unloop
+      - base_model:merge:occ-ai/Qwen3.5-0.8B-Unloop
+      - base_model:qvac/BotPsy-0.8B
+      - base_model:merge:qvac/BotPsy-0.8B
+      - base_model:qvac/VisionPsy2-850M
+      - base_model:merge:qvac/VisionPsy2-850M
+      - base_model:rahul7star/Qwen3.5-0.8B-Coder-Calude-Full
+      - base_model:merge:rahul7star/Qwen3.5-0.8B-Coder-Calude-Full
+      - base_model:rilixai/Qwen3.5-0.8B-Beaker-math-all-fixes
+      - base_model:merge:rilixai/Qwen3.5-0.8B-Beaker-math-all-fixes
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us
