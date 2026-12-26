@@ -1,0 +1,76 @@
+schema_version: 2
+id: moonshotai/kimi-k3.2-flash
+name: 'MoonshotAI: Kimi K3.2 Flash'
+provider: Moonshotai
+developer: moonshotai
+lifecycle: candidate
+description: Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...
+description_cn: Kimi K3.2 Flash 是 Moonshot AI 推出的一款速度快、成本高效的多模态推理模型，也是 Kimi 系列中首个 Flash 级别模型。适用于高流量和低延迟敏感的工作...
+context_length: 1048576
+max_output: 943718
+features:
+  - CapChat
+  - CapFunctionCall
+  - CapJsonMode
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+  - ModalityVideoIn
+discovered_at: 2026-12-26T07:55:00.594147796Z
+identifiers:
+  openrouter:
+    - moonshotai/kimi-k3.2-flash
+provenance:
+  context_length:
+    source: openrouter
+  description:
+    source: openrouter
+  features:
+    source: openrouter
+  id:
+    source: openrouter
+  max_output:
+    source: openrouter
+  name:
+    source: openrouter
+  provider:
+    source: openrouter
+  reasoning:
+    source: openrouter
+upstream:
+  openrouter:
+    canonical_slug: moonshotai/kimi-k3.2-flash-20261221
+    supported_parameters:
+      - frequency_penalty
+      - include_reasoning
+      - logprobs
+      - max_tokens
+      - presence_penalty
+      - reasoning
+      - reasoning_effort
+      - response_format
+      - stop
+      - structured_outputs
+      - temperature
+      - tool_choice
+      - tools
+      - top_logprobs
+      - top_p
+    input_modalities:
+      - image
+      - text
+      - video
+    output_modalities:
+      - text
+    fetched_at: 2026-12-26T07:55:06.529669265Z
+reasoning:
+  supported: true
+  mandatory: true
+  default_enabled: true
+  default_effort: max
+  supported_efforts:
+    - high
+    - low
+    - max
+    - medium
+    - xhigh

@@ -1,0 +1,39 @@
+schema_version: 2
+id: tencent/hunyuan-4b-instruct
+name: Hunyuan-4B-Instruct
+provider: Tencent Hunyuan
+developer: tencent
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/tencent/Hunyuan-4B-Instruct
+identifiers:
+  huggingface:
+    - tencent/Hunyuan-4B-Instruct
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/tencent/Hunyuan-4B-Instruct
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/tencent/Hunyuan-4B-Instruct
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/tencent/Hunyuan-4B-Instruct
+upstream:
+  huggingface:
+    id: tencent/Hunyuan-4B-Instruct
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - hunyuan_v1_dense
+      - text-generation
+      - conversational
+      - base_model:tencent/Hunyuan-4B-Pretrain
+      - base_model:finetune:tencent/Hunyuan-4B-Pretrain
+      - endpoints_compatible
+      - region:us

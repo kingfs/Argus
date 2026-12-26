@@ -1,0 +1,43 @@
+schema_version: 2
+id: tencent/deepseek-v4.1-flash-1214-dspine2-b8
+name: DeepSeek-V4.1-Flash-1214-DSpine2-b8
+provider: Tencent Hunyuan
+developer: tencent
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8
+identifiers:
+  huggingface:
+    - tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8
+upstream:
+  huggingface:
+    id: tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8
+    pipeline_tag: text-generation
+    tags:
+      - safetensors
+      - deepseek_v41
+      - dspine
+      - dspine2
+      - speculative-decoding
+      - draft-model
+      - sglang
+      - deepseek-v4
+      - text-generation
+      - license:apache-2.0
+      - 8-bit
+      - fp8
+      - region:us

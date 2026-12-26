@@ -23,6 +23,7 @@ upstream:
   openrouter:
     canonical_slug: qwen/qwen3.7-flash-20260727
     supported_parameters:
+      - frequency_penalty
       - include_reasoning
       - logprobs
       - max_tokens
@@ -30,9 +31,11 @@ upstream:
       - reasoning
       - response_format
       - seed
+      - stop
       - temperature
       - tool_choice
       - tools
+      - top_k
       - top_logprobs
       - top_p
     input_modalities:
@@ -41,7 +44,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-07-29T10:43:50.859662848Z
+    fetched_at: 2026-12-26T07:55:06.532839813Z
 reasoning:
   supported: true
   default_enabled: true

@@ -1,0 +1,49 @@
+schema_version: 2
+id: arcee-ai/afm-4.5b-base-pre-anneal
+name: AFM-4.5B-Base-Pre-Anneal
+provider: Arcee AI
+developer: arcee-ai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/arcee-ai/AFM-4.5B-Base-Pre-Anneal
+identifiers:
+  huggingface:
+    - arcee-ai/AFM-4.5B-Base-Pre-Anneal
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/arcee-ai/AFM-4.5B-Base-Pre-Anneal
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/arcee-ai/AFM-4.5B-Base-Pre-Anneal
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/arcee-ai/AFM-4.5B-Base-Pre-Anneal
+upstream:
+  huggingface:
+    id: arcee-ai/AFM-4.5B-Base-Pre-Anneal
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - arcee
+      - text-generation
+      - en
+      - es
+      - fr
+      - de
+      - it
+      - pt
+      - ru
+      - ar
+      - hi
+      - ko
+      - zh
+      - arxiv:2410.06511
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us

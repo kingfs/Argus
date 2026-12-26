@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1276,
+    "models": 1282,
     "compiled": 677,
-    "candidates": 573,
+    "candidates": 579,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
-    "identity_gaps": 146,
-    "unverified_identities": 272
+    "identity_gaps": 147,
+    "unverified_identities": 273
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1250,
+    "model": 1256,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 952,
-      "openrouter": 324
+      "official_huggingface": 957,
+      "openrouter": 325
     },
     "unverified": [
       {
@@ -665,6 +665,11 @@
       {
         "id": "mistralai/pixtral-large-2502",
         "provider": "mistral",
+        "source": "openrouter"
+      },
+      {
+        "id": "moonshotai/kimi-k3.2-flash",
+        "provider": "moonshotai",
         "source": "openrouter"
       },
       {
@@ -1922,6 +1927,10 @@
     {
       "id": "mistralai/pixtral-large-2502",
       "provider": "mistral"
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "provider": "moonshotai"
     },
     {
       "id": "nvidia/switchyard",

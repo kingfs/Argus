@@ -1,0 +1,51 @@
+schema_version: 2
+id: nvidia/qwen3-nemotron-32b-rlbff
+name: Qwen3-Nemotron-32B-RLBFF
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/Qwen3-Nemotron-32B-RLBFF
+identifiers:
+  huggingface:
+    - nvidia/Qwen3-Nemotron-32B-RLBFF
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/Qwen3-Nemotron-32B-RLBFF
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Qwen3-Nemotron-32B-RLBFF
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Qwen3-Nemotron-32B-RLBFF
+upstream:
+  huggingface:
+    id: nvidia/Qwen3-Nemotron-32B-RLBFF
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - qwen3
+      - text-generation
+      - nvidia
+      - conversational
+      - en
+      - dataset:nvidia/HelpSteer3
+      - arxiv:2509.21319
+      - arxiv:2306.05685
+      - arxiv:2503.04378
+      - arxiv:2505.11475
+      - arxiv:2410.01257
+      - arxiv:2310.05344
+      - arxiv:2311.09528
+      - arxiv:2406.08673
+      - base_model:Qwen/Qwen3-32B
+      - base_model:finetune:Qwen/Qwen3-32B
+      - license:other
+      - text-generation-inference
+      - region:us

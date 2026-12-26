@@ -11036,7 +11036,7 @@ func init() {
 			ContextLenVal:   1048576,
 			MaxOutputVal:    65536,
 			FeaturesVal:     CapChat | CapFunctionCall | CapJsonMode | ModalityImageIn | ModalityTextIn | ModalityTextOut | CapMultimodal,
-			AliasList:       []string{"hy4.1-flash"},
+			AliasList:       []string{"hy4.1-flash", "tencent/hy4.1-flash:tee"},
 		},
 		"thedrummer/cydonia-24b-v4.1": {
 			IDVal:           "thedrummer/cydonia-24b-v4.1",
@@ -13038,6 +13038,7 @@ func init() {
 		"stepfun/step-3.5-flash:free":              "stepfun/step-3.5-flash",
 		"tencent/hy3-preview:free":                 "tencent/hy3-preview",
 		"tencent/hy3:free":                         "tencent/hy3",
+		"tencent/hy4.1-flash:tee":                  "tencent/hy4.1-flash",
 		"ternary-bonsai-2-27b":                     "prism-ml/ternary-bonsai-2-27b",
 		"ternary-bonsai-2-27b-mlx-2bit":            "prism-ml/ternary-bonsai-2-27b-mlx-2bit",
 		"ternary-bonsai-2-2b-mlx-2bit":             "prism-ml/ternary-bonsai-2-2b-mlx-2bit",
