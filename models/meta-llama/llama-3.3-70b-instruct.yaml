@@ -44,6 +44,7 @@ upstream:
       - logprobs
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - repetition_penalty
       - response_format
@@ -61,7 +62,7 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2023-12-31"
-    fetched_at: 2026-07-29T10:38:57.257717042Z
+    fetched_at: 2026-12-27T07:55:16.136251326Z
   huggingface:
     id: meta-llama/Llama-3.3-70B-Instruct
     revision: 6f6073b423013f6a7d4d9f39144961bfbfbc386b

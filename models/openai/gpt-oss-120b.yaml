@@ -17,6 +17,7 @@ aliases:
   - openai/gpt-oss-120b:batch
   - openai/gpt-oss-120b:exacto
   - openai/gpt-oss-120b:free
+  - openai/gpt-oss-120b:tee
 discovered_at: 2026-07-29T10:41:31.604734161Z
 links:
   documentation: https://platform.openai.com/docs/models
@@ -29,6 +30,7 @@ identifiers:
     - openai/gpt-oss-120b:batch
     - openai/gpt-oss-120b:exacto
     - openai/gpt-oss-120b:free
+    - openai/gpt-oss-120b:tee
 upstream:
   openrouter:
     canonical_slug: openai/gpt-oss-120b

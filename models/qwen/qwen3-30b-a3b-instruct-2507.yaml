@@ -13,6 +13,8 @@ features:
   - CapJsonMode
   - ModalityTextIn
   - ModalityTextOut
+aliases:
+  - qwen/qwen3-30b-a3b-instruct-2507:tee
 discovered_at: 2026-07-29T10:42:40.996706195Z
 links:
   model_card: https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507
@@ -21,6 +23,7 @@ identifiers:
     - Qwen/Qwen3-30B-A3B-Instruct-2507
   openrouter:
     - qwen/qwen3-30b-a3b-instruct-2507
+    - qwen/qwen3-30b-a3b-instruct-2507:tee
 provenance:
   reasoning.supported:
     source: official_model_card
@@ -33,6 +36,7 @@ upstream:
       - frequency_penalty
       - logit_bias
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - repetition_penalty
       - response_format
@@ -49,7 +53,7 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2025-06-30"
-    fetched_at: 2026-11-23T09:56:00.321844085Z
+    fetched_at: 2026-12-27T07:55:16.142881164Z
   huggingface:
     id: Qwen/Qwen3-30B-A3B-Instruct-2507
     revision: 0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe

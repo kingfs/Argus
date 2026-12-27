@@ -48,6 +48,7 @@ upstream:
       - logit_bias
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - repetition_penalty
@@ -65,7 +66,7 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2025-03-31"
-    fetched_at: 2026-07-29T10:45:06.528812436Z
+    fetched_at: 2026-12-27T07:55:16.147930336Z
   huggingface:
     id: zai-org/GLM-4.6
     revision: be72194883d968d7923a07e2f61681ea9a2826d1

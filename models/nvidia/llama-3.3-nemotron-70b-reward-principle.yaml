@@ -1,0 +1,52 @@
+schema_version: 2
+id: nvidia/llama-3.3-nemotron-70b-reward-principle
+name: Llama-3.3-Nemotron-70B-Reward-Principle
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/Llama-3.3-Nemotron-70B-Reward-Principle
+identifiers:
+  huggingface:
+    - nvidia/Llama-3.3-Nemotron-70B-Reward-Principle
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/Llama-3.3-Nemotron-70B-Reward-Principle
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Llama-3.3-Nemotron-70B-Reward-Principle
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Llama-3.3-Nemotron-70B-Reward-Principle
+upstream:
+  huggingface:
+    id: nvidia/Llama-3.3-Nemotron-70B-Reward-Principle
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - llama
+      - text-generation
+      - nvidia
+      - llama3.3
+      - conversational
+      - en
+      - dataset:nvidia/HelpSteer3
+      - arxiv:2410.16184
+      - arxiv:2509.21319
+      - arxiv:2503.04378
+      - arxiv:2505.11475
+      - arxiv:2410.01257
+      - arxiv:2310.05344
+      - arxiv:2311.09528
+      - arxiv:2406.08673
+      - base_model:meta-llama/Llama-3.3-70B-Instruct
+      - base_model:finetune:meta-llama/Llama-3.3-70B-Instruct
+      - license:other
+      - text-generation-inference
+      - region:us

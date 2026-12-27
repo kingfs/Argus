@@ -39,6 +39,7 @@ upstream:
       - logprobs
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - repetition_penalty
@@ -58,7 +59,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-07-29T10:39:18.999788944Z
+    fetched_at: 2026-12-27T07:55:16.137704731Z
   huggingface:
     id: MiniMaxAI/MiniMax-M3
     revision: f0e1c1e04d40177e4673a22097036854f536e9c0

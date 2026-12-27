@@ -51,6 +51,7 @@ upstream:
       - logit_bias
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - repetition_penalty
@@ -71,7 +72,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-12-22T08:06:25.004606414Z
+    fetched_at: 2026-12-27T07:55:16.147435989Z
   huggingface:
     id: XiaomiMiMo/MiMo-V2.6-Flash-RL
     revision: 5711b268169967567844e1e560e8a3966da959b1

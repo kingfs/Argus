@@ -1,0 +1,56 @@
+schema_version: 2
+id: nvidia/llama-3.1-nemotron-safety-guard-8b-v3
+name: Llama-3.1-Nemotron-Safety-Guard-8B-v3
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3
+identifiers:
+  huggingface:
+    - nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3
+upstream:
+  huggingface:
+    id: nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3
+    pipeline_tag: text-generation
+    tags:
+      - safetensors
+      - llama
+      - content moderation
+      - llm safety
+      - multilingual content safety
+      - multilingual guard model
+      - toxicity detection
+      - CultureGuard
+      - Nemotron
+      - text-generation
+      - conversational
+      - en
+      - ar
+      - de
+      - es
+      - fr
+      - hi
+      - ja
+      - th
+      - zh
+      - dataset:nvidia/Nemotron-Safety-Guard-Dataset-v3
+      - arxiv:2508.01710
+      - base_model:meta-llama/Llama-3.1-8B-Instruct
+      - base_model:finetune:meta-llama/Llama-3.1-8B-Instruct
+      - license:other
+      - region:us

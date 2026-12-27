@@ -19,6 +19,8 @@ features:
   - CapJsonMode
   - ModalityTextIn
   - ModalityTextOut
+aliases:
+  - qwen/qwen3-coder-next:tee
 discovered_at: 2026-07-29T10:42:56.511242307Z
 links:
   model_card: https://huggingface.co/Qwen/Qwen3-Coder-Next
@@ -27,6 +29,7 @@ identifiers:
     - Qwen/Qwen3-Coder-Next
   openrouter:
     - qwen/qwen3-coder-next
+    - qwen/qwen3-coder-next:tee
 upstream:
   openrouter:
     canonical_slug: qwen/qwen3-coder-next-2025-02-03
@@ -36,6 +39,7 @@ upstream:
       - logit_bias
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - repetition_penalty
       - response_format
@@ -52,7 +56,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-07-29T10:42:56.511242537Z
+    fetched_at: 2026-12-27T07:55:16.143635113Z
   huggingface:
     id: Qwen/Qwen3-Coder-Next
     revision: a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb

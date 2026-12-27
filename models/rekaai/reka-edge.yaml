@@ -33,6 +33,7 @@ upstream:
       - frequency_penalty
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - seed
       - stop
@@ -49,7 +50,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-07-29T10:43:55.100088809Z
+    fetched_at: 2026-12-27T07:55:16.145500249Z
   huggingface:
     id: RekaAI/reka-edge-2603
     revision: 492c81c225fbf5f3263a8245b00827721b119a13

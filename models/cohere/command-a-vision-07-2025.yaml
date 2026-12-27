@@ -1,0 +1,46 @@
+schema_version: 2
+id: cohere/command-a-vision-07-2025
+name: command-a-vision-07-2025
+provider: Cohere
+developer: cohere
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/CohereLabs/command-a-vision-07-2025
+identifiers:
+  huggingface:
+    - CohereLabs/command-a-vision-07-2025
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/CohereLabs/command-a-vision-07-2025
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/CohereLabs/command-a-vision-07-2025
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/CohereLabs/command-a-vision-07-2025
+upstream:
+  huggingface:
+    id: CohereLabs/command-a-vision-07-2025
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - cohere2_vision
+      - image-text-to-text
+      - conversational
+      - en
+      - fr
+      - de
+      - es
+      - it
+      - pt
+      - base_model:CohereLabs/c4ai-command-a-03-2025
+      - base_model:finetune:CohereLabs/c4ai-command-a-03-2025
+      - license:cc-by-nc-4.0
+      - region:us
