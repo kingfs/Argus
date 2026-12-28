@@ -24,6 +24,7 @@ upstream:
       - frequency_penalty
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - response_format
       - seed
@@ -40,4 +41,4 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2025-03-31"
-    fetched_at: 2026-07-29T10:42:22.11692823Z
+    fetched_at: 2026-12-28T08:56:56.645550752Z

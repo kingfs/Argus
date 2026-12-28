@@ -35,6 +35,7 @@ upstream:
       - logit_bias
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - prediction
       - presence_penalty
       - response_format
@@ -54,4 +55,4 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2023-10-31"
-    fetched_at: 2026-07-29T10:41:09.945328308Z
+    fetched_at: 2026-12-28T08:56:56.639041435Z

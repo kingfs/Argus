@@ -41,6 +41,7 @@ upstream:
       - logit_bias
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - repetition_penalty
       - response_format
@@ -58,7 +59,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-07-29T10:43:26.287580118Z
+    fetched_at: 2026-12-28T08:56:56.646936637Z
   huggingface:
     id: Qwen/Qwen3-VL-8B-Instruct
     revision: 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b

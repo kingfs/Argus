@@ -34,6 +34,7 @@ upstream:
       - logit_bias
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - repetition_penalty
       - response_format
@@ -51,7 +52,7 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2024-08-31"
-    fetched_at: 2026-07-29T10:38:14.061954512Z
+    fetched_at: 2026-12-28T08:56:56.629579077Z
   huggingface:
     id: google/gemma-3-12b-it
     revision: 96b6f1eccf38110c56df3a15bffe176da04bfd80

@@ -31,6 +31,7 @@ upstream:
       - logit_bias
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - repetition_penalty
@@ -47,7 +48,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-05T09:54:47.448928717Z
+    fetched_at: 2026-12-28T08:56:56.656920241Z
   huggingface:
     id: zai-org/GLM-4.7
     revision: 602d01efcdd332c5238ca4bcede555defbe83eb7

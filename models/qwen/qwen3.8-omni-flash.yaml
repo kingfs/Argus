@@ -45,6 +45,7 @@ upstream:
       - include_reasoning
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - response_format
@@ -64,7 +65,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-09-23T06:51:36.050370414Z
+    fetched_at: 2026-12-28T08:56:56.652707477Z
 reasoning:
   supported: true
   default_enabled: true

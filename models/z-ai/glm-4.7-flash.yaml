@@ -32,6 +32,7 @@ upstream:
       - logprobs
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - repetition_penalty
@@ -49,7 +50,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-07-29T10:45:14.735574179Z
+    fetched_at: 2026-12-28T08:56:56.657194436Z
   huggingface:
     id: zai-org/GLM-4.7-Flash
     revision: 7dd20894a642a0aa287e9827cb1a1f7f91386b67

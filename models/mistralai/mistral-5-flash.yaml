@@ -48,6 +48,7 @@ upstream:
       - include_reasoning
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - reasoning_effort
@@ -64,7 +65,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-19T07:08:17.575174777Z
+    fetched_at: 2026-12-28T08:56:56.634521691Z
   huggingface:
     id: mistralai/NemoChonk-Flash-422B-A24B-Preview
     revision: 5941d164b2d55751022d52304750b9878eafac29

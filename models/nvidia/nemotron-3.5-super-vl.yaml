@@ -55,6 +55,7 @@ upstream:
       - logprobs
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - repetition_penalty
@@ -74,7 +75,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-11-11T08:32:26.042219757Z
+    fetched_at: 2026-12-28T08:56:56.637730643Z
   huggingface:
     id: nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
     revision: fb0ee0bc6b3f70342afd8d84cb80dbadbaa8a1fe

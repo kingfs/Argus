@@ -52,6 +52,7 @@ upstream:
       - logprobs
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - repetition_penalty
@@ -72,7 +73,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-11-05T08:39:24.880072919Z
+    fetched_at: 2026-12-28T08:56:56.656215381Z
   huggingface:
     id: XiaomiMiMo/MiMo-V2.6-Pro-RL
     revision: 73875d00b30a89ef8cc353a0b60b0e9f9561952d

@@ -39,6 +39,7 @@ upstream:
       - include_reasoning
       - max_completion_tokens
       - max_tokens
+      - parallel_tool_calls
       - reasoning
       - reasoning_effort
       - response_format
@@ -54,7 +55,7 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2025-08-31"
-    fetched_at: 2026-10-02T07:39:22.020419804Z
+    fetched_at: 2026-12-28T08:56:56.64150878Z
 reasoning:
   supported: true
   default_effort: medium

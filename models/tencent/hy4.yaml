@@ -52,6 +52,7 @@ upstream:
       - max_completion_tokens
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - reasoning_effort
@@ -71,7 +72,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-11-22T08:57:30.053453074Z
+    fetched_at: 2026-12-28T08:56:56.653798767Z
   huggingface:
     id: tencent/Hy4
     revision: c10c0de5b6f850703fb0a90e65d1c32b558b9167

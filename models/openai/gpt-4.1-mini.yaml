@@ -30,6 +30,7 @@ upstream:
     supported_parameters:
       - max_completion_tokens
       - max_tokens
+      - parallel_tool_calls
       - response_format
       - seed
       - structured_outputs
@@ -44,4 +45,4 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2024-06-30"
-    fetched_at: 2026-07-29T10:41:07.821760589Z
+    fetched_at: 2026-12-28T08:56:56.638296709Z

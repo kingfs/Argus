@@ -51,6 +51,7 @@ upstream:
       - logit_bias
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - reasoning_effort
@@ -69,7 +70,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-11-22T08:57:30.05248082Z
+    fetched_at: 2026-12-28T08:56:56.651700514Z
   huggingface:
     id: Qwen/Qwen3.8-2.4T-A95B
     revision: 207bd685a7e3696cfaff12ded7c6a7ea0f88c996

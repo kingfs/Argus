@@ -26,6 +26,7 @@ upstream:
     canonical_slug: openai/gpt-chat-latest-20260505
     supported_parameters:
       - max_tokens
+      - parallel_tool_calls
       - response_format
       - seed
       - structured_outputs
@@ -37,4 +38,4 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-07-29T10:41:31.181151635Z
+    fetched_at: 2026-12-28T08:56:56.644434854Z

@@ -32,6 +32,7 @@ upstream:
       - include_reasoning
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - reasoning
       - response_format
       - structured_outputs
@@ -44,7 +45,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-11-25T10:37:21.560790233Z
+    fetched_at: 2026-12-28T08:56:56.632694348Z
   huggingface:
     id: MiniMaxAI/MiniMax-M2.5
     revision: f710177d938eff80b684d42c5aa84b382612f21f

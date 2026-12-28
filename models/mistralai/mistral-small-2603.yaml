@@ -36,6 +36,7 @@ upstream:
       - frequency_penalty
       - include_reasoning
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - reasoning_effort
@@ -52,7 +53,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-09-18T06:48:14.074992015Z
+    fetched_at: 2026-12-28T08:56:56.635799343Z
   huggingface:
     id: mistralai/Mistral-Small-4-119B-2603
     revision: a11f36bebf709121056b1dbcc943d1c6afbe494d

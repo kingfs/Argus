@@ -53,6 +53,7 @@ upstream:
       - logprobs
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - repetition_penalty
@@ -70,7 +71,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-08-13T03:56:38.017515486Z
+    fetched_at: 2026-12-28T08:56:56.63747087Z
   huggingface:
     id: nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
     revision: 63a200063804e06fdb41d6717e43bc92f67859d2

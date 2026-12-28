@@ -34,6 +34,7 @@ upstream:
       - include_reasoning
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - reasoning
       - response_format
       - seed
@@ -50,6 +51,6 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2025-09-01"
-    fetched_at: 2026-07-29T10:44:48.612580355Z
+    fetched_at: 2026-12-28T08:56:56.654710766Z
 reasoning:
   supported: true

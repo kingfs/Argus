@@ -32,6 +32,7 @@ upstream:
       - logprobs
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - repetition_penalty
@@ -52,7 +53,7 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2025-03-31"
-    fetched_at: 2026-12-04T02:37:42.672453459Z
+    fetched_at: 2026-12-28T08:56:56.646080402Z
   huggingface:
     id: Qwen/Qwen3-32B
     revision: 9216db5781bf21249d130ec9da846c4624c16137

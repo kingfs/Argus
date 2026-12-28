@@ -1,0 +1,43 @@
+schema_version: 2
+id: bytedance-seed/ahn-mamba2-for-qwen-2.5-instruct-7b
+name: AHN-Mamba2-for-Qwen-2.5-Instruct-7B
+provider: ByteDance Seed
+developer: bytedance-seed
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/ByteDance-Seed/AHN-Mamba2-for-Qwen-2.5-Instruct-7B
+identifiers:
+  huggingface:
+    - ByteDance-Seed/AHN-Mamba2-for-Qwen-2.5-Instruct-7B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/ByteDance-Seed/AHN-Mamba2-for-Qwen-2.5-Instruct-7B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/ByteDance-Seed/AHN-Mamba2-for-Qwen-2.5-Instruct-7B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/ByteDance-Seed/AHN-Mamba2-for-Qwen-2.5-Instruct-7B
+upstream:
+  huggingface:
+    id: ByteDance-Seed/AHN-Mamba2-for-Qwen-2.5-Instruct-7B
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - qwen2
+      - text-generation
+      - chat
+      - en
+      - arxiv:2510.07318
+      - base_model:Qwen/Qwen2.5-7B
+      - base_model:finetune:Qwen/Qwen2.5-7B
+      - license:apache-2.0
+      - text-generation-inference
+      - endpoints_compatible
+      - region:us

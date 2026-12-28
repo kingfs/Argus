@@ -44,6 +44,7 @@ upstream:
       - logit_bias
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - reasoning_effort
@@ -62,7 +63,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-09-24T06:52:03.957190599Z
+    fetched_at: 2026-12-28T08:56:56.62876714Z
 reasoning:
   supported: true
   default_enabled: true

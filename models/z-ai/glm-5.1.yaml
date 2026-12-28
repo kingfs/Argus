@@ -33,6 +33,7 @@ upstream:
       - include_reasoning
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - repetition_penalty
@@ -50,7 +51,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-11-21T08:55:10.496752632Z
+    fetched_at: 2026-12-28T08:56:56.657670205Z
   huggingface:
     id: zai-org/GLM-5.1
     revision: 26e1bd6e011feb778d25ae34b09b07074139d92d

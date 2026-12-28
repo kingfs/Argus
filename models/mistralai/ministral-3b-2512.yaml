@@ -32,6 +32,7 @@ upstream:
     supported_parameters:
       - frequency_penalty
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - response_format
       - seed
@@ -46,7 +47,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-07-29T10:39:30.118295954Z
+    fetched_at: 2026-12-28T08:56:56.634000473Z
   huggingface:
     id: mistralai/Ministral-3-3B-Instruct-2512
     revision: b35d4dfe56c142746f54dbd64f579faab2744308

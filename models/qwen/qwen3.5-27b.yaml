@@ -38,6 +38,7 @@ upstream:
       - logprobs
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - repetition_penalty
@@ -57,7 +58,7 @@ upstream:
       - video
     output_modalities:
       - text
-    fetched_at: 2026-07-29T10:43:34.210465639Z
+    fetched_at: 2026-12-28T08:56:56.64866204Z
   huggingface:
     id: Qwen/Qwen3.5-27B
     revision: fc05daec18b0a78c049392ed2e771dde82bdf654

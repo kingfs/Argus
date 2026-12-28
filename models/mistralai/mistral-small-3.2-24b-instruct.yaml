@@ -38,6 +38,7 @@ upstream:
       - logprobs
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - repetition_penalty
       - response_format
@@ -56,7 +57,7 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2023-10-31"
-    fetched_at: 2026-07-29T10:39:49.015478185Z
+    fetched_at: 2026-12-28T08:56:56.636123292Z
   huggingface:
     id: mistralai/Mistral-Small-3.2-24B-Instruct-2506
     revision: 95a6d26c4bfb886c58daf9d3f7332c857cb27b43

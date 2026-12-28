@@ -1,0 +1,46 @@
+schema_version: 2
+id: nvidia/nv-reason-cxr-3b
+name: NV-Reason-CXR-3B
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/NV-Reason-CXR-3B
+identifiers:
+  huggingface:
+    - nvidia/NV-Reason-CXR-3B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/NV-Reason-CXR-3B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/NV-Reason-CXR-3B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/NV-Reason-CXR-3B
+upstream:
+  huggingface:
+    id: nvidia/NV-Reason-CXR-3B
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen2_5_vl
+      - image-text-to-text
+      - nvidia
+      - cxr
+      - x-ray
+      - conversational
+      - en
+      - base_model:Qwen/Qwen2.5-VL-3B-Instruct
+      - base_model:finetune:Qwen/Qwen2.5-VL-3B-Instruct
+      - license:other
+      - text-generation-inference
+      - endpoints_compatible
+      - region:us

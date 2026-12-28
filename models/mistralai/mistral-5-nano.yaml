@@ -48,6 +48,7 @@ upstream:
       - include_reasoning
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - reasoning_effort
@@ -64,7 +65,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-19T07:08:17.575483924Z
+    fetched_at: 2026-12-28T08:56:56.634769596Z
   huggingface:
     id: mistralai/NemoChonk-Nano-95B-A7B-Preview
     revision: 8b1fcd46eae2d962c3ccdab0d1dc929990ac2a07

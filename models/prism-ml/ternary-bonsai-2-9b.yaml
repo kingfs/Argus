@@ -49,6 +49,7 @@ upstream:
       - include_reasoning
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - repetition_penalty
@@ -67,7 +68,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-10-28T07:38:05.034155385Z
+    fetched_at: 2026-12-28T08:56:56.645240272Z
   huggingface:
     id: prism-ml/Ternary-Bonsai-2-9B-gguf
     revision: 5b2abb02362efbed46bbe204014b02837778b2c2

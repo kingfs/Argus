@@ -45,6 +45,7 @@ upstream:
       - logprobs
       - max_completion_tokens
       - max_tokens
+      - parallel_tool_calls
       - prediction
       - presence_penalty
       - response_format
@@ -64,4 +65,4 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2023-10-31"
-    fetched_at: 2026-07-29T10:41:08.666960125Z
+    fetched_at: 2026-12-28T08:56:56.638559065Z

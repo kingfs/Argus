@@ -47,6 +47,7 @@ upstream:
       - include_reasoning
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - response_format
@@ -64,7 +65,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-19T07:08:17.576523854Z
+    fetched_at: 2026-12-28T08:56:56.636614535Z
   huggingface:
     id: nex-agi/Nex-IC
     pipeline_tag: image-text-to-text

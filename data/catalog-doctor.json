@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1287,
+    "models": 1292,
     "compiled": 677,
-    "candidates": 584,
+    "candidates": 589,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
@@ -12,13 +12,13 @@
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1261,
+    "model": 1266,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 962,
+      "official_huggingface": 967,
       "openrouter": 325
     },
     "unverified": [
@@ -1533,7 +1533,8 @@
     "xiaomi/mimo-7b-base",
     "xiaomi/mimo-v2-flash-base",
     "xiaomi/mimo-v2.5-base",
-    "xiaomi/mimo-v2.5-pro-base"
+    "xiaomi/mimo-v2.5-pro-base",
+    "zai/glm-4.1v-9b-base"
   ],
   "identity_gaps": [
     {

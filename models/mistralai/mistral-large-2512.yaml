@@ -35,6 +35,7 @@ upstream:
     supported_parameters:
       - frequency_penalty
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - response_format
       - seed
@@ -51,7 +52,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-11T17:16:22.644646816Z
+    fetched_at: 2026-12-28T08:56:56.635028587Z
   huggingface:
     id: mistralai/Mistral-Large-3-675B-Instruct-2512
     revision: 383ffea2c7d60dfd44ca960e8e691709d4fdb9cd

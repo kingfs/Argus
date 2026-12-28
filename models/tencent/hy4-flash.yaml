@@ -51,6 +51,7 @@ upstream:
       - logprobs
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - repetition_penalty
@@ -69,7 +70,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-24T07:58:28.548384115Z
+    fetched_at: 2026-12-28T08:56:56.654086702Z
   huggingface:
     id: tencent/Hy4-flash
     revision: d88c9dfd96ba4f2e6b92adba0b8e8f1c8696f959

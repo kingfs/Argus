@@ -53,6 +53,7 @@ upstream:
       - logit_bias
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - repetition_penalty
@@ -70,7 +71,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-11T17:16:22.643362115Z
+    fetched_at: 2026-12-28T08:56:56.630759542Z
   huggingface:
     id: inclusionAI/Ling-3.2-flash
     revision: e3042e5f03c61d012b1574a0956bb03b16f464fc

@@ -36,6 +36,7 @@ upstream:
       - frequency_penalty
       - include_reasoning
       - max_tokens
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - reasoning_effort
@@ -53,7 +54,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-11-11T08:32:26.040672074Z
+    fetched_at: 2026-12-28T08:56:56.635522624Z
   huggingface:
     id: mistralai/Mistral-Medium-3.5-128B
     revision: 22b2b868a15677cfa6061277ed2f653d1349a9ab

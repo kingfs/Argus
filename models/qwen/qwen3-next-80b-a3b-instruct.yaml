@@ -40,6 +40,7 @@ upstream:
       - logprobs
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - repetition_penalty
       - response_format
@@ -57,7 +58,7 @@ upstream:
     output_modalities:
       - text
     knowledge_cutoff: "2025-09-30"
-    fetched_at: 2026-07-29T10:43:04.111772264Z
+    fetched_at: 2026-12-28T08:56:56.646388749Z
   huggingface:
     id: Qwen/Qwen3-Next-80B-A3B-Instruct
     revision: 9c7f2fbe84465e40164a94cc16cd30b6999b0cc7

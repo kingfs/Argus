@@ -52,6 +52,7 @@ upstream:
       - logit_bias
       - max_tokens
       - min_p
+      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - reasoning_effort
@@ -70,7 +71,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-11-21T08:55:10.487323116Z
+    fetched_at: 2026-12-28T08:56:56.627956194Z
   huggingface:
     id: deepseek-ai/DeepSeek-V4-Flash-Vision-Exp
     revision: 31ea11185e11ccafad1c385104188a9e3b648ad6

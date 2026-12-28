@@ -31,6 +31,7 @@ upstream:
       - include_reasoning
       - logprobs
       - max_tokens
+      - parallel_tool_calls
       - reasoning
       - reasoning_effort
       - response_format
@@ -47,7 +48,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-08-18T02:45:22.752293006Z
+    fetched_at: 2026-12-28T08:56:56.654953433Z
 reasoning:
   supported: true
   default_enabled: true
