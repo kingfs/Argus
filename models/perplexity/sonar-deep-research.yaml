@@ -33,6 +33,7 @@ upstream:
       - max_tokens
       - presence_penalty
       - reasoning
+      - structured_outputs
       - temperature
       - top_k
       - top_p
@@ -41,6 +42,6 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-07-29T10:41:54.644059566Z
+    fetched_at: 2026-12-29T08:54:24.644122304Z
 reasoning:
   supported: true

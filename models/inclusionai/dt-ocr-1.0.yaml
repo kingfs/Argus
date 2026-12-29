@@ -1,0 +1,45 @@
+schema_version: 2
+id: inclusionai/dt-ocr-1.0
+name: DT-OCR-1.0
+provider: InclusionAI
+developer: inclusionai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/inclusionAI/DT-OCR-1.0
+identifiers:
+  huggingface:
+    - inclusionAI/DT-OCR-1.0
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/inclusionAI/DT-OCR-1.0
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/DT-OCR-1.0
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/DT-OCR-1.0
+upstream:
+  huggingface:
+    id: inclusionAI/DT-OCR-1.0
+    pipeline_tag: image-text-to-text
+    tags:
+      - safetensors
+      - qwen3_5
+      - ocr
+      - document-parsing
+      - table-recognition
+      - formula-recognition
+      - qwen3.5
+      - image-text-to-text
+      - conversational
+      - en
+      - zh
+      - license:apache-2.0
+      - eval-results
+      - region:us

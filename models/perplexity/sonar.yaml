@@ -26,6 +26,7 @@ upstream:
       - frequency_penalty
       - max_tokens
       - presence_penalty
+      - structured_outputs
       - temperature
       - top_k
       - top_p
@@ -35,4 +36,4 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-07-29T10:41:54.211813322Z
+    fetched_at: 2026-12-29T08:54:24.643304071Z
