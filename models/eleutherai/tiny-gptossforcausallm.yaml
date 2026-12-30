@@ -1,0 +1,39 @@
+schema_version: 2
+id: eleutherai/tiny-gptossforcausallm
+name: tiny-GptOssForCausalLM
+provider: EleutherAI
+developer: eleutherai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/EleutherAI/tiny-GptOssForCausalLM
+identifiers:
+  huggingface:
+    - EleutherAI/tiny-GptOssForCausalLM
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/EleutherAI/tiny-GptOssForCausalLM
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/EleutherAI/tiny-GptOssForCausalLM
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/EleutherAI/tiny-GptOssForCausalLM
+upstream:
+  huggingface:
+    id: EleutherAI/tiny-GptOssForCausalLM
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - gpt_oss
+      - text-generation
+      - testing
+      - conversational
+      - endpoints_compatible
+      - mxfp4
+      - region:us

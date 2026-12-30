@@ -1,0 +1,38 @@
+schema_version: 2
+id: eleutherai/tiny-random-lfm2forcausallm
+name: tiny-random-Lfm2ForCausalLM
+provider: EleutherAI
+developer: eleutherai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/EleutherAI/tiny-random-Lfm2ForCausalLM
+identifiers:
+  huggingface:
+    - EleutherAI/tiny-random-Lfm2ForCausalLM
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/EleutherAI/tiny-random-Lfm2ForCausalLM
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/EleutherAI/tiny-random-Lfm2ForCausalLM
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/EleutherAI/tiny-random-Lfm2ForCausalLM
+upstream:
+  huggingface:
+    id: EleutherAI/tiny-random-Lfm2ForCausalLM
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - lfm2
+      - text-generation
+      - testing
+      - conversational
+      - endpoints_compatible
+      - region:us

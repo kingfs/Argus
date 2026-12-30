@@ -1,7 +1,7 @@
 {
   "providers": 54,
-  "models": 1292,
-  "models_with_official_links": 1090,
+  "models": 1297,
+  "models_with_official_links": 1095,
   "uncataloged_publishers": {
     "Anthracite-Org": 1,
     "Cognitivecomputations": 1,
@@ -73,7 +73,8 @@
       "provider_id": "bytedance-seed",
       "organization": "ByteDance-Seed",
       "repository_id": "ByteDance-Seed/AHN-DN-for-Qwen-2.5-Instruct-7B",
-      "status": "new",
+      "registry_id": "bytedance-seed/ahn-dn-for-qwen-2.5-instruct-7b",
+      "status": "materialized",
       "url": "https://huggingface.co/ByteDance-Seed/AHN-DN-for-Qwen-2.5-Instruct-7B",
       "last_modified": "2025-10-24T02:04:41Z",
       "pipeline_tag": "text-generation",
@@ -4407,6 +4408,48 @@
     {
       "provider_id": "eleutherai",
       "organization": "EleutherAI",
+      "repository_id": "EleutherAI/tiny-GptOssForCausalLM",
+      "registry_id": "eleutherai/tiny-gptossforcausallm",
+      "status": "materialized",
+      "url": "https://huggingface.co/EleutherAI/tiny-GptOssForCausalLM",
+      "last_modified": "2026-12-30T04:02:03Z",
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "gpt_oss",
+        "text-generation",
+        "testing",
+        "conversational",
+        "endpoints_compatible",
+        "mxfp4",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "eleutherai",
+      "organization": "EleutherAI",
+      "repository_id": "EleutherAI/tiny-LlamaForCausalLM-3.2",
+      "registry_id": "eleutherai/tiny-llamaforcausallm-3.2",
+      "status": "materialized",
+      "url": "https://huggingface.co/EleutherAI/tiny-LlamaForCausalLM-3.2",
+      "last_modified": "2026-12-30T04:02:08Z",
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "llama",
+        "text-generation",
+        "testing",
+        "conversational",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "eleutherai",
+      "organization": "EleutherAI",
       "repository_id": "EleutherAI/tiny-Phi3ForCausalLM",
       "registry_id": "eleutherai/tiny-phi3forcausallm",
       "status": "materialized",
@@ -4421,6 +4464,64 @@
         "testing",
         "conversational",
         "license:apache-2.0",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "eleutherai",
+      "organization": "EleutherAI",
+      "repository_id": "EleutherAI/tiny-Phi3ForCausalLM-3",
+      "registry_id": "eleutherai/tiny-phi3forcausallm-3",
+      "status": "materialized",
+      "url": "https://huggingface.co/EleutherAI/tiny-Phi3ForCausalLM-3",
+      "last_modified": "2026-12-30T04:01:55Z",
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "phi3",
+        "text-generation",
+        "testing",
+        "conversational",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "eleutherai",
+      "organization": "EleutherAI",
+      "repository_id": "EleutherAI/tiny-random-Lfm2ForCausalLM",
+      "registry_id": "eleutherai/tiny-random-lfm2forcausallm",
+      "status": "materialized",
+      "url": "https://huggingface.co/EleutherAI/tiny-random-Lfm2ForCausalLM",
+      "last_modified": "2026-12-30T04:02:23Z",
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "lfm2",
+        "text-generation",
+        "testing",
+        "conversational",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "eleutherai",
+      "organization": "EleutherAI",
+      "repository_id": "EleutherAI/tiny-random-gpt2",
+      "status": "new",
+      "url": "https://huggingface.co/EleutherAI/tiny-random-gpt2",
+      "last_modified": "2026-12-30T04:02:29Z",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "gpt2",
+        "testing",
         "text-generation-inference",
         "endpoints_compatible",
         "region:us"
@@ -96982,7 +97083,7 @@
       "repository_id": "inclusionAI/GroovaScore",
       "status": "new",
       "url": "https://huggingface.co/inclusionAI/GroovaScore",
-      "last_modified": "2026-12-17T08:07:00Z",
+      "last_modified": "2026-12-30T01:40:18Z",
       "tags": [
         "pytorch",
         "audio",
@@ -97212,7 +97313,7 @@
       "repository_id": "inclusionAI/LLaDA3.0-Live",
       "status": "new",
       "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
-      "last_modified": "2026-12-29T08:31:13Z",
+      "last_modified": "2026-12-29T17:06:35Z",
       "pipeline_tag": "text-to-speech",
       "tags": [
         "transformers",
@@ -97227,6 +97328,7 @@
         "zh",
         "en",
         "arxiv:2612.44721",
+        "license:apache-2.0",
         "endpoints_compatible",
         "region:us"
       ]
@@ -98056,7 +98158,7 @@
       "repository_id": "inclusionAI/MergeBench-VL",
       "status": "new",
       "url": "https://huggingface.co/inclusionAI/MergeBench-VL",
-      "last_modified": "2026-12-29T08:43:56Z",
+      "last_modified": "2026-12-30T03:03:10Z",
       "tags": [
         "safetensors",
         "license:apache-2.0",
@@ -99110,7 +99212,7 @@
       "repository_id": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
       "status": "out_of_scope",
       "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
-      "last_modified": "2026-12-28T13:51:19Z",
+      "last_modified": "2026-12-30T03:02:48Z",
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
@@ -99254,7 +99356,7 @@
       "repository_id": "inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1",
       "status": "out_of_scope",
       "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1",
-      "last_modified": "2026-12-28T13:51:19Z",
+      "last_modified": "2026-12-30T03:02:44Z",
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
@@ -99396,7 +99498,7 @@
       "repository_id": "inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1",
       "status": "out_of_scope",
       "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1",
-      "last_modified": "2026-12-28T13:51:20Z",
+      "last_modified": "2026-12-30T03:02:40Z",
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
@@ -99518,7 +99620,7 @@
       "repository_id": "inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
       "status": "out_of_scope",
       "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
-      "last_modified": "2026-12-28T13:51:20Z",
+      "last_modified": "2026-12-30T03:02:31Z",
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
@@ -99662,7 +99764,7 @@
       "repository_id": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
       "status": "packaging",
       "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
-      "last_modified": "2026-12-28T13:51:19Z",
+      "last_modified": "2026-12-30T03:02:35Z",
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
@@ -99670,31 +99772,11 @@
         "gguf",
         "qwen4_moe",
         "image-text-to-text",
-        "arxiv:2612.38977",
-        "merge",
-        "model-merging",
-        "uni-merge",
-        "unimerge",
-        "calibflow",
-        "moe",
-        "sparse-moe",
-        "35b-a3b",
-        "general-10in1",
-        "multimodal",
-        "llm",
-        "mllm",
-        "vlm",
-        "coding",
-        "math",
-        "reasoning",
-        "agent",
-        "gui",
-        "tool-use",
-        "security",
-        "video",
+        "harness-adapter - arxiv:2612.38977 - merge - model-merging - uni-merge - unimerge - calibflow - moe - sparse-moe - qwen4_moe - 35b-a3b - general-10in1 - gguf - multimodal - llm - mllm - vlm - coding - math - reasoning - agent - gui - tool-use - security - video",
         "en",
         "zh",
         "multilingual",
+        "arxiv:2612.38977",
         "base_model:Gryphe/Qwen4-35B-A3B-StyleTune",
         "base_model:merge:Gryphe/Qwen4-35B-A3B-StyleTune",
         "base_model:Qwen/Qwen4-35B-A3B",
@@ -150756,6 +150838,29 @@
       "url": "https://huggingface.co/tencent/InstantCharacter",
       "last_modified": "2025-04-09T08:55:52Z",
       "tags": [
+        "region:us"
+      ]
+    },
+    {
+      "provider_id": "tencent",
+      "organization": "tencent",
+      "repository_id": "tencent/Joi-C1-Avatar",
+      "status": "out_of_scope",
+      "scope_reason": "out-of-scope-pipeline:image-to-video",
+      "url": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "last_modified": "2026-12-30T02:25:42Z",
+      "pipeline_tag": "image-to-video",
+      "tags": [
+        "image-to-video",
+        "audio-conditioned",
+        "talking-head",
+        "lip-sync",
+        "en",
+        "zh",
+        "arxiv:2612.35768",
+        "base_model:MiniMaxAI/MiniMax-H3",
+        "base_model:finetune:MiniMaxAI/MiniMax-H3",
+        "license:other",
         "region:us"
       ]
     },

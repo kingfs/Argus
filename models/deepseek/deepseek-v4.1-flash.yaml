@@ -51,6 +51,7 @@ upstream:
       - include_reasoning
       - logit_bias
       - logprobs
+      - max_completion_tokens
       - max_tokens
       - min_p
       - parallel_tool_calls
@@ -73,7 +74,7 @@ upstream:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-12-05T09:54:47.436052768Z
+    fetched_at: 2026-12-30T08:45:57.000731152Z
   huggingface:
     id: deepseek-ai/DeepSeek-V4.1-Flash
     revision: fb2764a5cf321eaa5070ca8f9e892818f477c16d
