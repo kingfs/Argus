@@ -1,0 +1,49 @@
+schema_version: 2
+id: inclusionai/singguard-rsi-4b
+name: SingGuard-RSI-4B
+provider: InclusionAI
+developer: inclusionai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/inclusionAI/SingGuard-RSI-4B
+identifiers:
+  huggingface:
+    - inclusionAI/SingGuard-RSI-4B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/inclusionAI/SingGuard-RSI-4B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/SingGuard-RSI-4B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/SingGuard-RSI-4B
+upstream:
+  huggingface:
+    id: inclusionAI/SingGuard-RSI-4B
+    pipeline_tag: text-generation
+    tags:
+      - safetensors
+      - qwen3_5
+      - guardrail
+      - safety
+      - agent-safety
+      - content-safety
+      - policy-adaptive
+      - system-1
+      - decision-model
+      - qwen3.5
+      - singguard
+      - text-generation
+      - conversational
+      - en
+      - zh
+      - base_model:Qwen/Qwen3.5-4B
+      - base_model:finetune:Qwen/Qwen3.5-4B
+      - license:apache-2.0
+      - region:us

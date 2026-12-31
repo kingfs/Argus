@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "tencent/youtu-llm-2b",
+  "status": "partially_accepted",
+  "created_at": "2026-12-31T08:43:20.743381162Z",
+  "source": {
+    "url": "https://huggingface.co/tencent/Youtu-LLM-2B/resolve/d69af0fc88814aafe7528eda55b63283c7790931/README.md",
+    "revision": "d69af0fc88814aafe7528eda55b63283c7790931",
+    "sha256": "57eedb375487ba9f9cb3f41c30f64ae5fcd4456dd6005276a16914be9639ff27"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "Youtu-LLM is a small, powerful LLM with 1.96B parameters, supports 128k long context, and has native agentic talents. It is an Autoregressive Causal Language Model with Dense MLA.",
+      "evidence": "Youtu-LLM is a new, small, yet powerful LLM, contains only 1.96B parameters, supports 128k long context, and has native agentic talents.",
+      "section": "🎯 Brief Introduction",
+      "confidence": "high"
+    },
+    {
+      "field": "context_length",
+      "value": 131072,
+      "evidence": "Context Length: 131,072",
+      "section": "🎯 Brief Introduction",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut"
+      ],
+      "evidence": "pipeline_tag: text-generation",
+      "section": "Frontmatter",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.supported",
+      "value": true,
+      "evidence": "This model supports \"Reasoning Mode\", enabling it to generate higher-quality responses through Chain of Thought (CoT).",
+      "section": "🚀 Quick Start",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.parser",
+      "value": "regex",
+      "evidence": "use the `re` module to parse the \"Thought Process\" and the \"Final Answer\" from the output.",
+      "section": "🚀 Quick Start",
+      "confidence": "high"
+    }
+  ]
+}

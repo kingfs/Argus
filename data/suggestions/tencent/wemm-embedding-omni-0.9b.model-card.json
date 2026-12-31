@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "tencent/wemm-embedding-omni-0.9b",
+  "status": "partially_accepted",
+  "created_at": "2026-12-31T08:44:03.73911892Z",
+  "source": {
+    "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B/resolve/027287f57de3d701f73361bfd35a141c997ebd81/README.md",
+    "revision": "027287f57de3d701f73361bfd35a141c997ebd81",
+    "sha256": "be741713d450e223fa117fa277ec97cbf1d62d7d03ac916d97cc45ffcee724e7"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "WeMM-Embedding-Omni-0.9B is a universal omnimodal embedding model that maps text, images, visual documents, audio, and video into a shared vector space. It supports Matryoshka Representation Learning (MRL) with dimensions up to 1024 and uses a dense language backbone.",
+      "evidence": "Each model maps text, images, visual documents, audio, and video into a shared vector space... Dense | 1024 | 64, 128, 256, 512, 1024",
+      "section": "WeMM-Embedding-Omni-0.9B",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityImageIn",
+        "ModalityAudioIn",
+        "ModalityVideoIn"
+      ],
+      "evidence": "Each model maps text, images, visual documents, audio, and video into a shared vector space.",
+      "section": "WeMM-Embedding-Omni-0.9B",
+      "confidence": "high"
+    }
+  ]
+}

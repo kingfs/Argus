@@ -3,7 +3,9 @@ id: tencent/hy3-preview-base
 name: Hy3-preview-Base
 provider: Tencent Hunyuan
 developer: tencent
-lifecycle: candidate
+lifecycle: active
+description: Hy3 preview is a 295B-parameter Mixture-of-Experts (MoE) model with 21B active parameters and 3.8B MTP layer parameters, developed by the Tencent Hy Team.
+description_cn: Hy3 preview是由腾讯Hy团队开发的2950亿参数混合专家（MoE）模型，包含210亿激活参数和38亿MTP层参数。
 context_length: 262144
 features:
   - ModalityTextIn
@@ -17,6 +19,9 @@ provenance:
   context_length:
     source: official_huggingface_config
     url: https://huggingface.co/tencent/Hy3-preview-Base
+  description:
+    source: official_model_card
+    url: https://huggingface.co/tencent/Hy3-preview-Base/resolve/54a62bb00a50195423bffb6b55e91aa28b6a8ce2/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/tencent/Hy3-preview-Base

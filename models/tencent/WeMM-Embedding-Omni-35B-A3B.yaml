@@ -4,6 +4,8 @@ name: WeMM-Embedding-Omni-35B-A3B
 provider: Tencent Hunyuan
 developer: tencent
 lifecycle: candidate
+description: A universal omnimodal embedding model from Tencent's WeChat Vision Team that maps text, images, visual documents, audio, and video into a shared vector space. It supports encoding video with soundtrack and processing interleaved multimodal inputs. The 35B-A3B variant is a mixture of experts with about 3B active parameters per token.
+description_cn: 腾讯微信视觉团队开发的通用多模态嵌入模型，可将文本、图像、视觉文档、音频和视频映射到共享向量空间。支持对带原声的视频进行编码及处理交错的多模态输入。35B-A3B变体为混合专家模型，每个令牌约有30亿激活参数。
 context_length: 0
 features:
   - CapEmbedding
@@ -14,6 +16,9 @@ identifiers:
   huggingface:
     - tencent/WeMM-Embedding-Omni-35B-A3B
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B/resolve/acb01f5be808e924703c025b564910293c3ad233/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B
@@ -23,6 +28,9 @@ provenance:
   name:
     source: official_huggingface
     url: https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B
+  reasoning.supported:
+    source: official_model_card
+    url: https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B/resolve/acb01f5be808e924703c025b564910293c3ad233/README.md
 upstream:
   huggingface:
     id: tencent/WeMM-Embedding-Omni-35B-A3B
@@ -44,3 +52,5 @@ upstream:
       - license:apache-2.0
       - endpoints_compatible
       - region:us
+reasoning:
+  supported: false

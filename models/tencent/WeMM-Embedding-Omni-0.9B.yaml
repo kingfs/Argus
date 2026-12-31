@@ -4,6 +4,8 @@ name: WeMM-Embedding-Omni-0.9B
 provider: Tencent Hunyuan
 developer: tencent
 lifecycle: candidate
+description: WeMM-Embedding-Omni-0.9B is a universal omnimodal embedding model that maps text, images, visual documents, audio, and video into a shared vector space. It supports Matryoshka Representation Learning (MRL) with dimensions up to 1024 and uses a dense language backbone.
+description_cn: WeMM-Embedding-Omni-0.9B是一款通用多模态嵌入模型，可将文本、图像、视觉文档、音频和视频映射到共享向量空间。它支持最大维度为1024的马特廖什卡表示学习（MRL），并采用稠密语言主干网络。
 context_length: 0
 features:
   - CapEmbedding
@@ -14,6 +16,9 @@ identifiers:
   huggingface:
     - tencent/WeMM-Embedding-Omni-0.9B
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B/resolve/027287f57de3d701f73361bfd35a141c997ebd81/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B
