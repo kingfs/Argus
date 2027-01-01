@@ -3,8 +3,11 @@ id: cohere/command-a-translate-08-2025
 name: command-a-translate-08-2025
 provider: Cohere
 developer: cohere
-lifecycle: candidate
-context_length: 0
+lifecycle: active
+description: Cohere Labs Command A Translate is an open weights research release of a 111 billion parameter model that achieves state-of-the-art performance on translation quality. It is an auto-regressive language model trained on 23 languages.
+description_cn: Cohere Labs Command A Translate 是一款 1110 亿参数的开源权重研究发布模型，在翻译质量上达到了最先进性能。它是基于 23 种语言训练的自回归语言模型。
+context_length: 8192
+max_output: 8192
 features:
   - ModalityTextIn
   - ModalityTextOut
@@ -14,12 +17,21 @@ identifiers:
   huggingface:
     - CohereLabs/command-a-translate-08-2025
 provenance:
+  context_length:
+    source: official_model_card
+    url: https://huggingface.co/CohereLabs/command-a-translate-08-2025/resolve/15bf49e888dd814a887c3f88d497754802507fa9/README.md
+  description:
+    source: official_model_card
+    url: https://huggingface.co/CohereLabs/command-a-translate-08-2025/resolve/15bf49e888dd814a887c3f88d497754802507fa9/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/CohereLabs/command-a-translate-08-2025
   id:
     source: official_huggingface
     url: https://huggingface.co/CohereLabs/command-a-translate-08-2025
+  max_output:
+    source: official_model_card
+    url: https://huggingface.co/CohereLabs/command-a-translate-08-2025/resolve/15bf49e888dd814a887c3f88d497754802507fa9/README.md
   name:
     source: official_huggingface
     url: https://huggingface.co/CohereLabs/command-a-translate-08-2025

@@ -1,0 +1,43 @@
+schema_version: 2
+id: bytedance-seed/ahn-gdn-for-qwen-2.5-instruct-14b
+name: AHN-GDN-for-Qwen-2.5-Instruct-14B
+provider: ByteDance Seed
+developer: bytedance-seed
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/ByteDance-Seed/AHN-GDN-for-Qwen-2.5-Instruct-14B
+identifiers:
+  huggingface:
+    - ByteDance-Seed/AHN-GDN-for-Qwen-2.5-Instruct-14B
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/ByteDance-Seed/AHN-GDN-for-Qwen-2.5-Instruct-14B
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/ByteDance-Seed/AHN-GDN-for-Qwen-2.5-Instruct-14B
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/ByteDance-Seed/AHN-GDN-for-Qwen-2.5-Instruct-14B
+upstream:
+  huggingface:
+    id: ByteDance-Seed/AHN-GDN-for-Qwen-2.5-Instruct-14B
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - qwen2
+      - text-generation
+      - chat
+      - en
+      - arxiv:2510.07318
+      - base_model:Qwen/Qwen2.5-14B
+      - base_model:finetune:Qwen/Qwen2.5-14B
+      - license:apache-2.0
+      - text-generation-inference
+      - endpoints_compatible
+      - region:us

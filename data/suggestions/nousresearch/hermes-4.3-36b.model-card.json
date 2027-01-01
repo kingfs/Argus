@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "nousresearch/hermes-4.3-36b",
+  "status": "partially_accepted",
+  "created_at": "2027-01-01T09:00:21.278539828Z",
+  "source": {
+    "url": "https://huggingface.co/NousResearch/Hermes-4.3-36B/resolve/3899db2b6c4b35f16bde3b570bb7dd2775d56161/README.md",
+    "revision": "3899db2b6c4b35f16bde3b570bb7dd2775d56161",
+    "sha256": "a1ab07574c86dbf042635d0a9b040cc8bfbe03943d8b814288672627364116a1"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "Hermes 4.3 36B is a frontier, hybrid-mode reasoning model based on the ByteDance Seed 36B base, developed by Nous Research. It offers improved reasoning, math, and code capabilities, supports hybrid reasoning mode with explicit segments, and is trained in a decentralized manner usingPsyche.",
+      "evidence": "Hermes 4.3 36B is a frontier, hybrid-mode **reasoning** model based on ByteDance Seed 36B base, made by Nous Research that is aligned to **you**.",
+      "section": "## Model Description",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut",
+        "CapFunctionCall",
+        "CapJsonMode"
+      ],
+      "evidence": "tags: ... - function calling, - tool use, - json mode, - structured outputs",
+      "section": "[YAML Frontmatter]",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.supported",
+      "value": true,
+      "evidence": "**Hybrid reasoning mode** with explicit `\u003cthink\u003e…\u003c/think\u003e` segments when the model decides to deliberate",
+      "section": "## What’s new vs Hermes 3",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.parser",
+      "value": "hermes",
+      "evidence": "There are also automatic tool parsers built-in to VLLM and SGLang for Hermes, just set the tool parser in VLLM to `hermes`",
+      "section": "## Function Calling \u0026 Tool Use",
+      "confidence": "high"
+    }
+  ]
+}

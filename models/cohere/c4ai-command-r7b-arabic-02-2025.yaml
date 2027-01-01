@@ -3,8 +3,10 @@ id: cohere/c4ai-command-r7b-arabic-02-2025
 name: c4ai-command-r7b-arabic-02-2025
 provider: Cohere
 developer: cohere
-lifecycle: candidate
-context_length: 0
+lifecycle: active
+description: Cohere Labs Command R7B Arabic is a 7B parameter custom model optimized for Arabic (MSA) and English, supporting instruction following, length control, RAG, and multilingual capabilities. It features sliding window attention and global attention layers, and supports a 128K context length.
+description_cn: Cohere Labs Command R7B Arabic 是一款 70 亿参数定制模型，针对现代标准阿拉伯语 (MSA) 和英语进行了优化，支持指令遵循、长度控制、检索增强生成 (RAG) 及多语言功能。该模型采用滑动窗口注意力机制和全局注意力层，支持 128K 上下文长度。
+context_length: 128000
 features:
   - ModalityTextIn
   - ModalityTextOut
@@ -14,6 +16,12 @@ identifiers:
   huggingface:
     - CohereLabs/c4ai-command-r7b-arabic-02-2025
 provenance:
+  context_length:
+    source: official_model_card
+    url: https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025/resolve/2d5440c7cea22410006fb461a1b24c067683da77/README.md
+  description:
+    source: official_model_card
+    url: https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025/resolve/2d5440c7cea22410006fb461a1b24c067683da77/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025

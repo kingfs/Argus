@@ -1,0 +1,40 @@
+schema_version: 2
+id: nvidia/nemotron-h-4b-base-8k
+name: Nemotron-H-4B-Base-8K
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/Nemotron-H-4B-Base-8K
+identifiers:
+  huggingface:
+    - nvidia/Nemotron-H-4B-Base-8K
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/Nemotron-H-4B-Base-8K
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Nemotron-H-4B-Base-8K
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Nemotron-H-4B-Base-8K
+upstream:
+  huggingface:
+    id: nvidia/Nemotron-H-4B-Base-8K
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - nvidia
+      - pytorch
+      - text-generation
+      - en
+      - arxiv:2504.11409
+      - license:other
+      - endpoints_compatible
+      - region:us

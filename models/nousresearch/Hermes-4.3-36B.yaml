@@ -4,6 +4,8 @@ name: Hermes-4.3-36B
 provider: Nous Research
 developer: nousresearch
 lifecycle: candidate
+description: Hermes 4.3 36B is a frontier, hybrid-mode reasoning model based on the ByteDance Seed 36B base, developed by Nous Research. It offers improved reasoning, math, and code capabilities, supports hybrid reasoning mode with explicit segments, and is trained in a decentralized manner usingPsyche.
+description_cn: Hermes 4.3 36B 是由 Nous Research 开发的基于字节跳动 Seed 36B 基础模型的前沿混合模式推理模型。它提升了推理、数学和代码能力，支持带有显式分段混合推理模式，并使用 Psyche 以去中心化方式训练。
 context_length: 0
 features:
   - ModalityTextIn
@@ -14,6 +16,9 @@ identifiers:
   huggingface:
     - NousResearch/Hermes-4.3-36B
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/NousResearch/Hermes-4.3-36B/resolve/3899db2b6c4b35f16bde3b570bb7dd2775d56161/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/NousResearch/Hermes-4.3-36B
@@ -23,6 +28,9 @@ provenance:
   name:
     source: official_huggingface
     url: https://huggingface.co/NousResearch/Hermes-4.3-36B
+  reasoning.supported:
+    source: official_model_card
+    url: https://huggingface.co/NousResearch/Hermes-4.3-36B/resolve/3899db2b6c4b35f16bde3b570bb7dd2775d56161/README.md
 upstream:
   huggingface:
     id: NousResearch/Hermes-4.3-36B
@@ -56,3 +64,5 @@ upstream:
       - endpoints_compatible
       - region:us
       - deploy:azure
+reasoning:
+  supported: true

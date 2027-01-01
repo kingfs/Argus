@@ -1,0 +1,42 @@
+schema_version: 2
+id: inclusionai/ling-3.3-flash-mxfp4
+name: Ling-3.3-flash-mxfp4
+provider: InclusionAI
+developer: inclusionai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/inclusionAI/Ling-3.3-flash-mxfp4
+identifiers:
+  huggingface:
+    - inclusionAI/Ling-3.3-flash-mxfp4
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/inclusionAI/Ling-3.3-flash-mxfp4
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Ling-3.3-flash-mxfp4
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/inclusionAI/Ling-3.3-flash-mxfp4
+upstream:
+  huggingface:
+    id: inclusionAI/Ling-3.3-flash-mxfp4
+    pipeline_tag: image-text-to-text
+    tags:
+      - safetensors
+      - bailing_moe_v3_vl
+      - image-text-to-text
+      - conversational
+      - custom_code
+      - en
+      - zh
+      - license:mit
+      - 8-bit
+      - fp8
+      - region:us

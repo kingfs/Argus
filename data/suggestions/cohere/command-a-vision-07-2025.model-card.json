@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "cohere/command-a-vision-07-2025",
+  "status": "partially_accepted",
+  "created_at": "2027-01-01T08:58:54.035524174Z",
+  "source": {
+    "url": "https://huggingface.co/CohereLabs/command-a-vision-07-2025/resolve/e1016a8105950a626e7dd91b0a3030f7ae522411/README.md",
+    "revision": "e1016a8105950a626e7dd91b0a3030f7ae522411",
+    "sha256": "7fbf3273c8705fc18fa9273c3e596d9fd3dc8ac5c0396428969072855e2c1c2f"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "Cohere Labs Command A Vision is an open weights research release of a 112 billion parameter model optimized for enterprise image understanding tasks, while keeping a low compute footprint.",
+      "evidence": "Cohere Labs Command A Vision is an open weights research release of a 112 billion parameter model optimized for enterprise image understanding tasks, while keeping a low compute footprint.",
+      "section": "**Model Summary**",
+      "confidence": "high"
+    },
+    {
+      "field": "context_length",
+      "value": 32768,
+      "evidence": "Context length: 32K",
+      "section": "**Model Summary**",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityImageIn",
+        "ModalityTextOut"
+      ],
+      "evidence": "Input: Model accepts input text and images. Output: Model generates text.",
+      "section": "**Model Details**",
+      "confidence": "high"
+    }
+  ]
+}

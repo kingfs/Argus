@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "cohere/c4ai-command-r7b-arabic-02-2025",
+  "status": "partially_accepted",
+  "created_at": "2027-01-01T08:59:15.659662509Z",
+  "source": {
+    "url": "https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025/resolve/2d5440c7cea22410006fb461a1b24c067683da77/README.md",
+    "revision": "2d5440c7cea22410006fb461a1b24c067683da77",
+    "sha256": "f88c01761a8fdefa5f5b038d694d447e9f2f122511a02afb86b43d4c5ed0b773"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "Cohere Labs Command R7B Arabic is a 7B parameter custom model optimized for Arabic (MSA) and English, supporting instruction following, length control, RAG, and multilingual capabilities. It features sliding window attention and global attention layers, and supports a 128K context length.",
+      "evidence": "Cohere Labs Command R7B Arabic is an open weights research release of a 7 billion parameter custom model with advanced capabilities optimized for the Arabic language (MSA dialect) along with English.",
+      "section": "## **Model Summary**",
+      "confidence": "high"
+    },
+    {
+      "field": "context_length",
+      "value": 128000,
+      "evidence": "Context length: Command R7B Arabic supports a context length of 128,000 tokens.",
+      "section": "### **Multilingual RAG Capabilities:**",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut"
+      ],
+      "evidence": "Input: Models input text only.\n\n**Output**: Models generate text only.",
+      "section": "## **Model Details**",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.supported",
+      "value": false,
+      "evidence": "The model features three layers with **sliding window attention** (window size 4096) and **ROPE** for efficient local context modeling and relative positional encoding.",
+      "section": "## **Model Details**",
+      "confidence": "low"
+    }
+  ]
+}

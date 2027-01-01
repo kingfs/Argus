@@ -3,8 +3,10 @@ id: cohere/command-a-vision-07-2025
 name: command-a-vision-07-2025
 provider: Cohere
 developer: cohere
-lifecycle: candidate
-context_length: 0
+lifecycle: active
+description: Cohere Labs Command A Vision is an open weights research release of a 112 billion parameter model optimized for enterprise image understanding tasks, while keeping a low compute footprint.
+description_cn: Cohere Labs Command A Vision 是一款 1120 亿参数的开源权重研究发布模型，针对企业级图像理解任务进行了优化，同时保持了较低的计算资源占用。
+context_length: 32768
 features:
   - ModalityImageIn
   - ModalityTextIn
@@ -15,6 +17,12 @@ identifiers:
   huggingface:
     - CohereLabs/command-a-vision-07-2025
 provenance:
+  context_length:
+    source: official_model_card
+    url: https://huggingface.co/CohereLabs/command-a-vision-07-2025/resolve/e1016a8105950a626e7dd91b0a3030f7ae522411/README.md
+  description:
+    source: official_model_card
+    url: https://huggingface.co/CohereLabs/command-a-vision-07-2025/resolve/e1016a8105950a626e7dd91b0a3030f7ae522411/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/CohereLabs/command-a-vision-07-2025

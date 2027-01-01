@@ -4,6 +4,8 @@ name: nomos-1
 provider: Nous Research
 developer: nousresearch
 lifecycle: candidate
+description: Nomos 1 is a specialization of Qwen3-30B-A3B-Thinking-2507 for mathematical problem-solving and proof-writing. It was trained by Nous Research in collaboration with Hillclimb AI and is designed to be used with the Nomos Reasoning Harness.
+description_cn: Nomos 1 是 Qwen3-30B-A3B-Thinking-2507 在数学解题和证明撰写方面的专门化模型。它由 Nous Research 与 Hillclimb AI 合作训练，旨在与 Nomos Reasoning Harness 配合使用。
 context_length: 0
 features:
   - ModalityTextIn
@@ -14,6 +16,9 @@ identifiers:
   huggingface:
     - NousResearch/nomos-1
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/NousResearch/nomos-1/resolve/f4432a51fb60c1b411c6e06d0cd98085fbd90a91/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/NousResearch/nomos-1
@@ -23,6 +28,9 @@ provenance:
   name:
     source: official_huggingface
     url: https://huggingface.co/NousResearch/nomos-1
+  reasoning.supported:
+    source: official_model_card
+    url: https://huggingface.co/NousResearch/nomos-1/resolve/f4432a51fb60c1b411c6e06d0cd98085fbd90a91/README.md
 upstream:
   huggingface:
     id: NousResearch/nomos-1
@@ -39,3 +47,5 @@ upstream:
       - endpoints_compatible
       - region:us
       - deploy:azure
+reasoning:
+  supported: true

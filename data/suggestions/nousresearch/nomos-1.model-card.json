@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "model_card",
+  "model_id": "nousresearch/nomos-1",
+  "status": "partially_accepted",
+  "created_at": "2027-01-01T08:59:59.121462485Z",
+  "source": {
+    "url": "https://huggingface.co/NousResearch/nomos-1/resolve/f4432a51fb60c1b411c6e06d0cd98085fbd90a91/README.md",
+    "revision": "f4432a51fb60c1b411c6e06d0cd98085fbd90a91",
+    "sha256": "490da3500bc184da17c2a0b02ef5a589162e3b85e26fe47e16d010c14fe03dad"
+  },
+  "generator": {
+    "model": "qwen/qwen3.8-27b",
+    "wire_api": "chat"
+  },
+  "claims": [
+    {
+      "field": "description",
+      "value": "Nomos 1 is a specialization of Qwen3-30B-A3B-Thinking-2507 for mathematical problem-solving and proof-writing. It was trained by Nous Research in collaboration with Hillclimb AI and is designed to be used with the Nomos Reasoning Harness.",
+      "evidence": "We release *Nomos 1*, a specialization of [Qwen/Qwen3-30B-A3B-Thinking-2507] for mathematical problem-solving and proof-writing in natural language.",
+      "section": "# Nomos 1",
+      "confidence": "high"
+    },
+    {
+      "field": "description",
+      "value": "On Putnam 2025, Nomos 1 scores 87/120 when wrapped in the Nomos reasoning harness, compared to 24/120 for the base model Qwen3-30B-A3B-Thinking-2507 under the same conditions.",
+      "evidence": "On Putnam 2025, Nomos 1 scores **87/120** when wrapped in the Nomos reasoning harness. Under the same conditions, [Qwen/Qwen3-30B-A3B-Thinking-2507] scores **24/120**.",
+      "section": "# Nomos 1",
+      "confidence": "high"
+    },
+    {
+      "field": "features",
+      "value": [
+        "ModalityTextIn",
+        "ModalityTextOut"
+      ],
+      "evidence": "from transformers import AutoTokenizer, AutoModelForCausalLM ... model.generate(**inputs, max_new_tokens=400...)",
+      "section": "### Hugging Face",
+      "confidence": "high"
+    },
+    {
+      "field": "reasoning.supported",
+      "value": true,
+      "evidence": "Nomos 1 is designed to be used with the Nomos Reasoning Harness, which we open-source concurrently.",
+      "section": "# Nomos 1",
+      "confidence": "high"
+    }
+  ]
+}

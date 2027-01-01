@@ -1,0 +1,45 @@
+schema_version: 2
+id: qwen/qwen3-vl-2b-instruct
+name: Qwen3-VL-2B-Instruct
+provider: Qwen
+developer: qwen
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityImageIn
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct
+identifiers:
+  huggingface:
+    - Qwen/Qwen3-VL-2B-Instruct
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct
+upstream:
+  huggingface:
+    id: Qwen/Qwen3-VL-2B-Instruct
+    pipeline_tag: image-text-to-text
+    tags:
+      - transformers
+      - safetensors
+      - qwen3_vl
+      - image-text-to-text
+      - conversational
+      - arxiv:2505.09388
+      - arxiv:2502.13923
+      - arxiv:2409.12191
+      - arxiv:2308.12966
+      - license:apache-2.0
+      - eval-results
+      - endpoints_compatible
+      - region:us
+      - deploy:azure

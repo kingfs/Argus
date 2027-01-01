@@ -1,0 +1,43 @@
+schema_version: 2
+id: nvidia/nemotron-h-4b-instruct-128k
+name: Nemotron-H-4B-Instruct-128K
+provider: NVIDIA
+developer: nvidia
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/nvidia/Nemotron-H-4B-Instruct-128K
+identifiers:
+  huggingface:
+    - nvidia/Nemotron-H-4B-Instruct-128K
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/nvidia/Nemotron-H-4B-Instruct-128K
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Nemotron-H-4B-Instruct-128K
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/nvidia/Nemotron-H-4B-Instruct-128K
+upstream:
+  huggingface:
+    id: nvidia/Nemotron-H-4B-Instruct-128K
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - nvidia
+      - pytorch
+      - text-generation
+      - conversational
+      - en
+      - arxiv:2504.11409
+      - base_model:nvidia/Nemotron-H-4B-Base-8K
+      - base_model:finetune:nvidia/Nemotron-H-4B-Base-8K
+      - license:other
+      - endpoints_compatible
+      - region:us
