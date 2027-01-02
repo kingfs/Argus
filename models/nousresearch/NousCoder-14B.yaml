@@ -4,6 +4,8 @@ name: NousCoder-14B
 provider: Nous Research
 developer: nousresearch
 lifecycle: candidate
+description: NousCoder-14B is a competitive programming model post-trained on Qwen3-14B via reinforcement learning. It achieves a Pass@1 accuracy of 67.87% on LiveCodeBench v6, an increase of 7.08% from the Qwen3-14B baseline of 60.79%. Training was conducted on 24k verifiable coding problems using 48 B200s over four days.
+description_cn: NousCoder-14B是一款基于Qwen3-14B通过强化学习进行后期训练的竞赛编程模型。在LiveCodeBench v6上，其Pass@1准确率达到67.87%，较Qwen3-14B基线的60.79%提升了7.08%。训练过程使用了48块B200 GPU，耗时四天，处理了2.4万个可验证的编程问题。
 context_length: 0
 features:
   - ModalityTextIn
@@ -14,6 +16,9 @@ identifiers:
   huggingface:
     - NousResearch/NousCoder-14B
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/NousResearch/NousCoder-14B/resolve/bea270969fc7edea385a15a492ebeec5cbc6d6a8/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/NousResearch/NousCoder-14B

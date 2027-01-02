@@ -41,21 +41,18 @@ upstream:
       - frequency_penalty
       - include_reasoning
       - max_tokens
-      - parallel_tool_calls
       - presence_penalty
       - reasoning
       - reasoning_effort
       - response_format
       - structured_outputs
       - temperature
-      - tool_choice
-      - tools
       - top_p
     input_modalities:
       - text
     output_modalities:
       - text
-    fetched_at: 2026-09-24T06:52:03.966807597Z
+    fetched_at: 2027-01-02T08:37:37.417439312Z
 reasoning:
   supported: true
   default_effort: medium

@@ -1,0 +1,37 @@
+schema_version: 2
+id: arcee-ai/neo-lite-base
+name: Neo-Lite-Base
+provider: Arcee AI
+developer: arcee-ai
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/arcee-ai/Neo-Lite-Base
+identifiers:
+  huggingface:
+    - arcee-ai/Neo-Lite-Base
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/arcee-ai/Neo-Lite-Base
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/arcee-ai/Neo-Lite-Base
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/arcee-ai/Neo-Lite-Base
+upstream:
+  huggingface:
+    id: arcee-ai/Neo-Lite-Base
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - afmoe
+      - text-generation
+      - license:other
+      - endpoints_compatible
+      - region:us

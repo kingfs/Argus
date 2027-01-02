@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
   "summary": {
-    "models": 1312,
+    "models": 1317,
     "compiled": 682,
-    "candidates": 604,
+    "candidates": 609,
     "serving_variants": 10,
     "out_of_scope": 2,
     "quantization_variants": 14,
@@ -12,13 +12,13 @@
   },
   "by_kind": {
     "draft-head": 10,
-    "model": 1286,
+    "model": 1291,
     "out-of-scope": 2,
     "quantization": 14
   },
   "identity": {
     "by_source": {
-      "official_huggingface": 987,
+      "official_huggingface": 992,
       "openrouter": 325
     },
     "unverified": [
@@ -1479,6 +1479,8 @@
     "allenai/olmicro-810m-base",
     "allenai/olmo-research-preview-72b-a4b-base",
     "allenai/specter3-base",
+    "arcee-ai/neo-flash-base",
+    "arcee-ai/neo-lite-base",
     "arcee-ai/trinity-large-base",
     "arcee-ai/trinity-mini-base",
     "arcee-ai/trinity-nano-base",
@@ -1487,7 +1489,9 @@
     "bytedance-seed/stable-diffcoder-8b-base",
     "cohere/tiny-aya-base",
     "ibm-granite/granite-4.0-1b-base",
+    "ibm-granite/granite-4.0-350m-base",
     "ibm-granite/granite-4.0-h-1b-base",
+    "ibm-granite/granite-4.0-h-350m-base",
     "ibm-granite/granite-4.0-h-micro-base",
     "ibm-granite/granite-4.0-h-tiny-base",
     "ibm-granite/granite-4.0-micro-base",

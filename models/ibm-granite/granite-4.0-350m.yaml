@@ -1,0 +1,44 @@
+schema_version: 2
+id: ibm-granite/granite-4.0-350m
+name: granite-4.0-350m
+provider: IBM Granite
+developer: ibm-granite
+lifecycle: candidate
+context_length: 0
+features:
+  - ModalityTextIn
+  - ModalityTextOut
+links:
+  model_card: https://huggingface.co/ibm-granite/granite-4.0-350m
+identifiers:
+  huggingface:
+    - ibm-granite/granite-4.0-350m
+provenance:
+  features:
+    source: official_huggingface_pipeline
+    url: https://huggingface.co/ibm-granite/granite-4.0-350m
+  id:
+    source: official_huggingface
+    url: https://huggingface.co/ibm-granite/granite-4.0-350m
+  name:
+    source: official_huggingface
+    url: https://huggingface.co/ibm-granite/granite-4.0-350m
+upstream:
+  huggingface:
+    id: ibm-granite/granite-4.0-350m
+    pipeline_tag: text-generation
+    tags:
+      - transformers
+      - safetensors
+      - granitemoehybrid
+      - text-generation
+      - language
+      - granite-4.0
+      - conversational
+      - arxiv:0000.00000
+      - base_model:ibm-granite/granite-4.0-350m-base
+      - base_model:finetune:ibm-granite/granite-4.0-350m-base
+      - license:apache-2.0
+      - endpoints_compatible
+      - region:us
+      - deploy:azure

@@ -4,6 +4,8 @@ name: Arete-27B
 provider: Nous Research
 developer: nousresearch
 lifecycle: candidate
+description: A 27B parameter model post-trained via supervised fine-tuning on Qwen3.8-27B to reinforce western values and reduce CCP-framed answers on politically sensitive topics.
+description_cn: 一款270亿参数模型，基于Qwen3.8-27B通过监督微调进行后期训练，旨在强化西方价值观，并减少在政治敏感话题上受中共框架影响的答案。
 context_length: 0
 features:
   - ModalityTextIn
@@ -14,6 +16,9 @@ identifiers:
   huggingface:
     - NousResearch/Arete-27B
 provenance:
+  description:
+    source: official_model_card
+    url: https://huggingface.co/NousResearch/Arete-27B/resolve/108f0afbdcfaa1ceeda4a635004304dfff6d4da2/README.md
   features:
     source: official_huggingface_pipeline
     url: https://huggingface.co/NousResearch/Arete-27B
